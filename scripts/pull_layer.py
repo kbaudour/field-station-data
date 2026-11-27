@@ -99,6 +99,17 @@ def main():
     out_dir = pathlib.Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
     path = out_dir / f"{today}.json"
+    # Coded value domains turn codes like COTPLN into names like Plains Cottonwood
+    domains = {}
+    for f in meta.get("fields", []):
+        dom = f.get("domain") or {}
+        if dom.get("type") == "codedValue":
+            domains[f["name"]] = {str(c["code"]): c["name"] for c in dom.get("codedValues", [])}
+    for t in meta.get("types") or []:
+        for name, dom in (t.get("domains") or {}).items():
+            if dom.get("type") == "codedValue":
+                domains.setdefault(name, {}).update({str(c["code"]): c["name"] for c in dom.get("codedValues", [])})
+
     snapshot = {
         "source": args.url,
         "layer": meta.get("name"),
@@ -106,6 +117,7 @@ def main():
         "id_field": oid_field,
         "count": len(features),
         "fields": fields,
+        "domains": domains,
         "features": features,
     }
     path.write_text(json.dumps(snapshot, separators=(",", ":")))
