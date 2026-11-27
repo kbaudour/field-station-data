@@ -9,6 +9,7 @@ the letters stable from month to month.
 """
 
 import csv
+import re
 import json
 import pathlib
 import string
@@ -16,6 +17,12 @@ import sys
 from collections import Counter
 
 COND = {1: "Dead", 2: "Poor", 3: "Fair", 4: "Good", 5: "Very poor", 6: "Excellent"}
+def street_name(raw):
+    # Title case, but keep ordinals like 21st lowercase
+    s = (raw or "").title()
+    return re.sub(r"(\d)(St|Nd|Rd|Th)\b", lambda m: m.group(1) + m.group(2).lower(), s)
+
+
 COND_RANK = {"Excellent": 6, "Good": 5, "Fair": 4, "Poor": 3, "Very poor": 2, "Dead": 1}
 
 
@@ -74,7 +81,7 @@ def main():
                 COND_RANK.get(cond, ""),
                 f.get("lat"),
                 f.get("lon"),
-                (f.get("STREET_NAME") or "").title(),
+                street_name(f.get("STREET_NAME")),
                 f.get("PARK_BUILDING") or "",
                 f.get("DATE_INSPECTED") or "",
                 f.get("created_date") or "",
