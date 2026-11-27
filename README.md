@@ -36,3 +36,12 @@ Each snapshot is one JSON file named by its pull date:
 - `count` is the number of features.
 - `fields` lists the layer's attribute names.
 - `features` holds one object per feature. Points carry `lat` and `lon`. Dates are `YYYY-MM-DD`.
+
+## Privacy rules
+
+The source data is public, but the station still chooses what to repeat.
+
+- **Inspectors are letters.** City staff usernames never appear on the site or in posts. Charts label them Inspector A, B and so on.
+- **Resident-request notes stay off the site.** Notes tagged `resident request` or `resident treating` are used for counts only, never quoted or mapped.
+- **No address beside a personal note.** A note about what a household does with a tree shows the street name at most, never the house number.
+- **Plaques honor trees, not people.** No resident is named or made identifiable.
