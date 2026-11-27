@@ -1,0 +1,458 @@
+{
+ "20ft trunk remains": {
+  "tag": "fallen or stump",
+  "category": "status"
+ },
+ "added back to treatment list in 2024": {
+  "tag": "added back to treatment",
+  "category": "treatment"
+ },
+ "anthracnose-resistant": {
+  "tag": "cultivar name",
+  "category": "origin"
+ },
+ "autumn splendor": {
+  "tag": "cultivar name",
+  "category": "origin"
+ },
+ "beaver activity": {
+  "tag": "beaver",
+  "category": "animals"
+ },
+ "bees": {
+  "tag": "bees",
+  "category": "animals"
+ },
+ "behind fence": {
+  "tag": "behind fence",
+  "category": "access"
+ },
+ "behind hedges": {
+  "tag": "behind fence",
+  "category": "access"
+ },
+ "biochar": {
+  "tag": "biochar",
+  "category": "treatment"
+ },
+ "bloodgood": {
+  "tag": "cultivar name",
+  "category": "origin"
+ },
+ "bulge at base": {
+  "tag": "growth on trunk",
+  "category": "form"
+ },
+ "carpet wrapped around tree": {
+  "tag": "things attached",
+  "category": "people"
+ },
+ "cavity": {
+  "tag": "cavity",
+  "category": "injury"
+ },
+ "crack along trunk": {
+  "tag": "crack",
+  "category": "injury"
+ },
+ "cytospora": {
+  "tag": "disease",
+  "category": "pest"
+ },
+ "dbh is all stems total": {
+  "tag": "multi stem",
+  "category": "form"
+ },
+ "double tree- just the eastern tree is ours": {
+  "tag": "double tree",
+  "category": "form"
+ },
+ "dry": {
+  "tag": "dry",
+  "category": "pest"
+ },
+ "exclamation": {
+  "tag": "cultivar name",
+  "category": "origin"
+ },
+ "fallen over": {
+  "tag": "fallen or stump",
+  "category": "status"
+ },
+ "fence": {
+  "tag": "behind fence",
+  "category": "access"
+ },
+ "fire scar": {
+  "tag": "fire scar",
+  "category": "injury"
+ },
+ "gall infestation": {
+  "tag": "gall",
+  "category": "pest"
+ },
+ "has graffiti on it": {
+  "tag": "things attached",
+  "category": "people"
+ },
+ "has lights on it": {
+  "tag": "lights",
+  "category": "people"
+ },
+ "has lots of birds nests in it": {
+  "tag": "nests",
+  "category": "animals"
+ },
+ "has many birdhouses hanging in it": {
+  "tag": "birdhouses",
+  "category": "people"
+ },
+ "has rope ladder in it": {
+  "tag": "rope ladder",
+  "category": "people"
+ },
+ "has slack line tied to it": {
+  "tag": "slack line",
+  "category": "people"
+ },
+ "has some cables in it": {
+  "tag": "things attached",
+  "category": "people"
+ },
+ "has some sort of shelf in it": {
+  "tag": "things attached",
+  "category": "people"
+ },
+ "has stuff nailed to it": {
+  "tag": "things attached",
+  "category": "people"
+ },
+ "has swing in it": {
+  "tag": "swing",
+  "category": "people"
+ },
+ "heavy woodpecker activity": {
+  "tag": "woodpecker",
+  "category": "animals"
+ },
+ "homeowner also had treated": {
+  "tag": "resident treating",
+  "category": "people"
+ },
+ "inclusion and crack on trunk": {
+  "tag": "crack",
+  "category": "injury"
+ },
+ "insect activity": {
+  "tag": "insects",
+  "category": "pest"
+ },
+ "large cavity at base": {
+  "tag": "cavity",
+  "category": "injury"
+ },
+ "large cavity on stem": {
+  "tag": "cavity",
+  "category": "injury"
+ },
+ "large protuberence at base": {
+  "tag": "growth on trunk",
+  "category": "form"
+ },
+ "large protuberence on trunk": {
+  "tag": "growth on trunk",
+  "category": "form"
+ },
+ "large wound": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "large wound at base": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "large wound on limb": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "large wound on stem": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "large wound on trunk": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "large wounds on trunk": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "large wounds on trunk, insect activity": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "leaning": {
+  "tag": "leaning",
+  "category": "status"
+ },
+ "leave in place until dies so resident can have a tree": {
+  "tag": "resident request",
+  "category": "people"
+ },
+ "left as wildlife tree": {
+  "tag": "wildlife tree",
+  "category": "animals"
+ },
+ "many large inclusions": {
+  "tag": "growth on trunk",
+  "category": "form"
+ },
+ "manzano maple": {
+  "tag": "cultivar name",
+  "category": "origin"
+ },
+ "measured at base": {
+  "tag": "measured at base",
+  "category": "form"
+ },
+ "multi stem": {
+  "tag": "multi stem",
+  "category": "form"
+ },
+ "multi stem, measured at base": {
+  "tag": "multi stem",
+  "category": "form"
+ },
+ "multiple items nailed to it": {
+  "tag": "things attached",
+  "category": "people"
+ },
+ "mushrooms": {
+  "tag": "disease",
+  "category": "pest"
+ },
+ "protuberences on trunk": {
+  "tag": "growth on trunk",
+  "category": "form"
+ },
+ "raptor nest": {
+  "tag": "nests",
+  "category": "animals"
+ },
+ "removed from treatment in 2024": {
+  "tag": "removed from treatment",
+  "category": "treatment"
+ },
+ "removed from treatment list 2022": {
+  "tag": "removed from treatment",
+  "category": "treatment"
+ },
+ "removed from treatment list 2024": {
+  "tag": "removed from treatment",
+  "category": "treatment"
+ },
+ "removed from treatment list 2025": {
+  "tag": "removed from treatment",
+  "category": "treatment"
+ },
+ "removed from treatment list in 2021": {
+  "tag": "removed from treatment",
+  "category": "treatment"
+ },
+ "removed from treatment list in 2023": {
+  "tag": "removed from treatment",
+  "category": "treatment"
+ },
+ "removed from treatment list in 2024": {
+  "tag": "removed from treatment",
+  "category": "treatment"
+ },
+ "removed from treatment list in 2024 due to irrigation being removed from island": {
+  "tag": "removed from treatment",
+  "category": "treatment"
+ },
+ "resident treating tree themselves for eab": {
+  "tag": "resident treating",
+  "category": "people"
+ },
+ "resprout from stump": {
+  "tag": "fallen or stump",
+  "category": "status"
+ },
+ "scale buster": {
+  "tag": "treated",
+  "category": "treatment"
+ },
+ "select tree": {
+  "tag": "select tree program",
+  "category": "origin"
+ },
+ "select tree 2024": {
+  "tag": "select tree program",
+  "category": "origin"
+ },
+ "select tree program planted 2015": {
+  "tag": "select tree program",
+  "category": "origin"
+ },
+ "severe gall infestation": {
+  "tag": "gall",
+  "category": "pest"
+ },
+ "small wound at base": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "small wound on trunk": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "small wounds at base": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "small wounds on trunk": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "spaded in tree from east side of kanamoto park": {
+  "tag": "transplanted",
+  "category": "origin"
+ },
+ "squirrel activity": {
+  "tag": "squirrel",
+  "category": "animals"
+ },
+ "struck by lightning": {
+  "tag": "lightning",
+  "category": "injury"
+ },
+ "struck by lightning in 2023": {
+  "tag": "lightning",
+  "category": "injury"
+ },
+ "stump": {
+  "tag": "fallen or stump",
+  "category": "status"
+ },
+ "swing in tree": {
+  "tag": "swing",
+  "category": "people"
+ },
+ "swings in tree": {
+  "tag": "swing",
+  "category": "people"
+ },
+ "transplant": {
+  "tag": "transplanted",
+  "category": "origin"
+ },
+ "transplanted from coffman st": {
+  "tag": "transplanted",
+  "category": "origin"
+ },
+ "transplanted from detention ponds in 2026": {
+  "tag": "transplanted",
+  "category": "origin"
+ },
+ "transplanted from lha in 2026": {
+  "tag": "transplanted",
+  "category": "origin"
+ },
+ "transplanted in 2022": {
+  "tag": "transplanted",
+  "category": "origin"
+ },
+ "transplanted on 3/27/2026": {
+  "tag": "transplanted",
+  "category": "origin"
+ },
+ "treated by homeowner": {
+  "tag": "resident treating",
+  "category": "people"
+ },
+ "treated in 1st round and taken off list per resident request": {
+  "tag": "resident request",
+  "category": "people"
+ },
+ "treated in 1st round and then removed from treatment list": {
+  "tag": "removed from treatment",
+  "category": "treatment"
+ },
+ "treated in round 2, removed from treatment list in 2019": {
+  "tag": "removed from treatment",
+  "category": "treatment"
+ },
+ "treated in second round, removed from treatment list in 2019": {
+  "tag": "removed from treatment",
+  "category": "treatment"
+ },
+ "treated in second round, removed from treatment list in 2019, readded to treatment in 2022": {
+  "tag": "removed from treatment",
+  "category": "treatment"
+ },
+ "treated with dinotefuran": {
+  "tag": "treated",
+  "category": "treatment"
+ },
+ "treated with mectinite": {
+  "tag": "treated",
+  "category": "treatment"
+ },
+ "treated with mectinite in 2025": {
+  "tag": "treated",
+  "category": "treatment"
+ },
+ "tree was stabbed and wounded": {
+  "tag": "stabbed",
+  "category": "people"
+ },
+ "wants to be notified before treatment": {
+  "tag": "resident request",
+  "category": "people"
+ },
+ "wildlife tree": {
+  "tag": "wildlife tree",
+  "category": "animals"
+ },
+ "wire wrapped around trunk": {
+  "tag": "wire damage",
+  "category": "injury"
+ },
+ "wound at base": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "wound on limb": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "wound on stem": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "wound on trunk": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "wound on trunk/limbs": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "wounds on limbs": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "wounds on stem": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "wounds on trunk": {
+  "tag": "wound",
+  "category": "injury"
+ },
+ "wounds on trunk/limbs": {
+  "tag": "wound",
+  "category": "injury"
+ }
+}
