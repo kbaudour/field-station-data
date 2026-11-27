@@ -1,0 +1,68 @@
+name: Pull city tree layers
+
+on:
+  # First of each month at 5:00 Mountain (12:00 UTC)
+  schedule:
+    - cron: "0 12 1 * *"
+
+  # Manual run from the Actions tab
+  workflow_dispatch:
+
+  # Test run whenever the pull script or this workflow changes
+  push:
+    branches: [main]
+    paths:
+      - scripts/pull_layer.py
+      - .github/workflows/pull-trees.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pull-trees
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Pull public tree inventory
+        run: >
+          python scripts/pull_layer.py
+          --url https://pwnrmaps.ci.longmont.co.us/arcgis_public/rest/services/FORESTRY/Longmont_Public_Tree_Inventory/MapServer/0
+          --out snapshots/trees
+
+      - name: Pull ash treatment status
+        continue-on-error: true
+        run: >
+          python scripts/pull_layer.py
+          --url https://pwnrmaps.ci.longmont.co.us/arcgis_public/rest/services/FORESTRY/Ash_Trees_Treatment_Status/MapServer/0
+          --out snapshots/layers/ash-treatment
+
+      - name: Pull annexations
+        continue-on-error: true
+        run: >
+          python scripts/pull_layer.py
+          --url https://pwnrmaps.ci.longmont.co.us/arcgis_public/rest/services/PLANNING/Annexations_and_Subdivisions/MapServer/0
+          --out snapshots/layers/annexations
+
+      - name: Commit snapshots
+        run: |
+          git config user.name "field-station-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snapshots
+          if git diff --cached --quiet; then
+            echo "No new data"
+          else
+            git commit -m "Snapshot $(TZ=America/Denver date +%F)"
+            git push
+          fi

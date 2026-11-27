@@ -1,1 +1,38 @@
-# field-station-data
+# Field Station data
+
+Data behind the Longmont Field Station on [kylebaudour.com](https://kylebaudour.com). The station finds what is remarkable about Longmont's trees, water and streets and honors it with plaques and yearly ribbons.
+
+All source data is public. Tree, treatment and annexation layers come from the City of Longmont's public GIS server.
+
+## Folders
+
+| Folder | Holds |
+| --- | --- |
+| `snapshots/trees` | A dated copy of the city's public tree inventory, pulled monthly. Comparing snapshots shows plantings, removals and growth. |
+| `snapshots/layers` | Other city layers: ash treatment status and annexations. |
+| `derived` | Files the site reads: records, plaques, street profiles. |
+| `prompts` | The Station Keeper voice guide, plaque schema and award metrics. |
+| `ledger` | The accuracy ledger and the API cost ledger. |
+| `scripts` | Pull and build scripts. |
+
+## How data arrives
+
+`.github/workflows/pull-trees.yml` runs `scripts/pull_layer.py` on the first of each month and commits a new snapshot. It can also be run by hand from the Actions tab.
+
+Run it locally:
+
+```sh
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+python scripts/pull_layer.py \
+  --url https://pwnrmaps.ci.longmont.co.us/arcgis_public/rest/services/FORESTRY/Longmont_Public_Tree_Inventory/MapServer/0 \
+  --out snapshots/trees
+```
+
+## Snapshot format
+
+Each snapshot is one JSON file named by its pull date:
+
+- `count` is the number of features.
+- `fields` lists the layer's attribute names.
+- `features` holds one object per feature. Points carry `lat` and `lon`. Dates are `YYYY-MM-DD`.
