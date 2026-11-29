@@ -1,0 +1,145 @@
+{
+ "note": "Hand-drafted first plaques, checked by scripts/check.py. Approve by merging, or edit and rerun the checker.",
+ "plaques": [
+  {
+   "record_id": "most-average-tree",
+   "title": "The Most Average Tree in Longmont",
+   "honoree": "Plains cottonwood, Hover",
+   "text": "It is the most common species in the inventory. Its trunk is 8 inches across, the median for all 22,197 public trees. It is rated fair, the most common rating in town. It has never been asked to be anything else.",
+   "figure": {
+    "value": 8,
+    "unit": "inches"
+   },
+   "source_ids": [
+    170046
+   ],
+   "caveat_carried": false,
+   "status": "checked",
+   "written_by": "human (drafted by Claude in chat)"
+  },
+  {
+   "record_id": "loneliest-species",
+   "title": "One of a Kind",
+   "honoree": "Sourwood, Longs Peak",
+   "text": "There is one sourwood among Longmont's 22,197 public trees. This is it. It is 2 inches across and in good condition. It has no one to compare itself to, which may be for the best.",
+   "figure": {
+    "value": 2,
+    "unit": "inches"
+   },
+   "source_ids": [
+    261521
+   ],
+   "caveat_carried": false,
+   "status": "checked",
+   "written_by": "human (drafted by Claude in chat)"
+  },
+  {
+   "record_id": "widest-trunk",
+   "title": "Widest Single Trunk, Pending",
+   "honoree": "Plains cottonwood, Hamm Park",
+   "text": "The inventory lists this trunk at 120 inches across. The next widest single trunk in town is 87. The Station believes in this tree and also in tape measures. A measurement is scheduled.",
+   "figure": {
+    "value": 120,
+    "unit": "inches"
+   },
+   "source_ids": [
+    152497
+   ],
+   "caveat_carried": true,
+   "status": "checked",
+   "written_by": "human (drafted by Claude in chat)"
+  },
+  {
+   "record_id": "biggest-swing-tree",
+   "title": "Biggest Swing Tree",
+   "honoree": "Siberian elm, Sumner",
+   "text": "This elm is 42 inches across and holds a swing. A forester wrote it down. Of the 18 trees in Longmont with a swing in their notes, it is the widest.",
+   "figure": {
+    "value": 42,
+    "unit": "inches"
+   },
+   "source_ids": [
+    155588
+   ],
+   "caveat_carried": false,
+   "status": "checked",
+   "written_by": "human (drafted by Claude in chat)"
+  },
+  {
+   "record_id": "most-uniform-street",
+   "title": "Most Uniform Street",
+   "honoree": "Grand",
+   "text": "Grand has 42 public street trees. All 42 are Rocky Mountain junipers. The Station has checked twice.",
+   "figure": {
+    "value": 100,
+    "unit": "percent juniper"
+   },
+   "source_ids": [],
+   "caveat_carried": false,
+   "status": "checked",
+   "written_by": "human (drafted by Claude in chat)"
+  },
+  {
+   "record_id": "beaver-park",
+   "title": "Busiest Beaver Park",
+   "honoree": "Izaak Walton Park",
+   "text": "Izaak Walton Park has 6 trees with the same forester note. It reads beaver activity. Every beaver note in the city's inventory comes from this park. The beavers have not commented.",
+   "figure": {
+    "value": 6,
+    "unit": "trees"
+   },
+   "source_ids": [],
+   "caveat_carried": false,
+   "status": "checked",
+   "written_by": "human (drafted by Claude in chat)"
+  },
+  {
+   "record_id": "inspected-in-the-future",
+   "title": "Inspected in the Future",
+   "honoree": "Three honeylocusts, Main",
+   "text": "Three honeylocusts on Main were last inspected on October 30, 2029. That date has not happened yet. The Station suspects a typo and hopes it is not wrong about that.",
+   "figure": {
+    "value": 2029,
+    "unit": "year"
+   },
+   "source_ids": [
+    153510,
+    153624,
+    153508
+   ],
+   "caveat_carried": true,
+   "status": "checked",
+   "written_by": "human (drafted by Claude in chat)"
+  },
+  {
+   "record_id": "biggest-treated-ash",
+   "title": "Biggest Ash Still Defended",
+   "honoree": "Green ash, Kimbark",
+   "text": "This green ash on Kimbark is 50 inches across. It is the widest ash in the inventory still marked as treated against emerald ash borer. It is in good condition. The Station would like to keep it that way.",
+   "figure": {
+    "value": 50,
+    "unit": "inches"
+   },
+   "source_ids": [
+    153986
+   ],
+   "caveat_carried": false,
+   "status": "checked",
+   "written_by": "human (drafted by Claude in chat)"
+  },
+  {
+   "record_id": "hardest-pressed-species",
+   "title": "Hardest-Pressed Common Species",
+   "honoree": "Scotch pine",
+   "text": "Of Longmont's 162 public Scotch pines, 27 are rated poor, very poor or dead. That is 16.7 percent, the highest share of any common species. Condition is a judgment call, and inspectors rate differently. It is still not a good year to be a Scotch pine.",
+   "figure": {
+    "value": 16.7,
+    "unit": "percent"
+   },
+   "source_ids": [],
+   "caveat_carried": true,
+   "status": "checked",
+   "written_by": "human (drafted by Claude in chat)"
+  }
+ ]
+}

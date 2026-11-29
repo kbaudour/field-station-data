@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Field Station plaque",
+  "type": "object",
+  "required": ["record_id", "title", "honoree", "text", "figure", "source_ids", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "record_id": {"type": "string", "description": "id of the record in derived/records.json"},
+    "title": {"type": "string", "maxLength": 60},
+    "honoree": {"type": "string", "description": "Species and place, or a street or park name", "maxLength": 80},
+    "text": {"type": "string", "description": "Two to four sentences in the Station Keeper voice", "maxLength": 420},
+    "figure": {
+      "type": "object",
+      "required": ["value", "unit"],
+      "properties": {
+        "value": {"type": "number"},
+        "unit": {"type": "string"}
+      }
+    },
+    "source_ids": {"type": "array", "items": {"type": "integer"}, "description": "Tree ids the plaque rests on"},
+    "caveat_carried": {"type": "boolean"},
+    "status": {"enum": ["draft", "checked", "approved", "published"]},
+    "written_by": {"type": "string", "description": "human, or the model id"}
+  }
+}
