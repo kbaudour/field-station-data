@@ -1,0 +1,847 @@
+common_name,genus,species,variety,dbh_in,circumference_in,height_ft,crown_spread_ft,points,position,location
+"Alder, European",Alnus,glutinosa,,16.1,50.55,42,29,99.8,1,Littleton
+"Alder, European",Alnus,glutinosa,,16.5,51.81,30,30,89.31,2,Denver
+"Alder, Manchurian (Siberian)",Alnus,hursuta,,4.4,13.82,20,13,37.07,1,Denver
+"Alder, Mountain (Thinleaf)",Alnus,tenuifolia,,12.4,38.94,43,25,88.19,1,White River N.F.
+"Alder, Speckled (Gray)",Alnus,incana,,33.5,105.19,54,54,172.69,1,Denver
+"Alder, Speckled (Gray)",Alnus,incana,,18.6,58.4,32,29,97.65,2,Fort Collins
+Almond,Prunus,dulcis,,14.7,46.16,25,24,77.16,1,Greeley
+Almond,Prunus,dulcis,Halls Hardy',4,12.56,16,12,31.56,2,Denver
+"Apple, Common",Malus,species,,35.8,112.41,48,36,169.41,1T,Westminster
+"Apple, Common",Malus,species,,40.3,112.09,41,46,179.04,1,Denver
+"Apple, Common",Malus,species,,40.3,126.54,28,31,162.29,2,Hygiene
+"Apple, Common",Malus,species,,29.5,92.63,34,38,136.13,3,Boulder
+Apricot,Prunus,mandshurica,,38.2,119.95,30,45,161.2,1,Penrose
+Apricot,Prunus,mandshurica,,36,113.04,31,40,154.04,2,Trinidad
+Apricot,Prunus,mandshurica,,29.5,92.63,40,45,143.88,3T,Fort Collins
+Apricot,Prunus,mandshurica,,30,94.2,32,37,135.45,3T,Fort Collins
+Apricot,Prunus,mandshurica,,27,84.78,38,41,133.03,3T,Denver
+Apricot,Prunus,mandshurica,,29,91.06,30,41,131.31,3T,Denver
+Arborvitae,Thuja,occidentalis,,27,84.78,43,7,129.53,1,Carbondale
+Arborvitae,Thuja,occidentalis,,12.1,37.99,24,24,67.99,2,Lakewood
+"Ash, Black",Fraxinus,nigra,,40,125.6,74,56,213.6,1,Longmont
+"Ash, Black",Fraxinus,nigra,,8.7,27.32,31,24,64.32,2,Grand Junction
+"Ash, Blue",Fraxinus,quadrangulata,,31.5,98.91,60,37,168.16,1,Denver
+"Ash, Blue",Fraxinus,quadrangulata,,24.8,77.87,73,36,159.87,2,Denver
+"Ash, Blue",Fraxinus,quadrangulata,,21,65.94,68,35,142.69,3,Denver
+"Ash, European",Fraxinus,excelsior,'Hessei',45.5,142.87,48,61,206.12,1,Broomfield
+"Ash, European",Fraxinus,excelsior,'Hessei',38.5,120.89,49,50,182.39,2,Arvada
+"Ash, European",Fraxinus,excelsior,'Hessei',37,116.18,40,59,170.93,3,Boulder
+"Ash, European",Fraxinus,excelsior,'Hessei',30,94.2,41,38,144.7,4,Boulder
+"Ash, Green",Fraxinus,pennsylvanica,,52.7,165.48,84,91,272.23,1,Denver
+"Ash, Green",Fraxinus,pennsylvanica,,52,163.28,86,60,264.28,2T,Boulder
+"Ash, Green",Fraxinus,pennsylvanica,,47.4,148.84,90,82,259.34,2T,Fort Collins
+"Ash, Green",Fraxinus,pennsylvanica,,50,157,83,64,256,2T,Fort Collins
+"Ash, Green",Fraxinus,pennsylvanica,,49.6,155.74,82,61,252.99,2T,Mead
+"Ash, Green",Fraxinus,pennsylvanica,,51,160.14,77,61,252.39,2T,Denver
+"Ash, Green",Fraxinus,pennsylvanica,,50.9,159.83,67,92,249.83,2T,Grand Junction
+"Ash, Singleleaf",Fraxinus,anomala,,17.6,55.26,30,18,89.76,1,Gateway
+"Ash, White",Fraxinus,americana,,46.2,145.07,80,71,242.82,1T,Fort Collins
+"Ash, White",Fraxinus,americana,,43.5,136.59,82,76,237.59,1T,Denver
+"Ash, White",Fraxinus,americana,,46,144.44,70,82,234.94,1T,Fort Collins
+"Ash, White",Fraxinus,americana,,46.9,147.27,56,72,221.27,3T,Cedaredge
+"Aspen, Bigtooth",Populus,grandidentatum,,26,81.64,58,56,153.64,1,Brighton
+"Aspen, Quaking",Populus,tremuloides,,38.7,121.52,91,37,221.77,1T,San Juan N.F.
+"Aspen, Quaking",Populus,tremuloides,,32.2,101.11,109,33.5,218.48,1T,Rio Grande N.F.
+"Aspen, Quaking",Populus,tremuloides,,36.9,115.87,96,28,218.87,1T,Clark
+"Aspen, Quaking",Populus,tremuloides,,29.4,92.32,106,33,206.57,3T,Rio Grande N.F.
+"Aspen, Quaking",Populus,tremuloides,,42.8,134.39,62,32,204.39,3T,San Juan N.F.
+Baldcypress,Taxodium,distichum,,29,91.06,61,46,163.56,1,Greeley
+Baldcypress,Taxodium,distichum,,34,106.76,38,30,152.26,2,Fort Collins
+Baldcypress,Taxodium,distichum,,24.5,76.93,51,36,136.93,3,Canon City
+"Beech ,Rivers Purple",Fagus,sylvatica,Riversii',14.8,46.47,43,37,98.72,1,Denver
+"Beech, American",Fagus,grandifolia,,24,75.36,49,44,135.36,1,Boulder
+"Beech, Colomnar European",Fagus,sylvatica,Dawyck',18.8,59.03,32,14,94.53,1,Denver
+"Beech, Copper",Fagus,sylvatica,'Atropunicea',37.5,117.75,55,60,187.75,1,Denver
+"Beech, Copper",Fagus,sylvatica,'Atropunicea',36.1,113.35,48,46,172.85,2,Denver
+"Beech, European",Fagus,sylvatica,,32.4,101.74,60,60,176.74,1T,Denver
+"Beech, European",Fagus,sylvatica,,37.7,118.38,43,40,171.38,1T,Denver
+"Beech, European",Fagus,sylvatica,,33,103.62,47,54,164.12,3,Denver
+"Beech, European Weeping",Fagus,sylvatica,'Pendula',13.8,43.33,39,35,91.08,1,Denver
+"Beech, European Weeping",Fagus,sylvatica,'Pendula',12.8,40.19,19,32,67.19,2,Denver
+"Beech, Fernleaf (Cutleaf) European",Fagus,sylvatica,Asplenifolia',16.9,53.07,34,38,96.57,1,Denver
+"Beech, Fernleaf (Cutleaf) European",Fagus,sylvatica,Asplenifolia',7.9,24.81,17,19,46.56,2T,Denver
+"Beech, Fernleaf (Cutleaf) European",Fagus,sylvatica,Asplenifolia',6.5,20.41,22,16,46.41,2T,Denver
+"Beech, Tri-color",Fagus,sylvatica,'Tricolor',14.3,44.9,36,29,88.15,1,Denver
+"Beech, Tri-color",Fagus,sylvatica,'Tricolor',12.7,39.88,33,30,80.38,2T,Denver
+"Beech, Tri-color",Fagus,sylvatica,'Tricolor',12.9,40.51,31,30,79.01,2T,Denver
+"Beech, Tri-color",Fagus,sylvatica,'Tricolor',11,34.54,34,31,76.29,4T,Denver
+"Beech, Tri-color",Fagus,sylvatica,'Tricolor',8.6,27.0,41,35,76.75,4T,Wheat Ridge
+"Birch, Cutleaf Weeping",Betula,pendula,'Gracilis',31.4,98.6,54,54,166.1,1,Denver
+"Birch, Cutleaf Weeping",Betula,pendula,'Gracilis',28.6,89.8,60,40,159.8,2,Denver
+"Birch, Paper",Betula,papyrifera,andrewsii,6.4,20.1,44,33,72.35,1,Boulder Co.
+"Birch, Paper",Betula,papyrifera,andrewsii,6.7,21.04,38,34,67.54,2,Boulder Co.
+"Birch, River",Betula,nigra,,35.9,112.73,51,60,178.73,1,Denver
+"Birch, River",Betula,nigra,,24.5,76.93,55,60,146.93,2,Greeley
+"Birch, Heritage River",Betula,nigra,'Heritage',21.9,68.77,52,52,133.77,3T,Denver
+"Birch, River",Betula,nigra,,24,75.36,42,48,129.36,3T,Denver
+"Birch, River",Betula,nigra,,21.5,67.51,47,42,125.01,3T,Denver
+"Birch, Western River",Betula,occidentalis,,6.1,19.15,25,31,51.9,1,Rocky Mtn. N.P.
+Boxelder,Acer,negundo,,83,260.62,63,72,341.62,1,Orchard City
+Boxelder,Acer,negundo,,79,248.06,50,83,318.81,2,Palisade
+Boxelder,Acer,negundo,,47.5,149.15,42,60,206.15,3T,Englewood
+Boxelder,Acer,negundo,,46.1,144.75,45,46,201.25,3T,Pueblo
+"Boxelder, Variegated",Acer,negundo,Variegatum',19.1,59.97,32,36,100.97,1,Denver
+"Boxelder, Variegated",Acer,negundo,'Variegatum',13.2,41.45,29,28,77.45,2T,Denver
+"Boxelder, Variegated",Acer,negundo,'Variegatum',12,37.68,32,28,76.68,2T,Westminster
+"Buckeye, Ohio",Aesculus,glabra,,37.6,118.06,71,41,199.31,1,Denver
+"Buckeye, Ohio",Aesculus,glabra,,28.7,90.12,58,44,159.12,2T,Fort Collins
+"Buckeye, Ohio",Aesculus,glabra,,27.5,86.35,60,39,156.1,2T,Fort Collins
+"Buckeye, Ohio",Aesculus,glabra,,29,91.06,52,39,152.81,2T,Wheat Ridge
+"Buckeye, Ohio",Aesculus,glabra,,30,94.2,52,41,156.45,2T,Colorado Springs
+"Buckeye, Ohio",Aesculus,glabra,,29.3,92.0,43,30,142.5,4,Denver
+"Buckeye, Yellow",Aesculus,octandra,,37.9,119.01,67,48,198.01,1T,Denver
+"Buckeye, Yellow",Aesculus,octandra,,38.9,122.15,62,51,196.9,1T,Denver
+"Buckeye, Yellow",Aesculus,octandra,,32,100.48,79,30,186.98,3,Boulder
+"Buckeye, Yellow",Aesculus,octandra,,30.3,95.14,71,44,177.14,4,Denver
+"Buckeye, Yellow",Aesculus,octandra,,33.5,105.19,59,47,175.94,5,Denver
+"Buckeye, Yellow",Aesculus,octandra,,28,87.92,65,34,161.42,6,Denver
+Buckthorn,Rhamnus,cathartica,,16.3,51.18,28,27,85.93,1,Denver
+"Buckthorn, Sea",Hippophae,rhamnoides,,10.5,32.97,14,9,49.22,1,Fort Collins
+Butternut,Juglans,cinerea,,50.5,158.57,71,75,248.32,1,Fort Collins
+Butternut,Juglans,cinerea,,47,147.58,56,60,218.58,2,Fort Collins
+Castor Aralia,Kalopanax,septemlobus,,6.7,21.04,20,16,45.04,1,Denver
+"Catalpa, Chinese",Catalpa,ovata,,19.6,61.54,40,30,109.04,1T,Denver
+"Catalpa, Chinese",Catalpa,ovata,,15.5,48.67,50,32,106.67,1T,Denver
+"Catalpa, Chinese",Catalpa,ovata,,15.6,48.98,31,22,85.48,3,Denver
+"Catalpa, Northern (Western)",Catalpa,speciosa,,83.8,263.13,55,61,333.38,1,Loveland
+"Catalpa, Northern (Western)",Catalpa,speciosa,,72.8,228.59,59,47,299.34,2,Loveland
+"Catalpa, Northern (Western)",Catalpa,speciosa,,57.7,181.18,68,60,264.18,3,Denver
+"Catalpa, Umbrella",Catalpa,bignonioides,,41.7,130.94,15,20,150.94,1,Grand Junction
+"Catalpa, Umbrella",Catalpa,bignonioides,,35.7,112.1,16,26,134.6,2,Grand Junction
+Cedar of Lebanon,Cedrus,libani,,21,65.94,45,34,119.44,1,Denver
+Cedar of Lebanon,Cedrus,libani,,15.3,48.04,34,31,89.79,2T,Denver
+Cedar of Lebanon,Cedrus,libani,,12.7,39.88,42,25,88.13,2T,Denver
+Cedar of Lebanon,Cedrus,libani,,14.3,44.9,34,28,85.9,2T,Denver
+"Cedar, Blue Atlas",Cedrus,atlantica,'Glauca',17.6,55.26,42,33,105.51,1,Grand Junction
+"Cedar, Blue Atlas",Cedrus,atlantica,'Glauca',14.7,46.16,38,33,92.41,2,Westminster
+"Cedar, Blue Atlas",Cedrus,atlantica,Glauca',13.2,41.45,32,39,83.2,3,Denver
+"Cedar, Blue Atlas",Cedrus,atlantica,'Glauca',12,37.68,31,16,72.68,4,Denver
+"Cedar, Incense",Calocedrus,decurrens,,21.5,67.51,52,23,125.26,1T,Cedaredge
+"Cedar, Incense",Calocedrus,decurrens,,24.8,77.87,42,20,124.87,1T,Cedaredge
+"Cedar, Incense",Calocedrus,decurrens,,18.1,56.83,43,18,104.33,3T,Grand Junction
+"Cedar, Incense",Calocedrus,decurrens,,21.7,68.14,32,19,104.89,3T,Cedaredge
+"Cedar, Weeping Alaskan (Nootka)",Callitropsis (Chamaecyparis,nootkatensis,'Pendula',11.3,35.48,25,16,64.48,1,Fort Collins
+"Cedar, Weeping Alaskan (Nootka)",Callitropsis (Chamaecyparis,nootkatensis,'Pendula',8.5,26.69,27,13,56.94,2T,Longmont
+"Cedar, Weeping Alaskan (Nootka)",Callitropsis (Chamaecyparis,nootkatensis,'Pendula',7.1,22.29,26,19,53.04,2T,Denver
+"Cedar, Weeping Alaskan (Nootka)",Callitropsis (Chamaecyparis,nootkatensis,'Pendula',6.2,19.47,,16,,,Denver
+"Cherry, Birchbark",Prunus,serrula,Tibetica',25.2,79.13,44,54,136.63,1,Grand Junction
+"Cherry, Black",Prunus,serotina,,38.6,121.2,69,37,199.45,1,Denver
+"Cherry, Black",Prunus,serotina,,28.9,90.75,47,49,150.0,2,Colorado Springs
+"Cherry, Black",Prunus,serotina,,26.4,82.9,44,31,134.65,3,Denver
+"Cherry, Des Fontaines",Prunus,x fontainesiana,,27,84.78,55,46,151.28,1,Fort Collins
+"Cherry, Mahalab",Prunus,mahaleb,,39.2,123.09,42,57,179.34,1,Englewood
+"Cherry, Mahalab",Prunus,mahaleb,,40,125.6,29,40,164.6,2,Fort Collins
+"Cherry, Weeping",Prunus,subhirtella,Pendula',14.4,45.22,26,24,77.22,1,Grand Junction
+"Cherry, Yellow Sweet",Prunus,avium,,28.5,89.49,41,43,141.24,1,Lakewood
+"Cherry, Yellow Sweet",Prunus,avium,,22.9,71.91,35,32,114.91,2,Denver
+"Chokecherry, Amur",Prunus,maackii,,12.5,39.25,19,22,63.75,1,Denver
+"Chokecherry, Amur",Prunus,maackii,,7.75,24.34,23,24,53.34,2,Denver
+"Chokecherry, Native",Prunus,virginiana,,8,25.12,17,12,45.12,1,Aspen
+"Coffeetree, Kentucky",Gymnocladus,dioicus,,46.7,146.64,84,64,246.64,1,Pueblo
+"Coffeetree, Kentucky",Gymnocladus,dioicus,,41,128.74,70,60,213.74,2,Denver
+"Coffeetree, Kentucky",Gymnocladus,dioicus,,34.2,107.39,81,35,197.14,3,Greeley
+"Corktree, Amur",Phellodendron,amurense,,34.8,109.27,47,68,173.27,1,Greeley
+"Corktree, Amur",Phellodendron,amurense,,26.4,82.9,30,46,124.4,2T,Greeley
+"Corktree, Amur",Phellodendron,amurense,,20,62.8,48,40,120.8,2T,Fort Collins
+"Corktree, Amur",Phellodendron,amurense,,23.8,74.73,29,37,112.98,4,Denver
+"Cottonwood, Fremont",Populus,fremontii,,106.8,335.35,77,121,442.6,1,Cortez
+"Cottonwood, Fremont",Populus,fremontii,,105.2,330.33,81,73,429.58,2,Cortez
+"Cottonwood, Fremont",Populus,fremontii,,87.3,274.12,50,96,348.12,3,Cortez
+"Cottonwood, Lanceleaf",Populus,x acuminata,,82.1,257.79,93,108,377.79,1T,Fort Collins
+"Cottonwood, Lanceleaf",Populus,x acuminata,,81.2,254.97,95,75,368.72,1T,Timnath
+"Cottonwood, Narrowleaf",Populus,angustifolia,,70.3,220.74,82,74,321.24,1T,Ouray
+"Cottonwood, Narrowleaf",Populus,angustifolia,,63.7,200.02,100,73,318.27,1T,Lake City
+"Cottonwood, Narrowleaf",Populus,angustifolia,,62.3,195.62,90,81,305.87,3,Gunnison
+"Cottonwood, Narrowleaf",Populus,angustifolia,,58.9,184.95,95,59,294.7,4,Durango
+"Cottonwood, Narrowleaf",Populus,angustifolia,;,64.2,201.59,79,55,294.34,4,Durango
+"Cottonwood, Narrowleaf",Populus,angustifolia,,52.5,164.85,102,77,286.1,4T,Aspen
+"Cottonwood, Narrowleaf",Populus,angustifolia,,50,157,115,48,284,6,San Juan N.F.
+"Cottonwood, Plains",Populus,sargentii,,111,348.54,88,107,463.29,1T,Fort Collins
+"Cottonwood, Plains",Populus,sargentii,,111.1,348.85,83,103,457.6,1T,Arvada
+"Cottonwood, Plains",Populus,sargentii,,115.9,363.93,64,86,449.43,2T,Montrose
+"Cottonwood, Plains",Populus,sargentii,,106.5,334.41,79,113,441.66,2T,Fort Collins
+"Cottonwood, Plains",Populus,sargentii,,110,345.4,70,83,436.15,2T,Fort Collins
+"Cottonwood, Plains",Populus,sargentii,,91.4,287.0,108,90,417.5,4T,Canon City
+"Cottonwood, Plains",Populus,sargentii,,102.5,321.85,70,90,414.35,4T,Hudson
+"Cottonwood, Rio Grande",Populus,deltoides,wislizenii,103.6,325.3,115,80,460.3,1,Durango
+"Cottonwood, Rio Grande",Populus,deltoides,wislizenii,102.3,321.22,93,87,435.97,2T,Durango
+"Cottonwood, Rio Grande",Populus,deltoides,wislizenii,101.5,318.71,85,79,423.46,2T,Delta
+Crabapple,Malus,species,ascendant',41.2,129.37,43,46,183.87,1,Durango
+Crabapple,Malus,species,,27.4,86.04,35,38,130.54,2T,Denver
+Crabapple,Malus,species,,23.5,73.79,46,35,128.54,2T,Denver
+"Crabapple, Weeping",Malus,species,'Pendula',22.6,70.96,19,28,96.96,1,Denver
+"Crabapple, Weeping",Malus,species,'Louisa',17,53.38,23,22,81.88,2,Boulder
+"Crabapple, Weeping",Malus,x gloriosa,Oekonomierat Echtermeyer',16.7,52.44,16,20,73.44,3T,Denver
+"Crabapple, Weeping",Malus,species,'Pendula',14,43.96,18,26,68.46,3T,Golden
+"Cypress, Arizona",Cupressus,arizonica,,18.8,59.03,46,31,112.78,1,Grand Junction
+"Cypress, Arizona",Cupressus,arizonica,,19,59.66,40,25,105.91,2,Denver
+"Cypress, Arizona",Cupressus,arizonica,,18,56.52,38,23,100.27,3T,Grand Junction
+"Cypress, Arizona",Cupressus,arizonica,,18.3,57.46,34,28,98.46,3T,Grand Junction
+"Cypress, Arizona",Cupressus,arizonica,,17,53.38,36,27,96.13,3T,Grand Junction
+"Cypress, Arizona",Cupressus,arizonica,,17.4,54.64,26,23,86.39,5,Grand Junction
+"Cypress, Weeping Arizona",Cupressus,arizonica,Raywood's Weeping,8.8,27.63,26,10,56.13,1,Denver
+"Cypress, Modoc (Baker)",Hesperocyparis,bakeri,,21.7,68.14,46,25,120.39,1,Denver
+"Cypress, Modoc (Baker)",Hesperocyparis,bakeri,,11.8,37.05,31,17,72.3,2,Fort Collins
+"Dogwood, Cornelian Cherry",Cornus,mas,,9.8,30.77,19,22,55.27,1T,Denver
+"Dogwood, Cornelian Cherry",Cornus,mas,,8.8,27.63,21,24,54.63,1T,Denver
+"Dogwood, Cornelian Cherry",Cornus,mas,,6.3,19.78,19,19,43.53,2,Denver
+"Dogwood, Japanese",Cornus,kousa,chinensis 'Milky Way',6,18.84,9,13,31.09,1,Denver
+"Dogwood, Pink",Cornus,florida,'Rubra',7.5,23.55,23,17,50.8,1,Denver
+Douglas-Fir,Pseudotsuga,menziesii,glauca,81.4,255.6,68,71,341.35,1,Poncha Springs
+Douglas-Fir,Pseudotsuga,menziesii,glauca,67.5,211.95,100,43,322.7,2,South Fork
+"Elderberry, Canadian",Sambucus,canadadensis,,9.6,30.14,16,16,50.14,1,Model
+"Elm, American",Ulmus,americana,,71,222.94,98,114,349.44,1,Denver
+"Elm, American",Ulmus,americana,,66.3,208.18,97,82,325.68,2,Olney Springs
+"Elm, American",Ulmus,americana,,62,194.68,96,95,314.43,3T,Fort Collins
+"Elm, American",Ulmus,americana,,63.2,198.45,84,104,308.45,3T,Lakewood
+"Elm, Weeping American",Ulmus,americana,pendula,41.6,130.62,50,81,200.87,1,Denver
+"Elm, Camperdown",Ulmus,glabra,camperdownii,26.1,81.95,29,32,118.95,1,Mancos
+"Elm, Camperdown",Ulmus,glabra,camperdownii,27.5,86.35,15,27,108.1,2,Fort Collins
+"Elm, David",Ulmus,davidiana,,19.9,62.49,39,43,112.24,1,Fort Collins
+"Elm, English",Ulmus,procera,,63,197.82,103,65,317.07,1,Fort Collins
+"Elm, English",Ulmus,procera,,58.2,182.75,95,69,295.0,2T,Ordway
+"Elm, English",Ulmus,procera,,62.3,195.62,73,82,289.12,2T,La Junta
+"Elm, English",Ulmus,procera,,61.2,192.17,69,60,276.17,4,La Junta
+"Elm, English",Ulmus,procera,,58.1,182.43,66,58,262.93,5T,La Junta
+"Elm, English",Ulmus,procera,,57,178.98,66,66,261.48,5T,La Junta
+"Elm, English",Ulmus,procera,,57,178.98,68,55,260.73,5T,La Junta
+"Elm, English",Ulmus,procera,,54.3,170.5,72,57,256.75,5T,La Junta
+"Elm, English",Ulmus,procera,,57.5,180.55,58,58,253.05,6T,La Junta
+"Elm, English",Ulmus,procera,,50,157,82,51,251.75,6T,Wheat Ridge
+"Elm, English",Ulmus,procera,,54,169.56,69,53,251.81,6T,La Junta
+"Elm, Japanese",Ulmus,davidiana,Japonica,23.3,73.16,50,37,132.41,1,Denver
+"Elm, Lacebark",Ulmus,parvifolia,,25,78.5,52,53,143.75,1T,Rocky Ford
+"Elm, Lacebark",Ulmus,parvifolia,,22,69.08,65,36,143.08,1T,Boulder
+"Elm, Lacebark",Ulmus,parvifolia,,17.1,53.69,42,34,104.19,3,Westminster
+"Elm, Lacebark",Ulmus,parvifolia,,15,47.1,44,39,100.85,4,Fort Collins
+"Elm, Rock",Ulmus,thomasii,,37.3,117.12,89,80,226.12,1,Fort Collins
+"Elm, Siberian",Ulmus,pumila,,81.5,255.91,85,94,364.41,1,Grand Junction
+"Elm, Siberian",Ulmus,pumila,,78.4,246.18,75,104,347.18,2T,La Junta
+"Elm, Siberian",Ulmus,pumila,,68.4,214.78,98,105,339.03,2T,Fort Collins
+"Elm, Siberian",Ulmus,pumila,,68.9,216.35,84,94,323.85,4,Atwood
+"Elm, Siberian",Ulmus,pumila,,57,178.98,102,77,300.23,5,Canon City
+"Elm, Slippery(Red)",Ulnus,rubra,,60.4,189.66,75,92,287.66,1,Fort Collins
+"Elm, Wych",Ulnus,glabra,,56.1,176.15,73,44,260.15,1,Denver
+"Evodia, Korean(BeeBee)",Tetradium,daniellii,,11.8,37.05,34,24,77.05,1,Fort Collins
+"Evodia, Korean(BeeBee)",Tetradium,daniellii,,3.3,10.36,16,13,29.61,2,Denver
+"Filbert, Turkish",Corylus,colurna,,24.5,76.93,48,40,134.93,1,Fort Collins
+"Filbert, Turkish",Corylus,colurna,,22,69.08,50,30,126.58,2T,Boulder
+"Filbert, Turkish",Corylus,colurna,,22.7,71.28,44,39,125.03,2T,Denver
+"Filbert, Turkish",Corylus,colurna,,18,56.52,54,29,117.77,4T,Denver
+"Filbert, Turkish",Corylus,colurna,,16.5,51.81,43,33,103.06,4T,Denver
+"Filbert, Turkish",Corylus,colurna,,17.8,55.89,40,28,102.89,4T,Westminster
+"Fir, Balsam",Abies,balsamea,,10.4,32.66,40,15,76.41,1,Castlerock
+"Fir, Grand",Abies,grandis,,4.6,14.44,21,11,38.19,1,Denver
+"Fir, Subalpine",Abies,lasiocarpa,,45.3,142.24,106,27,254.99,1,White River N.F.
+"Fir, Subalpine",Abies,lasiocarpa,,31.5,98.91,122,20,225.91,2,San Juan N.F.
+"Fir, Subalpine",Abies,lasiocarpa,,26.1,81.95,127,16,212.95,3,San Juan N.F.
+"Fir, Subalpine",Abies,lasiocarpa,,26.7,83.84,117,18,205.34,4,San Juan N.F.
+"Fir, White",Abies,concolor,,50.2,157.63,156,30,321.13,1T,San Juan N.F.
+"Fir, White",Abies,concolor,,52.1,163.59,144,30,315.09,1T,San Juan N.F.
+"Fir, White",Abies,concolor,,50.6,158.88,138,23,302.63,1T,San Juan N.F.
+"Fir, White",Abies,concolor,,37.3,117.12,164,27,287.87,3T,San Juan N.F.
+"Fir, White",Abies,concolor,,51.4,161.4,102,48,275.4,3T,Canon City
+"Fir, White",Abies,concolor,,53.5,167.99,96,32,271.99,3T,San Juan N.F.
+"Fringetree, Chinese",Chionanthus,retusus,,33.2,104.25,57,52,174.25,1,Pueblo
+Ginkgo,Ginkgo,biloba,,32.3,101.42,43,34.5,153.05,1,Canon City
+Ginkgo,Ginkgo,biloba,,24.5,76.93,58,37,144.18,2,Denver
+Ginkgo,Ginkgo,biloba,,25,78.5,46,40,134.5,3T,Palisade
+Ginkgo,Ginkgo,biloba,,21,65.94,60,31,133.69,3T,Denver
+Golden Chaintree,Laburnum,x watereri,Vossii',11.5,36.11,25,11,63.86,1,Denver
+Golden Chaintree,Laburnum,x watereri,Vossii',7.1,22.29,28,13,53.54,2,Denver
+Golden Rain Tree,Koelreuteria,paniculata,,25.5,80.07,49,49,141.32,1,Denver
+Golden Rain Tree,Koelreuteria,paniculata,,23.6,74.1,44,33,126.35,2T,Grand Junction
+Golden Rain Tree,Koelreuteria,paniculata,,24.6,77.24,34,49,123.49,2T,Denver
+Golden Rain Tree,Koelreuteria,paniculata,,23.1,72.53,35,41,117.78,4T,Denver
+Golden Rain Tree,Koelreuteria,paniculata,,21.5,67.51,38,44,116.51,4T,Brighton
+Hackberry,Celtis,occidentalis,,46.2,145.07,95,78,259.57,1T,Loveland
+Hackberry,Celtis,occidentalis,,53.6,168.3,68,68,253.3,1T,Greeley
+Hackberry,Celtis,occidentalis,,50,157,76,63,248.75,1T,Denver
+Hackberry,Celtis,occidentalis,,44,138.16,72,63,225.91,3,Fort Collins
+"Hackberry, Netleaf",Celtis,reticulata,,29.7,93.26,32,41,135.51,1,Springfield
+"Hackberry, Netleaf",Celtis,reticulata,,20.6,64.68,33,30,105.18,2T,Springfield
+"Hackberry, Netleaf",Celtis,reticulata,,20.2,63.43,32,30,102.93,2T,Springfield
+"Hackberry, Netleaf",Celtis,reticulata,,20.2,63.43,31,31,102.18,2T,Model
+"Hackberry, Netleaf",Celtis,reticulata,,21,65.94,25,36,99.94,3T,Kim
+"Hackberry, Netleaf",Celtis,reticulata,,19.5,61.23,28,25,95.48,3T,Model
+"Hackberry, Netleaf",Celtis,reticulata,,16.9,53.07,32,25,91.32,4T,Model
+"Hackberry, Netleaf",Celtis,reticulata,,18,56.52,29,25,91.77,4T,Model
+"Hackberry, Netleaf",Celtis,reticulata,,17.8,55.89,25,26,87.39,6,Kim
+"Hackberry, Sugar",Celtis,laevigata,,39.1,122.77,75,51,210.52,1T,Denver
+"Hackberry, Sugar",Celtis,laevigata,,34.4,108.02,88,41,206.27,1T,Denver
+Hawthorn,Crataegus,species,,24.5,76.93,41,40,127.93,1,Boulder
+"Hawthorn, Cerro",Crataegus,erythropoda,,8.2,25.75,15,14,44.25,1,Fort Collins
+"Hawthorn, Cockspur",Crataegus,crus-galli,,12.2,38.31,23,24,67.31,1,Denver
+"Hawthorn, Downy",Crataegus,mollis,,36,113.04,27,48,152.04,1T,Denver
+"Hawthorn, Downy",Crataegus,mollis,,33.6,105.5,37,44,153.5,1T,Denver
+"Hawthorn, Downy",Crataegus,mollis,,30.4,95.46,37,50,144.96,3,Denver
+"Hawthorn, Downy",Crataegus,mollis,,27,84.78,32,52,129.78,4,Greeley
+"Hawthorn, Russian",Crataegus,ambigua,,6,18.84,11,16,33.84,1,Cortez
+"Hemlock, Eastern",Tsuga,canadadensis,,8.6,27.0,42,20,74.0,1,Boulder
+"Hickory, Bitternut",Carya,cordiformis,,10.3,32.34,38,32,78.34,1,Fort Collins
+"Hickory, Shagbark",Carya,ovata,,27.1,85.09,63,46,159.59,1,Loveland
+"Hickory, Shagbark",Carya,ovata,,22.2,69.71,67,48,148.71,2,Loveland
+"Hickory, Shagbark",Carya,ovata,,19.2,60.29,66,45,137.54,3,Fort Collins
+"Hickory, Shellbark",Carya,laciniosa,,22,69.08,58,44,138.08,1,Boulder
+"Hickory, Shellbark",Carya,laciniosa,,16,50.24,46,30,103.74,2,Boulder
+"Hickory, Shellbark",Carya,laciniosa,,14.2,44.59,33,36,86.59,3,Fort Collins
+"Holly, American",Ilex,opaca,,6.4,20.1,35,18,59.6,1T,Denver
+"Holly, American",Ilex,opaca,,10.9,34.23,20,16,58.23,1T,Denver
+"Honeylocust, Thornless",Gleditsia,triacanthos,inermis,47,147.58,84,63,247.33,1T,Denver
+"Honeylocust, Thornless",Gleditsia,triacanthos,inermis,44,138.16,88,69,243.41,1T,Fort Collins
+"Honeylocust, Thornless",Gleditsia,triacanthos,inermis,45.25,142.09,82,74,242.59,1T,Denver
+"Honeylocust, Thorned",Gleditsia,triacanthos,,48.1,151.03,76,58,241.53,1T,Denver
+"Honeylocust, Thornless",Gleditsia,triacanthos,inermis,47.8,150.09,74,65,240.34,1T,Pueblo
+"Honeylocust, Thornless",Gleditsia,triacanthos,inermis,46,144.44,79,51,236.19,1T,Fort Collins
+"Hophornbeam, American",Ostrya,virginiana,,11.9,37.37,35,21,77.62,1,Denver
+"Hophornbeam, American",Ostrya,virginiana,,9.1,28.57,20,23,54.32,2T,Fort Collins
+"Hophornbeam, American",Ostrya,virginiana,,6.4,20.1,29,17,53.35,2T,Denver
+"Hophornbeam, American",Ostrya,virginiana,,5.2,16.33,17,16,37.33,4,Denver
+"Hoptree, Common (Wafer Ash)",Ptelea,trifoliata,,19.1,59.97,23,26,89.47,1,Fort Collins
+"Hoptree, Common (Wafer Ash)",Ptelea,trifoliata,,7.9,24.81,13,14,41.31,2T,Denver
+"Hoptree, Common (Wafer Ash)",Ptelea,trifoliata,,7.1,22.29,16,20,43.29,2T,Denver
+"Hoptree, Common (Wafer Ash)",Ptelea,trifoliata,,5.7,17.9,18,19,40.65,2T,Westminster
+"Hornbeam, American",Carpinus,caroliniana,,11.2,35.17,30,31,72.92,1T,Denver
+"Hornbeam, American",Carpinus,caroliniana,,11,34.54,29,30,71.04,1T,Denver
+"Hornbeam, American",Carpinus,caroliniana,,10.2,32.03,30,20,67.03,3T,Denver
+"Hornbeam, American",Carpinus,caroliniana,,10.2,32.03,30,19,66.78,3T,Denver
+"Hornbeam, American",Carpinus,caroliniana,,10.3,32.34,22,30,61.84,5,Denver
+"Hornbeam, Columnar European",Carpinus,betulus,'Fastigiata',19.4,60.92,53,27,120.67,1,Denver
+"Hornbeam, Columnar European",Carpinus,betulus,'Fastigiata',19.9,62.49,45,30,114.99,2,Denver
+"Hornbeam, Columnar European",Carpinus,betulus,'Fastigiata',15.5,48.67,31,22,85.17,3T,Boulder
+"Hornbeam, Columnar European","Hornbeam, Columnar European",betulus,'Fastigiata',14.1,44.27,31,31,83.02,3T,Boulder
+"Hornbeam, Columnar European","Hornbeam, Columnar European",betulus,'Fastigiata',13.5,42.39,33,23,81.14,3T,Boulder
+"Hornbeam, Columnar European","Hornbeam, Columnar European",betulus,'Fastigiata',13.9,43.65,31,23,80.4,3T,Denver
+Horsechestnut,Aesculus,hippocastanum,,46.5,146.01,57,62,218.51,1,Cedaredge
+Horsechestnut,Aesculus,hippocastanum,,39.8,124.97,68,56,206.97,2,Canon City
+Horsechestnut,Aesculus,hippocastanum,,41.3,129.68,53,56,196.68,3,Denver
+"Horsechestnut, Red",Aesculus,carnea,,15.9,49.93,23,22,78.43,1,Denver
+Jujube,Ziziphus,jujuba,,10.5,32.97,24,22,62.47,1T,Grand Junction
+Jujube,Ziziphus,jujuba,,9.8,30.77,25,23,61.52,1T,Grand Junction
+Jujube,Ziziphus,jujuba,,9.3,29.2,22,17,55.45,3,Denver
+"Juniper, Alligator",Juniperus,deppeana,,13.8,43.33,15,15,62.08,1,Fort Collins
+"Juniper, Alligator",Juniperus,deppeana,,11.3,35.48,20,16,59.48,2,Fort Collins
+"Juniper, One-seed",Juniperus,monosperma,,41.9,131.57,20,24,157.57,1T,Walsenburg
+"Juniper, One-seed",Juniperus,monosperma,,39.8,124.97,26,26,157.47,1T,Colorado Springs
+"Juniper, One-seed",Juniperus,monosperma,,28.3,88.86,40,33,137.11,3,Comanche Grasslands
+"Juniper, Rocky Mountain",Juniperus,scopulorum,,82.8,259.99,38,40,307.99,1,Livermore
+"Juniper, Rocky Mountain",Juniperus,scopulorum,,53.5,167.99,42,48,221.99,2,Gardner
+"Juniper, Rocky Mountain",Juniperus,scopulorum,,42.66,133.95,40,40,183.95,3T,Gardner
+"Juniper, Rocky Mountain",Juniperus,scopulorum,,32,100.48,72,32,180.48,3T,Denver
+"Juniper, Rocky Mountain",Juniperus,scopulorum,,35.8,112.41,47,34,167.91,5T,Denver
+"Juniper, Rocky Mountain",Juniperus,scopulorum,,37.1,116.49,40,24,162.49,5T,Durango
+"Juniper, Utah",Juniperus,osteosperma,,34.3,107.7,35,44,153.7,1,Colorado Nat'. Monument
+"Juniper, Western",Juniperus,occidentalis,,10.8,33.91,25,17,63.16,1,Denver
+Katsura Tree,Cercidiphyllum,japonicum,,13,40.82,42,26,89.32,1,Fort Collins
+Katsura Tree,Cercidiphyllum,japonicum,,13,40.82,26,16,61,2,Fort Collins
+"Larch, European",Larix,decidua,,39.5,124.03,81,53,218.28,1,Fort Collins
+"Larch, European",Larix,decidua,,33.1,103.93,81,46,196.43,2T,Denver
+"Larch, European",Larix,decidua,,34.4,108.02,74,54,195.52,2T,Denver
+"Larch, Siberian",Larix,siberica,,12.1,37.99,36,22,79.49,1,Fort Collins
+"Larch, Siberian",Larix,siberica,Conica',5.3,16.64,27,10,46.14,2,Denver
+"Larch, Western",Larix,occidentalis,,5.5,17.27,22,8,41.27,1,Fort Collins
+"Linden, American",Tilia,americana,,48,150.72,105,66,272.22,1,Fort Collins
+"Linden, American",Tilia,americana,,52.6,165.16,75,59,254.91,2T,Denver
+"Linden, American",Tilia,americana,,48.4,151.98,88,58,254.48,2T,Denver
+"Linden, American",Tilia,americana,,46.8,146.95,73,52,232.95,4T,Denver
+"Linden, American",Tilia,americana,,39.8,124.97,97,46,233.47,4T,Wheat Ridge
+"Linden, American",Tilia,americana,,34.5,108.33,66,57,188.58,6T,Lafayette
+"Linden, American",Tilia,americana,,34.5,108.33,68,44,187.33,6T,Lafayette
+"Linden, European",Tilia,x europaea,,35.4,111.16,48,46,170.66,1T,Colorado Springs
+"Linden, European",Tilia,x europaea,,36,113.04,48,35,169.79,1T,Colorado Springs
+"Linden, Littleleaf",Tilia,cordata,,52,163.28,72,48,247.28,1,Fort Collins
+"Linden, Littleleaf",Tilia,cordata,,45,141.3,59,50,212.8,2,Boulder
+"Linden, Littleleaf",Tilia,cordata,,39,122.46,69,50,203.96,3,Denver
+"Linden, Silver",Tilia,tomentosa,,20.5,64.37,62,34,134.87,1,Fort Collins
+"Linden, Silver",Tilia,tomentosa,,24,75.36,53,38,137.86,2,Brighton
+"Linden, Silver",Tilia,tomentosa,,21.4,67.2,39,38,115.7,3,Denver
+"Linden, White",Tilia,heterophylla,,48.4,151.98,46,66,214.48,1,Denver
+"Linden, White",Tilia,heterophylla,,36,113.04,82,44,206.04,2,Denver
+"Linden, White",Tilia,heterophylla,,27,84.78,63,55,161.53,3T,Denver
+"Linden, White",Tilia,heterophylla,,26.4,82.9,62,46,156.4,3T,Denver
+"Linden, White",Tilia,heterophylla,,25.2,79.13,66,41,155.38,3T,Denver
+"Locust, Black",Robinia,pseudoacacia,,58,182.12,75,59,271.87,1,Durango
+"Locust, Black",Robinia,pseudoacacia,,50.5,158.57,73,44,242.57,2,Wheat Ridge
+"Locust, Black",Robinia,pseudoacacia,,47.8,150.09,62,43,222.84,3T,Arvada
+"Locust, Black",Robinia,pseudoacacia,,50.8,159.51,50,36,218.51,3T,Boulder
+"Locust, New Mexico",Robinia,neomexicana,,16.6,52.12,28,25,86.37,1T,Fishers Peak Mesa
+"Locust, New Mexico",Robinia,neomexicana,,15,47.1,33,18,84.6,1T,Fishers Peak Mesa
+"Locust, New Mexico",Robinia,neomexicana,,14,43.96,33,17,81.21,3,Fishers Peak Mesa
+"Maackia, Amur",Maackia,amurensis,,12.5,39.25,30,30,76.75,1,Wheat Ridge
+"Maackia, Amur",Maackia,amurensis,,7.8,24.49,22,20,51.49,2T,Littleton
+"Maackia, Amur",Maackia,amurensis,,7.3,22.92,21,18,48.42,2T,Littleton
+"Maackia, Amur",Maackia,amurensis,,7.3,22.92,20,23,48.67,2T,Denver
+"Magnolia, Cucumber",Magnolia,acuminata,,9.5,29.83,33,22,68.33,1,Fort Collins
+"Magnolia, Saucer",Magnolia,X soulangiana,,17.4,54.64,29,26,90.14,1,Louisville
+"Magnolia, Saucer",Magnolia,x soulangiana,,15.6,48.98,20,30,76.48,2,Denver
+"Magnolia, Saucer",Magnolia,X soulangiana,,14,43.96,22,26,72.46,3,Wheat Ridge
+"Magnolia, Saucer",Magnolia,X soulangiana,,12.9,40.51,20,27,67.26,4T,Loveland
+"Magnolia, Saucer",Magnolia,X soulangiana,,10,31.4,27,34,66.9,4T,Grand Junction
+"Magnolia, Southern",Magnolia,grandiflora,,10.8,33.91,26,24,65.91,1,Lakewood
+"Magnolia, Southern",Magnolia,grandiflora,,7.9,24.81,25,21,55.06,2,Grand Junction
+"Magnolia, Southern",Magnolia,grandiflora,,4.25,13.35,11,12,27.34,2,Denver
+"Magnolia, Sweet Bay",Magnolia,virginiana,,10.4,32.66,14,16,50.66,1,Louisville
+"Magnolia, Sweet Bay",Magnolia,virginiana,,2.7,8.48,18,19,31.23,2,Denver
+"Mahogany, Curleaf Mtn.",Cercocarpus,ledifolius,,16.1,50.55,14,25,70.8,1,Dinousar National Monument
+"Maple, Black",Acer,nigrum,,32,100.48,78,60,193.48,1,Fort Collins
+"Maple, Canyon (Bigtooth)",Acer,grandidentatum,,18.9,59.35,35,35,103.1,1,Wheat Ridge
+"Maple, Canyon (Bigtooth)",Acer,grandidentatum,,17,53.38,35,28,95.38,2,Fort Collins
+"Maple, Canyon (Bigtooth)",Acer,grandidentatum,,15,47.1,38,18,89.6,3,Fort Collins
+"Maple, Chalk",Acer,leucoderme,,6.7,21.04,32,33,61.29,1,Highlands Ranch
+"Maple, Ginnala",Acer,ginnala,,36.8,115.55,24,40,149.55,1,Littleton
+"Maple, Ginnala",Acer,ginnala,,19.5,61.23,49,31,117.98,2,Boulder
+"Maple, Ginnala",Acer,ginnala,,23.5,73.79,27,32,108.79,3,Fort Collins
+"Maple, Hedge",Acer,campestre,,28,87.92,49,35,145.67,1,Boulder
+"Maple, Hedge",Acer,campestre,,23,72.22,50,32,130.22,2,Boulder
+"Maple, Hedge",Acer,campestre,,20.4,64.06,42,26,112.56,3,Denver
+"Maple, Miyabe",Acer,miyabei,,16.9,53.07,40,40,103.07,1T,Fort Collins
+"Maple, Miyabe",Acer,miyabei,,18.1,56.83,33,45,101.08,1T,Fort Collins
+"Maple, Montpelier",Acer,monspessulanum,,20.3,63.74,32,34,104.24,1,Denver
+"Maple, Montpelier",Acer,monspessulanum,,8,25.12,15,14,43.62,2,Denver
+"Maple, Schwedler Norway",Acer,platanoides,Schwedlerii',38.7,121.52,58,50,192.02,1T,Denver
+"Maple, Norway",Acer,platanoides,,38.4,120.58,56,62,192.08,1T,Wheat Ridge
+"Maple, Norway",Acer,platanoides,,35.1,110.21,53,55,176.96,3T,Fort Collins
+"Maple, Schwedler Norway",Acer,platanoides,Schwedlerii',33.8,106.13,56,52,175.13,3T,Longmont
+"Maple, Schwedler Norway",Acer,platanoides,Schwedlerii',34,106.76,53,50,172.26,3T,Wheat Ridge
+"Maple, Norway (Red)",Acer,platanoides,'Crimson King',35.2,110.53,50,43,171.28,3T,Boulder
+"Maple, Norway",Acer,platanoides,,30.5,95.77,59,58,169.27,3T,Wheat Ridge
+"Maple, Norway (Red)",Acer,platanoides,'Crimson King',32,100.48,50,41,160.73,5,Boulder
+"Maple, Norway (Red)",Acer,platanoides,'Crimson King',31,97.34,43,49,152.59,6,Fort Collins
+"Maple, Norway (Variegated)",Acer,platanoides,Drummondii',16.5,51.81,36,33,96.06,1,Glenwood Springs
+"Maple, Norway (Variegated)",Acer,platanoides,'Drummondii',12.2,38.31,29,22,72.81,2,Denver
+"Maple, Norway (Variegated)",Acer,platanoides,'Drummondii',9.5,29.83,32,21,67.08,4,Arvada
+"Maple, Painted",Acer,pictum ssp. mono,,15.3,48.04,28,25,82.29,1,Denver
+"Maple, Paperbark",Acer,griseum,,12.3,38.62,27,22,71.12,1,Denver
+"Maple, Paperbark",Acer,griseum,,9.7,30.46,28,27,65.21,2,Fort Collins
+"Maple, Paperbark",Acer,griseum,,9,28.26,23,19,56.01,3,Denver
+"Maple, Paperbark",Acer,griseum,,7.8,24.49,17,12,44.49,4,Fort Collins
+"Maple, Paperbark",Acer,griseum,,6.5,20.41,19,12,42.41,3T,Denver
+"Maple, Paperbark",Acer,griseum,,6.5,20.41,14,11,37.16,5,Arvada
+"Maple, Red",Acer,rubrum,,25.6,80.38,62,40,152.38,1,Boulder
+"Maple, Red",Acer,rubrum,,24,75.36,57,38,141.86,2,Boulder
+"Maple, Red",Acer,rubrum,,22.7,71.28,55,42,136.78,3,Denver
+"Maple, Red",Acer,rubrum,,20.5,64.37,53,42,127.87,4,Fort Collins
+"Maple, Rocky Mountain",Acer,glabrum,,13.5,42.39,41,22,88.89,1,Crawford
+"Maple, Rocky Mountain",Acer,glabrum,,8.3,26.06,54,12,83.06,2,San Juan N.F.
+"Maple, Rocky Mountain",Acer,glabrum,,6.1,19.15,33.5,23,58.4,3,Rocky Mtn. N.P.
+"Maple, Shantung",Acer,truncatum,,17.3,54.32,37,39,101.07,1,Fort Collins
+"Maple, Shantung",Acer,truncatum,,14.4,45.22,29,30,81.72,2,Denver
+"Maple, Shantung",Acer,truncatum,,13,40.82,25,22,71.32,3,Denver
+"Maple, Shantung",Acer,truncatum,,10.8,33.91,23,22,62.41,4,Denver
+"Maple, Cutleaf Silver",Acer,saccharinum,Laciniatum',47.7,149.78,70,58,234.28,1,Denver
+"Maple, Cutleaf Silver",Acer,saccharinum,Laciniatum',18.5,58.09,58,37,125.34,2,Denver
+"Maple, Silver",Acer,saccharinum,,84.9,266.59,68,93,357.84,1T,Lyons
+"Maple, Silver",Acer,saccharinum,,78,244.92,78,90,345.42,1T,Bellvue
+"Maple, Silver",Acer,saccharinum,,84.9,266.59,58,77,343.84,1T,Durango
+"Maple, Silver",Acer,saccharinum,,76,238.64,72,77,329.89,3T,Boulder
+"Maple, Silver",Acer,saccharinum,,77,241.78,68,80,329.78,3T,Boulder
+"Maple, Silver",Acer,saccharinum,,70,219.8,84,104,329.8,3T,Carbondale
+"Maple, Spiked-Leaf",Acer,stachyophyllum,,4.3,13.5,13,19,31.25,1,Denver
+"Maple, Sugar",Acer,saccharum,,38.9,122.15,71,71,210.9,1,Denver
+"Maple, Sugar",Acer,saccharum,,28.5,89.49,84,38,182.99,2,Boulder
+"Maple, Sycamore",Acer,pseudoplatanus,,40,125.6,52,40,187.6,1,Boulder
+"Maple, Sycamore",Acer,pseudoplatanus,,29,91.06,49,47,151.81,2T,Denver
+"Maple, Sycamore",Acer,pseudoplatanus,,27.5,86.35,56,36,151.35,2T,Colorado Springs
+"Maple, Tartarian",Acer,tartaricum,,16.9,53.07,32,34,93.57,1,Fort Collins
+"Maple, Tartarian",Acer,tartaricum,,16,50.24,22,34,80.74,2,Fort Collins
+"Maple, Tartarian",Acer,tartaricum,GarAnn Hot Wings,11.1,34.85,17,19,56.6,3,Denver
+"Maple, Three Flowered",Acer,triflorum,,9,28.26,25,21,58.51,1,Fort Collins
+"Maple, Three Flowered",Acer,triflorum,,8.1,25.43,16,19,46.18,2,Denver
+"Maple, Trident",Acer,buergerianum,,8.9,27.95,27,16,58.95,1,Denver
+"Maple, Vine",Acer,circinatum,,9.5,29.83,13,14,46.33,1,Colorado Springs
+Mimosa,Albizia,julibrissin,,31.1,97.65,57,33,162.9,1,Grand Junction
+Mimosa,Albizia,julibrissin,,11.8,37.05,33,32,78.05,2,655 Struthers Ave.
+Mimosa,Albizia,julibrissin,,10,31.4,21,25,58.65,3,Denver
+"Mountain-Ash, European",Sorbus,aucuparia,,23.8,74.73,28,34,111.23,1,Glenwood Springs
+"Mountain-Ash, Oakleaf",Sorbus,x thuringiaca,,16.3,51.18,37,28,95.18,1,Fort Collins
+"Mulberry, Red",Morus,rubra,,45.3,142.24,52,48,206.24,1T,Boulder
+"Mulberry, Red",Morus,rubra,,37.8,118.69,59,56,191.69,1T,Pueblo
+"Mulberry, Red",Morus,rubra,,36.4,114.3,57,47,183.05,2,Denver
+"Mulberry, Red",Morus,rubra,,33.7,105.82,54,51,172.57,3,Commerce City
+"Mulberry, Red",Morus,rubra,,38.9,122.15,35,31,164.9,4,Colorado Springs
+"Mulberry, Weeping White",Morus,alba,Pendula',21.9,68.77,27,27,102.52,1,Grand Junction
+"Mulberry, Weeping White",Morus,alba,Pendula',23.7,74.42,16,20,95.42,2,Rocky Ford
+"Mulberry, Weeping White",Morus,alba,'Pendula',19.9,62.49,14,31,84.24,3,Grand Junction
+"Mulberry, Weeping White",Morus,alba,'Pendula',17.1,53.69,16,23,75.44,4T,Denver
+"Mulberry, Weeping White",Morus,alba,'Pendula',18.2,57.15,15,18,76.65,4T,Denver
+"Mulberry, White",Morus,alba,,62.9,197.51,45,80,262.51,1,Grand Junction
+"Mulberry, White",Morus,alba,,57,178.98,55,57,248.23,2,Granada
+"Oak, Bebb's",Quercus,bebbiana,,17.5,54.95,40,43,105.7,1,Fort Collins
+"Oak, Black",Quercus,velutina,,5.9,18.53,29,20,52.53,1,Denver
+"Oak, Blackjack",Quercus,marilandica,,4,12.56,19,14,35.06,1,Denver
+"Oak, Bur",Quercus,macrocarpa,,74,232.36,84,87,338.11,1,Aurora
+"Oak, Bur",Quercus,macrocarpa,,61.9,194.37,90,95,308.12,2,Denver
+"Oak, Bur",Quercus,macrocarpa,,64,200.96,67,90,290.46,3,Loveland
+"Oak, Bur",Quercus,macrocarpa,,62.4,195.94,53,103,274.69,4,Englewood
+"Oak, Bur",Quercus,macrocarpa,,56.7,178.04,62,79,259.79,5T,Englewood
+"Oak, Bur",Quercus,macrocarpa,,48.8,153.23,88,77,260.48,5T,Denver
+"Oak, Bur",Quercus,macrocarpa,,52.3,164.22,67,74,249.72,4T,Hygiene
+"Oak, Chestnut",Quercus,prinus,,37.5,117.75,67,63,200.5,1T,Boulder
+"Oak, Chestnut",Quercus,prinus,,38.1,119.63,67,55,200.38,1T,Boulder
+"Oak, Chestnut",Quercus,prinus,,34,106.76,68,57,189.01,2,Boulder
+"Oak, Chinkapin",Quercus,muehlenbergii,,37.9,119.01,64,73,201.26,1,Denver
+"Oak, Chinkapin",Quercus,muehlenbergii,,35.5,111.47,64,69,192.72,2,Denver
+"Oak, Chinkapin",Quercus,muehlenbergii,,29,91.06,66,63,172.81,3,Denver
+"Oak, Dwarf Chinkapin",Quercus,prinoides,,13.8,43.33,19,27,69.08,1,Fort Collins
+"Oak, Columnar English",Quercus,robur,'Fastigiata',33.6,105.5,73,32,186.5,1,Denver
+"Oak, Columnar English",Quercus,robur,'Fastigiata',30.8,96.71,52,30,156.21,2,Lakewood
+"Oak, English",Quercus,robur,,58.2,182.75,85,89,290.0,1T,Denver
+"Oak, English",Quercus,robur,,58.7,184.32,79,71,281.07,1T,Denver
+"Oak, English",Quercus,robur,,58.2,182.75,78,81,281.0,1T,Denver
+"Oak, English",Quercus,robur,,58.7,184.32,76,82,280.82,1T,Denver
+"Oak, English",Quercus,robur,,53.2,167.05,71,89,260.3,4T,Denver
+"Oak, English",Quercus,alba,,49.2,154.49,79,72,251.49,4T,Denver
+"Oak, English",Quercus,robur,,51.5,161.71,71,67,249.46,5T,Denver
+"Oak, English",Quercus,robur,,47.7,149.78,79,68,245.78,5T,Denver
+"Oak, English",Quercus,robur,,44.5,139.73,85,68,241.73,5T,Denver
+"Oak, English",Quercus,robur,,52.6,165.16,61,55,239.91,5T,Denver
+"Oak, Escarpment Live",Quercus,fusiforms,,13.1,41.13,18,23,64.88,1,Grand Junction
+"Oak, Gambel",Quercus,gambelii,,46,144.44,42,60,201.44,1,Littleton
+"Oak, Gambel",Quercus,gambelii,,38.7,121.52,57,39,188.27,2,Colorado Springs
+"Oak, Gambel",Quercus,gambelii,,39.1,122.77,44,54,180.27,3,Durango
+"Oak, Gambel",Quercus,gambelii,,34.2,107.39,50,55,171.14,4,Durango
+"Oak, Gambel",Quercus,gambelii,,32.2,101.11,50,41,161.36,5T,Pagosa Springs
+"Oak, Gambel",Quercus,gambelii,,31.8,99.85,44,63,159.6,5T,Durango
+"Oak, Hungarian",Quercus,frainetto,,10.5,32.97,40,14,76.47,1,Fort Collins
+"Oak, Japanese Emperor",Quercus,dentata,,6.5,20.41,28,13,51.66,1T,Denver
+"Oak, Japanese Emperor",Quercus,dentata,,6.5,20.41,23,16,47.41,1T,Fort Collins
+"Oak, Japanese Emperor",Quercus,dentata,,3.1,9.73,15,8,26.73,3,Denver
+"Oak, Kellog (Calif. Black)",Quercus,kelloggii,,4,12.56,15,10,30.06,1,Denver
+"Oak, Liaotung",Quercus,liaotungensis,,24,75.36,44,40,129.36,1,Fort Collins
+"Oak, Mexican Blue",Quercus,oblongifolia,,9.3,29.2,15,20,49.2,1,Cortez
+"Oak, Mongolian",Quercus,mongolica,,7.6,23.86,26,21,55.11,1,Fort Collins
+"Oak, Northern Red",Quercus,rubra,,54.8,172.07,84,83,276.82,1T,Wheat Ridge
+"Oak, Northern Red",Quercus,rubra,,50,157,102,65,275.25,1T,Fort Collins
+"Oak, Northern Red",Quercus,rubra,,57.5,180.55,73,86,275.05,1T,Wheat Ridge
+"Oak, Northern Red",Quercus,rubra,,53.7,168.62,83,78,271.12,1T,Denver
+"Oak, Northern Red",Quercus,rubra,,51.2,160.77,84,86,266.27,1T,Denver
+"Oak, Northern Red",Quercus,rubra,,54.5,171.13,72,63,258.88,5T,Boulder
+"Oak, Northern Red",Quercus,rubra,,57,178.98,60,73,257.23,5T,Denver
+"Oak, Northern Red",Quercus,rubra,,51.6,162.02,76,76,257.02,5T,Wheat Ridge
+"Oak, Northern Red",Quercus,rubra,,60,188.4,52,61,255.65,5T,Boulder
+"Oak, Oklahoma",Quercus,fusiforms,,5.5,17.27,17,14,37.77,1,Denver
+"Oak, Overcup",Quercus,lyrata,,21.5,67.51,44,50,124.01,1,Denver
+"Oak, Persian",Quercus,macranthera,,6.8,21.35,20,18,45.85,1,Fort Collins
+"Oak, Pin",Quercus,palustris,,41.8,131.25,76,64,223.25,1T,Boulder
+"Oak, Pin",Quercus,palustris,,40.6,127.48,71,70,215.98,1T,Boulder
+"Oak, Pin",Quercus,palustris,,39,122.46,74,56,210.46,1T,Denver
+"Oak, Pin",Quercus,palustris,,36.5,114.61,80,44,205.61,3,Boulder
+"Oak, Pin",Quercus,palustris,,36.2,113.67,62,67,192.42,4T,Denver
+"Oak, Pin",Quercus,palustris,,32.6,102.36,76,50,190.86,4T,Denver
+"Oak, Pin",Quercus,palustris,,33.5,105.19,74,51,191.94,4T,Boulder
+"Oak, Pin",Quercus,palustris,,36.3,113.98,61,43,185.73,4T,Boulder
+"Oak, Northern Pin",Quercus,ellipsoidalis,,15.5,48.67,38,41,96.92,1,Fort Collins
+"Oak, Sawtooth",Quercus,acutissima,,18.3,57.46,49,39,116.21,1,Englewood
+"Oak, Sawtooth",Quercus,acutissima,,17.1,53.69,38,42,102.19,2,Denver
+"Oak, Sawtooth",Quercus,acutissima,,15,47.1,39,39,95.85,3,Denver
+"Oak, Sawtooth",Quercus,acutissima,,12,37.68,36,23,79.43,4,Denver
+"Oak, Scarlet",Quercus,coccinea,,41.5,130.31,75,68,222.31,1T,Denver
+"Oak, Scarlet",Quercus,coccinea,,40.5,127.17,72,80,219.17,1T,Denver
+"Oak, Scarlet",Quercus,coccinea,,42.5,133.45,55,61,203.7,3,Denver
+"Oak, Scarlet",Quercus,coccinea,,33.3,104.56,76,63,196.31,4T,Denver
+"Oak, Scarlet",Quercus,coccinea,,34,106.76,71,55,191.51,4T,Denver
+"Oak, Shingle",Quercus,imbricaria,,38.8,121.83,64,73,204.08,1T,Wheat Ridge
+"Oak, Shingle",Quercus,imbricaria,,36.4,114.3,66,83,201.05,1T,Boulder
+"Oak, Shingle",Quercus,imbricaria,,32.5,102.05,63,56,179.05,3,Boulder
+"Oak, Shrub Live",Quercus,turbinella,,8.4,26.38,17,17,47.63,1,Denver
+"Oak, Shumard",Quercus,shumardii,,51.7,162.34,88,67,267.09,1T,Denver
+"Oak, Shumard",Quercus,shumardii,,51,160.14,87,67,263.89,1T,Boulder
+"Oak, Shumard",Quercus,shumardii,,48.4,151.98,66,77,237.23,3T,Denver
+"Oak, Shumard",Quercus,shumardii,,51.1,160.45,63,50,235.95,3T,Arvada
+"Oak, Swamp White",Quercus,bicolor,,42,131.88,70,75,220.63,1,Boulder
+"Oak, Swamp White",Quercus,bicolor,,36.7,115.24,75,66,206.74,2T,Denver
+"Oak, Swamp White",Quercus,bicolor,,37,116.18,76,57,206.43,2T,Fort Collins
+"Oak, Swamp White",Quercus,bicolor,,39.8,124.97,63,71,205.72,2T,Denver
+"Oak, Swamp White",Quercus,bicolor,,32.7,102.68,63,69,182.93,4,Denver
+"Oak, Texas Red",Quercus,buckleyi,,22.1,69.39,44,45,124.64,1,Denver
+"Oak, Texas Red",Quercus,buckleyi,,19.1,59.97,44,49,116.22,2,Fort Collins
+"Oak, Wavyleaf",Quercus,undulata,,11.7,36.74,25,30,69.24,1,Denver
+"Oak, Wavyleaf",Quercus,undulata,,10.5,32.97,20,18,57.47,2,Boulder
+"Oak, White",Quercus,alba,,45.5,142.87,82,75,243.62,1,Boulder
+"Oak, White",Quercus,alba,,44.9,140.99,74,74,233.49,2,Denver
+"Oak, White",Quercus,alba,,43,135.02,64,68,216.02,3T,Boulder
+"Oak, White",Quercus,alba,,44.9,140.99,62,52,215.99,3T,Denver
+"Oak, White",Quercus,alba,,36.3,113.98,80,73,212.23,3T,Denver
+"Oak, White",Quercus,alba,,36.5,114.61,77,54,205.11,5,Boulder
+"Olive, Russian",Elaeagnus,angustifolia,,42.5,133.45,50,50,195.95,1T,Gilcrest
+"Olive, Russian",Elaeagnus,angustifolia,,38.5,120.89,58,73,197.14,1T,Cortez
+"Olive, Russian",Elaeagnus,angustifolia,,35.2,110.53,49,52,172.53,3T,Boulder
+Osage Orange,Maclura,pomifera,,46.6,146.32,42,54,201.82,1,Higbee
+Osage Orange,Maclura,pomifera,,42,131.88,46,44,188.88,2,Golden
+Osage Orange,Maclura,pomifera,,34,106.76,55,49,174.01,3,Denver
+"Pagodatree, Japanese",Styphnolobium,japonicum,,46.9,147.27,67,75,233.02,1,Denver
+"Pagodatree, Japanese",Styphnolobium,japonicum,,38.2,119.95,80,67,216.7,2,Denver
+"Pagodatree, Japanese",Styphnolobium,japonicum,,33.3,104.56,60,71,182.31,3T,Denver
+"Pagodatree, Japanese",Styphnolobium,japonicum,,30.7,96.4,70,65,182.65,3T,Denver
+"Pagodatree, Japanese",Styphnolobium,japonicum,,28.6,89.8,73,60,177.8,3T,Denver
+"Pagodatree, Japanese",Styphnolobium,japonicum,,31.4,98.6,61,61,174.85,3T,Denver
+"Pagodatree, Weeping Japanese",Styphnolobium,japonicum,Pendula',13.7,43.02,14,20,62.02,1,Denver
+"Pagodatree, Weeping Japanese",Styphnolobium,japonicum,Pendula',8.4,26.38,13,16,43.38,2,Louisville
+"Pagodatree, Weeping Japanese",Styphnolobium,japonicum,Pendula',7.5,23.55,10,17,37.8,3,Louisville
+Parrotia,Parrotia,persica,,13.7,43.02,27,24,76.02,1,Denver
+Parrotia,Parrotia,persica,,8.1,25.43,35,15,64.18,2,Cedaredge
+Parrotia,Parrotia,persica,,9.4,29.52,20,20,54.52,3,Denver
+PawPaw,Asimina,triloba,,4.7,14.76,14,13,32.01,1,Greeley
+"Pear, Common",Pyrus,communis,Seckle',35.7,112.1,39,40,161.1,1,Longmont
+"Pear, Common",Pyrus,communis,,28,87.92,38,30,133.42,2T,Denver
+"Pear, Common",Pyrus,communis,,24.5,76.93,45,28,128.93,2T,Brighton
+"Pear, Winter Bartlett",Pyrus,communis,'Winter Bartlett',28,87.92,29,32,124.92,4,Colorado Springs
+"Pear, Ussurian",Pyrus,ussuriensis,,15.1,47.41,33,30,87.91,1,Fort Collins
+"Pear, Ussurian",Pyrus,ussuriensis,,11.2,35.17,29,24,70.17,2,Fort Collins
+Pecan,Carya,illinoensis,,43.3,135.96,85,68,237.96,1T,Greeley
+Pecan,Carya,illionesis,,44.8,140.67,72,92,235.67,1T,Delta
+Pecan,Carya,illionesis,,38.5,120.89,91,63,227.64,3,Manzanola
+Pecan,Carya,illinoensis,,35.1,110.21,68,64,194.21,4,Lakewood
+"Persimmon, Common",Diospyrus,virginiana,,29,91.06,48,29,146.31,1,Fort Collins
+"Persimmon, Common",Diospyrus,virginiana,,9,28.26,33,23,67.01,2,Olney Springs
+"Persimmon, Common",Diospyrus,virginiana,,9.1,28.57,25,22,59.07,3T,Eads
+"Persimmon, Common",Diospyrus,virginiana,,9.9,31.09,21,15,55.84,3T,Eads
+"Pine, Austrian",Pinus,nigra,,46.7,146.64,61,61,222.89,1,Denver
+"Pine, Austrian",Pinus,nigra,,36,113.04,78,58,205.54,2T,Fort Collins
+"Pine, Austrian",Pinus,nigra,,37.2,116.81,75,50,204.31,2T,Denver
+"Pine, Austrian",Pinus,nigra,,37.9,119.01,63,56,196.01,4,Denver
+"Pine, Bosnian",Pinus,leucodermis,,12,37.68,32,24,75.68,1,Denver
+"Pine, Bosnian",Pinus,leucodermis,,11.5,36.11,29,18,69.61,2T,Denver
+"Pine, Bosnian",Pinus,leucodermis,,11,34.54,27,19,66.29,2T,Denver
+"Pine, Bosnian",Pinus,leucodermis,,9.1,28.57,25,14,57.07,4,Denver
+"Pine, Bristlecone",Pinus,aristata,,53.5,178.01,59,24,251.25,1,San Isabel N. F.
+"Pine, Bristlecone",Pinus,aristata,,50.96,160.01,65,39,234.76,2T,Fairplay
+"Pine, Bristlecone",Pinus,aristata,,60.2,189.03,31,32,228.03,2T,Fairplay
+"Pine, Bristlecone",Pinus,aristata,,54.5,171.13,48,36,228.13,2T,Fairplay
+"Pine, Bristlecone",Pinus,aristata,,52.8,165.79,35,29,208.04,4,Pike N. F.
+"Pine, Bristlecone",Pinus,aristata,,43,135.02,46,32,189.02,5T,Pike N. F.
+"Pine, Bristlecone",Pinus,aristata,,45.2,141.93,41,25,189.18,5T,Pike N. F.
+"Pine, Bristlecone",Pinus,aristata,,43.3,135.96,44,25,186.21,5T,Pike N. F.
+"Pine, Himalayan White",Pinus,wallichiana,,8,25.12,22,12,50.12,1,Fort Collins
+"Pine, Himalayan White",Pinus,wallichiana,,4.9,15.39,23,14,41.89,2,Denver
+"Pine, Jack",Pinus,banksiana,,8.2,25.75,28,18,58.25,1,Denver
+"Pine, Jack",Pinus,banksiana,,3.7,11.62,16,11,30.37,2,Denver
+"Pine, Jeffrey",Pinus,jeffreeyi,,38.2,119.95,66,30,193.45,1,Aurora
+"Pine, Jeffrey",Pinus,jeffreeyi,,31,97.34,66,37,172.59,2,Denver
+"Pine, Jeffrey",Pinus,jeffreeyi,,18.1,56.83,53,17,114.08,3,Littleton
+"Pine, Jeffrey",Pinus,jeffreeyi,,15.3,48.04,55,19,107.79,4,Fort Collins
+"Pine, Lacebark",Pinus,bungeana,,17.5,54.95,47,29,109.2,1,Colorado Springs
+"Pine, Lacebark",Pinus,bungeana,,16.3,51.18,37,30,95.68,2,Denver
+"Pine, Lacebark",Pinus,bungeana,,12.3,38.62,20,21,63.87,3,Fort Collins
+"Pine, Limber",Pinus,flexilis,,68.4,214.78,63,65,294.03,1,San Isabel N. F.
+"Pine, Limber",Pinus,flexilis,,57.3,179.92,45,35,233.67,2T,Pike N. F.
+"Pine, Limber",Pinus,flexilis,,51,160.14,65,39,234.89,2T,Fairplay
+"Pine, Limber",Pinus,flexilis,,60.2,189.03,31,32,228.03,2T,Fairplay
+"Pine, Limber",Pinus,flexilis,,54.5,171.13,48,36,228.13,2T,Fairplay
+"Pine, Limber",Pinus,flexilis,,53.5,167.99,47,38,224.49,2T,Fairplay
+"Pine, Limber",Pinus,flexilis,,49.8,156.37,55,44,222.37,2T,Jefferson
+"Pine, Limber",Pinus,flexilis,,34,106.76,111,25,224.01,2T,Gunnison N.F.
+"Pine, Limber",Pinus,flexilis,,49.5,155.43,49,46,215.93,4T,Boulder Co.
+"Pine, Limber",Pinus,flexilis,,50.6,158.88,48,44,217.88,4T,Fairplay
+"Pine, Lodgepole",Pinus,contorta,,30.9,97.03,101,40,208.03,1,White River N.F.
+"Pine, Lodgepole",Pinus,contorta,,26.4,82.9,99,27,188.65,2,White River N.F.
+"Pine, Lodgepole",Pinus,contorta,,24.2,75.99,95,30,178.49,3T,White River N.F.
+"Pine, Lodgepole",Pinus,contorta,,29.3,92.0,74,40,176.0,3T,Rocky Mtn. N.P.
+"Pine, Lodgepole",Pinus,contorta,,27.29,85.69,83,21,173.94,3T,Winter Park
+"Pine, Mugho",Pinus,mugho,,26.1,81.95,60,35,150.7,1T,Denver
+"Pine, Mugho",Pinus,mugho,,28.2,88.55,51,30,147.05,1T,Denver
+"Pine, Pinyon",Pinus,edulis,,46,144.44,32,43,187.19,1,Uncompahgre Plateau
+"Pine, Pinyon",Pinus,edulis,,39.2,123.09,32,33,163.34,2,Crestone
+"Pine, Pinyon",Pinus,edulis,,29,91.06,48,34,147.56,3,Ignacio
+"Pine, Pinyon",Pinus,edulis,,29,91.06,32,36,132.06,4T,Black Canyon of the Gunnison Nat'l Park
+"Pine, Pinyon",Pinus,edulis,,27.5,86.35,33,36,128.35,4T,Durango
+"Pine, Ponderosa",Pinus,ponderosa,scopulorum,56.7,178.04,142,45,331.29,1,San Juan N.F.
+"Pine, Ponderosa",Pinus,ponderosa,scopulorum,57.1,179.29,124,46,314.79,2T,San Juan N.F.
+"Pine, Ponderosa",Pinus,ponderosa,scopulorum,47.1,147.89,148,44,306.89,2T,San Juan N.F.
+"Pine, Ponderosa",Pinus,ponderosa,scopulorum,61.9,194.37,94,41,298.62,2T,Uncompahgre Plateau
+"Pine, Ponderosa",Pinus,ponderosa,scopulorum,60.8,190.91,84,83,295.66,4T,Buena Vista
+"Pine, Ponderosa",Pinus,ponderosa,scopulorum,47.5,149.15,137,35,294.9,4T,San Juan N.F.
+"Pine, Ponderosa",Pinus,ponderosa,scopulorum,50.5,158.57,121,53,292.82,4T,Gunnison N.F.
+"Pine, Ponderosa",Pinus,ponderosa,scopulorum,42.8,134.39,145,30,286.89,4T,San Juan N.F.
+"Pine, Red",Pinus,resinosa,,34.5,108.33,67,40,185.33,1,Denver
+"Pine, Columnar Scotch",Pinus,sylvestris,'Fastigiata',9.5,29.83,40,6,71.33,1T,Denver
+"Pine, Columnar Scotch",Pinus,sylvestris,'Fastigiata',9.2,28.89,39,7,69.64,1T,Denver
+"Pine, Columnar Scotch",Pinus,sylvestris,'Fastigiata',8,25.12,33,7,59.87,3,Denver
+"Pine, Dwarf Scotch",Pinus,sylvestris,'Glauca Compacta',11.5,36.11,28,23,69.86,1,Denver
+"Pine, Scotch",Pinus,sylvestris,,45.1,141.61,70,49,223.86,1,Boulder
+"Pine, Swiss Stone",Pinus,cembra,,24,75.36,44,23,125.11,1,Wheat Ridge
+"Pine, Tanyosho",Pinus,densiflora,'Umbraculifera',25.8,72,27,31,115.76,1,Littleton
+"Pine, Tanyosho",Pinus,densiflora,'Umbraculifera',19.6,72,18,31,87.29,2,Loveland
+"Pine, Tanyosho",Pinus,densiflora,'Umbraculifera',15.7,72,20,22,74.8,3,Denver
+"Pine, Tanyosho",Pinus,densiflora,'Umbraculifera',14.2,44.59,20,22,70.09,4,Denver
+"Pine, Tanyosho",Pinus,densiflora,'Umbraculifera',10.4,32.66,27,25,65.91,5,Denver
+"Pine, Tanyosho",Pinus,densiflora,'Umbraculifera',7.8,24.49,24,35,57.24,6,Denver
+"Pine, Tanyosho",Pinus,densiflora,Umbraculifera',6.4,20.1,18,18,42.6,7,Morrison
+"Pine, Chinese White",Pinus,armandii,,10.7,33.6,31,22,70.1,1,Denver
+"Pine, Japanese White",Pinus,parviflora,,3.1,9.73,15,5,25.98,1,Denver
+"Pine, Columnar Eastern White",Pinus,strobus,Fastigiata',7.8,24.49,40,11,67.24,1,Denver
+"Pine, Contorted Eastern White",Pinus,strobus,Contorta',21.8,68.45,70,32,146.45,1,Denver
+"Pine, Contorted Eastern White",Pinus,strobus,Contorta',14,43.96,47,22,96.46,2,Denver
+"Pine, Weeping Eastern White",Pinus,strobus,Pendula',9.4,29.52,21,22,56.02,1,Longmont
+"Pine, Eastern White",Pinus,strobus,,37,116.18,81,38,206.68,1T,Denver
+"Pine, Eastern White",Pinus,strobus,,34,106.76,84,58,205.26,1T,Denver
+"Pine, Eastern White",Pinus,strobus,,35,109.9,83,34,201.4,1T,Boulder
+"Pine, Eastern White",Pinus,strobus,,34.8,109.27,72,53,194.52,3T,Wheat Ridge
+"Pine, Eastern White",Pinus,strobus,,35.7,112.1,65,43,187.85,4T,Englewood
+"Pine, Eastern White",Pinus,strobus,,32.5,102.05,64,43,176.8,4T,Boulder
+"Pine, Southwestern White",Pinus,strobiformis,var. flexilis,50.3,157.94,111,40,278.94,1,San Juan N.F.
+"Pine, Southwestern White",Pinus,strobiformis,var. flexilis,36.3,113.98,109,27,229.73,2,San Juan N.F.
+"Pine, Western White",Pinus,monticola,,36.8,115.55,82,49,209.8,1,Longmont
+"Pine, Western White",Pinus,monticola,,29.4,92.32,61,60,168.32,2,Denver
+"Pine, Western White",Pinus,monticola,,24.8,77.87,74,41,162.12,3,Fort Collins
+"Pistache, Chinese",Pistacia,chinensis,,35.2,110.53,46,55,170.28,1,Palisade
+"Pistache, Chinese",Pistacia,chinensis,,12.9,40.51,35,28,82.51,2,Grand Junction
+"Pistache, Chinese",Pistacia,chinensis,,11.3,35.48,36,22,76.98,3,Eads
+"Pistache, Chinese",Pistacia,chinensis,,8.7,27.32,17,17,48.57,4,Denver
+"Planetree, London",Platanus,x acerifolia,,49.7,156.06,72,75,246.81,1T,Longmont
+"Planetree, London",Platanus,x acerifolia,,46.2,145.07,81,77,245.32,1T,Grand Junction
+"Planetree, London",Platanus,x acerifolia,,39.5,124.03,80,88,226.03,3,Grand Junction
+"Plum, American",Prunus,americana,,11.7,36.74,21,34,66.24,1,Wheat Ridge
+"Plum, Newport",Prunus,cerasifera,,17.5,54.95,25,23,85.7,1,Lakewood
+"Poplar, Balsam",Populus,balsamifera,,42,131.88,58,37,199.13,1,Estes Park
+"Poplar, Balsam",Populus,balsamifera,,35.7,112.1,59,20,176.1,2T,Rocky Mtn. N.P.
+"Poplar, Balsam",Populus,balsamifera,,33.1,103.93,60,37,173.18,2T,Estes Park
+"Poplar, Silver (White)",Populus,alba,,84.5,265.33,74,74,357.83,1,Mead
+"Poplar, Silver (White)",Populus,alba,,72.4,227.34,84,66,327.84,2,Brush
+"Poplar, Silver (White)",Populus,alba,,68,213.52,71,73,302.77,3,Colorado Springs
+"Poplar, Silver (White)",Populus,alba,,57.9,181.81,65,62,262.31,4,Fountain
+Princess Tree(Empress Tree),Paulownia,tomentosa,,32.6,102.36,40,38,151.86,1,Grand Junction
+Princess Tree(Empress Tree),Paulownia,tomentosa,,23.7,74.42,36,37,119.67,2,Grand Junction
+Princess Tree(Empress Tree),Paulownia,tomentosa,,20.1,63.11,36,44,110.11,3,Grand Junction
+Princess Tree(Empress Tree),Paulownia,tomentosa,,15.3,48.04,30,34,86.54,4,Grand Junction
+"Redbud, Eastern",Cercis,canadensis,,37.6,118.06,29,32,155.06,1,Wheat Ridge
+"Redbud, Eastern",Cercis,canadensis,,32.1,100.79,28,33,137.04,2T,Denver
+"Redbud, Eastern",Cercis,canadensis,,31.6,99.22,34,24,139.22,2T,Denver
+"Redbud, Eastern",Cercis,canadensis,,27,84.78,23,30,115.28,4T,Denver
+"Redbud, Eastern",Cercis,canadensis,,26.3,82.58,25,28,114.58,4T,Lakewood
+"Redcedar, Eastern",Juniperus,virginiana,,26.6,83.52,63,32,154.52,1,Denver
+"Redcedar, Western",Thuja,plicata,,5,15.7,24,10,42.2,1,Denver
+"Redwood, Dawn",Metasequoia,glyptostroboides,,35.8,112.41,68,56,194.41,1,Grand Junction
+"Redwood, Dawn",Metasequoia,glyptostroboides,,30.8,96.71,67,50,176.21,2,Wheat Ridge
+"Redwood, Dawn",Metasequoia,glyptostroboides,,31,97.34,53,35,159.09,3,Glenwood Springs
+"Rubbertree, Hardy",Eucommia,ulmoides,,13.7,43.02,46,25,95.27,1,Denver
+"Rubbertree, Hardy",Eucommia,ulmoides,,10.9,34.23,32,24,72.23,2,Grand Junction
+Sassafras,Sassafras,albidum,,7,21.98,21,16,46.98,1,Denver
+Sassafras,Sassafras,albidum,,5.7,17.9,15,10,35.4,2,Denver
+"Sequoia, Giant",Sequoiadendron,giganteum,,33.3,104.56,70,21,179.81,1,Hotchkiss
+"Sequoia, Giant",Sequoiadendron,giganteum,,25.8,81.01,65,21,151.26,2,Hotchkiss
+"Sequoia, Giant",Sequoiadendron,giganteum,,27,84.78,51,25,142.03,3,Boulder
+"Sequoia, Giant",Sequoiadendron,giganteum,,26.2,82.27,42,18,128.77,4,Hotchkiss
+"Sequoia, Giant",Sequoiadendron,giganteum,,25.2,79.13,33,18,116.63,5,Lakewood
+"Sequoia, Giant",Sequoiadendron,giganteum,Pendula',18.2,57.15,45,16,106.15,6,Denver
+"Sequoia, Weeping Giant",Sequoiadendron,giganteum,Pendula',7,21.98,28,3,50.73,1,Denver
+"Sequoia, Weeping Giant",Sequoiadendron,giganteum,Pendula',7,21.98,23,2,45.48,2,Denver
+"Serviceberry, Autumn Brilliance",Amelanchier,x grandiflora,,10.7,33.6,22,27,62.35,1,Denver
+Seven Son Flower,Heptacodium,miconioides,,5.5,17.27,26,16,47.27,1,Denver
+Seven Son Flower,Heptacodium,miconioides,,4.7,14.76,23,12,40.76,2T,Denver
+Seven Son Flower,Heptacodium,miconioides,,3.8,11.93,23,19,39.68,2T,Denver
+Siberian Pea Shrub,Caragana,arborescens,,4.2,13.19,13,14,29.69,1,Estes Park
+"Smoketree, American",Cotinus,obovatus,,15.6,48.98,19,23,73.73,1,Wheat Ridge
+"Smoketree, American",Cotinus,obovatus,,10.8,33.91,24,22,63.41,2,Denver
+"Smoketree, Purple",Cotinus,coggygria,'Royal Purple',17.3,54.32,25,18,83.82,1,Grand Junction
+"Smoketree, Purple",Cotinus,coggygria,'Royal Purple',7.9,24.81,24,20,53.81,2,Denver
+"Soapberry, Western",Sapindus,saponaria,drummondii,23.7,74.42,24,22,103.92,1T,Springfield
+"Soapberry, Western",Sapindus,saponaria,drummondii,23.4,73.48,21,28,101.48,1T,Springfield
+"Soapberry, Western",Sapindus,saponaria,drummondii,20.2,63.43,21,28,91.43,3T,Springfield
+"Soapberry, Western",Sapindus,saponaria,drummondii,13,40.82,39,38,89.32,3T,Denver
+"Spindletree, European",Euonymus,europaeus,,28.4,89.18,38,38,136.68,1,Denver
+"Spindletree, Winterberry",Euonymus,bungeanus,,11.3,35.48,26,15,65.23,1,Brighton
+"Spindletree, Winterberry",Euonymus,bungeanus,,9.2,28.89,12,14,44.39,2,Limon
+"Spruce, Black",Picea,mariana,,11,34.54,33,21,72.79,1,Littleton
+"Spruce, Blue",Picea,pungens,,43.6,136.9,181,23,323.65,1T,San Juan N.F.
+"Spruce, Blue",Picea,pungens,,49.3,154.8,161,32,323.8,1T,San Juan N.F.
+"Spruce, Blue",Picea,pungens,,48.4,151.98,154,37,315.23,1T,Sawpit
+"Spruce, Blue",Picea,pungens,,47.2,148.21,137,38,294.71,3T,San Juan N.F.
+"Spruce, Blue",Picea,pungens,,48.2,151.35,134,38,294.85,3T,San Juan N.F.
+"Spruce, Blue",Picea,pungens,,47.2,148.21,135,40,293.21,3T,Ouray
+"Spruce, Blue",Picea,pungens,,46.5,146.01,129,33,283.26,5T,San Juan N.F.
+"Spruce, Blue",Picea,pungens,,48.7,152.92,118,36,279.92,5T,Saguache County
+"Spruce, Engelmann",Picea,engelmannii,,40.12,125.97,193,25,325.22,1,Grant
+"Spruce, Engelmann",Picea,engelmannii,,54.9,172.39,126,42,308.89,2,White River N.F.
+"Spruce, Engelmann",Picea,engelmannii,,46.6,146.32,135,44,292.32,3,White River N.F.
+"Spruce, Engelmann",Picea,engelmannii,,43.9,137.85,116,40,263.85,4,San Juan N.F.
+"Spruce, Engelmann",Picea,engelmannii,,39.5,124.03,124,40,258.03,5T,White River N.F.
+"Spruce, Engelmann",Picea,engelmannii,,40.7,127.8,117,28,251.8,5T,San Juan N.F.
+"Spruce, Korean",Picea,koraiensis,,3,9.42,14,8,25.42,1,Denver
+"Spruce, Likiang",Picea,likiangensis,,6.5,20.41,34,13,57.66,1,Denver
+"Spruce, Meyer",Picea,meyeri,,4.5,14.13,18,14,35.63,1,Fort Collins
+"Spruce, Norway",Picea,abies,,46.7,146.64,72,65,234.89,1,Wheat Ridge
+"Spruce, Norway",Picea,abies,,30.7,96.4,64,42,170.9,2,Fort Collins
+"Spruce, Oriental",Picea,orientalis,,11.1,34.85,49,19,88.6,1,Denver
+"Spruce, Oriental",Picea,orientalis,,9.9,31.09,48,15,82.84,2,Denver
+"Spruce, Oriental",Picea,orientalis,Aurea Compacta',6.5,20.41,22,13,45.66,3,Englewood
+"Spruce, Red",Picea,rubens,,15.6,48.98,34,19,87.73,1,Fort Collins
+"Spruce, Serbian",Picea,omorika,,8.6,27.0,29,18,60.5,1,Fort Collins
+"Spruce, Serbian",Picea,omorika,,3.8,11.93,20,8,33.93,2,Denver
+"Spruce, White",Picea,glauca,,27.2,85.41,56,26,147.91,1T,Littleton
+"Spruce, White",Picea,glauca,,26.4,82.9,54,29,144.15,1T,Fort Collins
+"Spruce, White",Picea,glauca,,24,75.36,61,37,145.61,1T,Fort Collins
+"Spruce, White Weeping",Picea,glauca,Pendula',5,15.7,25,6,42.2,1,Denver
+"Spruce, White Weeping",Picea,glauca,Pendula',5.3,16.64,21,10,40.14,2,Denver
+"Spruce, Wilson's",Picea,wilsonii,,8.8,27.63,32,16,63.63,1,Denver
+Sweetgum,Liquidambar,styraciflua,,26.4,82.9,50,36,141.9,1,Denver
+Sweetgum,Liquidambar,styraciflua,,21.2,66.57,61,27,134.32,2,Boulder
+Sweetgum,Liquidambar,styraciflua,,20.5,64.37,51,39,125.12,3,Denver
+Sweetgum,Liquidambar,styraciflua,,18.8,59.03,53,35,120.78,4,Fort Collins
+"Sycamore, American",Platanus,occidentalis,,52.5,164.85,96,85,282.1,1T,Longmont
+"Sycamore, American",Platanus,occidentalis,,54,169.56,95,78,284.06,1T,Boulder
+"Sycamore, American",Platanus,occidentalis,,53,166.42,94,92,283.42,1T,Denver
+"Sycamore, American",Platanus,occidentalis,,52.2,163.91,90,82,274.41,3,Rocky Ford
+"Sycamore, American",Platanus,occidentalis,,49.5,155.43,100,49,267.68,4T,Boulder
+"Sycamore, American",Platanus,occidentalis,,49,153.86,92,75,264.61,4T,Boulder
+"Sycamore, American",Platanus,occidentalis,,54.4,170.82,63,77,253.07,5T,La Junta
+"Sycamore, American",Platanus,occidentalis,,43.2,135.65,94,80,249.65,5T,Denver
+"Sycamore, American",Platanus,occidentalis,,48.5,152.29,77,80,249.29,5T,Wheat Ridge
+"Sycamore, American",Platanus,occidentalis,,44,138.16,94,65,248.41,5T,Denver
+"Tree Lilac, Japanese",Syringa,reticulata,,24.7,77.56,44,44,132.56,1,Denver
+"Tree Lilac, Japanese",Syringa,reticulata,,23.6,74.1,35,37,118.35,2,Denver
+"Tree Lilac, Peking",Syringa,pekinensis,,23.9,75.05,38,25,119.3,1,Fort Collins
+Tree-of-Heaven,Ailanthus,altissima,,62.1,194.99,68,54,276.49,1,Denver
+Tree-of-Heaven,Ailanthus,altissima,,36.6,114.92,68,48,194.92,2,Fort Collins
+Tuliptree (Yellow Poplar),Liriodendron,tulipifera,,32.9,103.31,80,53,196.56,1T,Canon City
+Tuliptree (Yellow Poplar),Liriodendron,tulipifera,,40,125.6,58,44,194.6,1T,Boulder
+Tuliptree (Yellow Poplar),Liriodendron,tulipifera,,33.7,105.82,72,52,190.82,1T,Pueblo
+Tuliptree (Yellow Poplar),Liriodendron,tulipifera,,30.9,97.03,77,41,184.28,3,Denver
+Tuliptree (Yellow Poplar),Liriodendron,tulipifera,,29,91.06,69,43,170.81,4,Fort Collins
+"Wahoo, Eastern",Euonymus,atropurpureus,,24.6,77.24,39,31,123.99,1,Denver
+"Wahoo, Eastern",Euonymus,atropurpureus,,20,62.8,39,34,110.3,2,Denver
+"Wahoo, Eastern",Euonymus,atropurpureus,,20.2,63.43,32,25,101.68,3,Denver
+"Walnut, Arizona",Juglans,major,,18.4,57.78,31,34,97.28,1,Springfield
+"Walnut, Arizona",Juglans,major,,12.2,38.31,25,25,69.56,2,Pueblo
+"Walnut, Black",Juglans,nigra,,48.3,151.66,58,67,226.41,1,La Junta
+"Walnut, Black",Juglans,nigra,,35.5,111.47,52,51,176.22,2,La Junta
+"Walnut, Black",Juglans,nigra,,26,81.64,57,72,156.64,3,Denver
+"Walnut, English (Persian, Carpathian)",Juglans,regia,,19.1,59.97,50,50,122.47,1,Denver
+"Walnut, English (Persian, Carpathian)",Juglans,regia,,11,34.54,30,33,72.79,2,Denver
+"Walnut, Manchurian",Juglans,mandchurica,,21.6,67.82,48,48,127.82,1,Fort Collins
+"Willow, Bebb",Salix,bebbiana,,8.6,27.0,17,24,50.0,1,Rocky Mtn. N.P.
+"Willow, Bebb",Salix,bebbiana,,5.7,17.9,15,16,36.9,2,Estes Park
+"Willow, Crack",Salix,fragilis,,100,314,65,63,394.75,1,Bellvue
+"Willow, Crack",Salix,fragilis,,93.7,294.22,60,61,369.47,2T,Loveland
+"Willow, Crack",Salix,fragilis,,89.2,280.09,74,41,364.34,2T,Loveland
+"Willow, Crack",Salix,fragilis,,90,282.6,62,62,360.1,2T,Bellvue
+"Willow, Crack",Salix,fragilis,,89.1,279.77,60,61,355.02,2T,Monument
+"Willow, Crack",Salix,fragilis,,80,251.2,80,62,346.7,4T,Bellvue
+"Willow, Crack",Salix,fragilis,,77.8,244.29,83,73,345.54,4T,Colorado Springs
+"Willow, Crack",Salix,fragilis,,77.3,242.72,76,67,335.47,4T,Colorado Springs
+"Willow, Desert",Chilopsis,linearis,,13,40.82,26,36,75.82,1,Grand Junction
+"Willow, Desert",Chilopsis,linearis,,11.2,35.17,27,25,68.42,2,Grand Junction
+"Willow, Desert",Chilopsis,linearis,,9.7,30.46,28,25,64.71,3,Grand Junction
+"Willow, Desert",Chilopsis,linearis,,5.6,17.58,17,21,39.83,4,Denver
+"Willow, Peachleaf",Salix,amygdaloides,,77.1,242.09,62,64,320.09,1,Boulder
+"Willow, Scouler",Salix,scoulerana,,10.2,32.03,30,24,68.03,1,San Juan N.F.
+"Willow, Weeping",Salix,babylonica,,98.4,308.98,58,82,387.48,1,Delta
+"Willow, Weeping",Salix,babylonica,,82.3,258.42,67,80,345.42,2T,Cedaredge
+"Willow, Weeping",Salix,babylonica,,78,251.5,70,77,336,2T,Hotchkiss
+"Willow, Weeping",Salix,babylonica,,79,248.06,60,64,324.06,3T,Greeley
+"Willow, Weeping",Salix,babylonica,,81.7,256.54,55,53,324.79,3T,Fort Collins
+"Willow, Weeping",Salix,babylonica,,68.6,215.4,70,71,303.15,3T,Estes Park
+"Willow, Whiplash",Salix,lucida,caudata,11.2,35.17,17,32,60.17,1,Estes Park
+"Willow, Whiplash",Salix,lucida,caudata,9.6,30.14,18,18,52.64,2,Estes Park
+Yellowhorn,Xanthoceras,sorbifolium,,9.9,31.09,30,27,67.84,1,Grand Junction
+Yellowhorn,Xanthoceras,sorbifolium,,8.4,26.38,16,19,47.13,2,Cortez
+Yellowhorn,Xanthoceras,sorbifolium,,6,18.84,17,19,40.59,3,Denver
+Yellowwood,Cladrastis,kentukea,,27.1,85.09,47,50,144.59,1,Boulder
+Yellowwood,Cladrastis,kentukea,,22,69.08,55,40,134.08,2,Denver
+Yellowwood,Cladrastis,kentukea,,22.5,70.65,41,37,120.9,3,Denver
+Yellowwood,Cladrastis,kentukea,,19.2,60.29,38,42,108.79,4,Denver
+Yellowwood,Cladrastis,kentukea,,15,47.1,32,33,87.35,5,Denver
+"Zelkova, Chinese",Zelkova,sinica,,4.2,13.19,14,9,29.44,1,Denver
+"Zelkova, Japanese",Zelkova,serrata,,29.2,91.69,46,46,149.19,1,Denver
+"Zelkova, Japanese",Zelkova,serrata,,25.3,79.44,50,57,143.69,2,Grand Junction

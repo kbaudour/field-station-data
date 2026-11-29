@@ -1,0 +1,3676 @@
+{
+ "source": "Colorado Tree Coalition, 2026 State Champion list (coloradotrees.org)",
+ "snapshot": "2026-11-29.json",
+ "rule": "A Longmont tree makes the shortlist when its recorded trunk diameter reaches the smallest diameter on the state list for its species. Champions are ranked by points, which need height and crown spread the city does not record.",
+ "caveat": "City diameters are not champion measurements. Multi-stem trees are measured differently under American Forests rules, and diameters that land on round numbers may be estimates.",
+ "matched_species": 117,
+ "matched_trees": 14961,
+ "unmatched_trees": 7236,
+ "species": [
+  {
+   "champion_name": "Alder, European",
+   "longmont_trees": 29,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 16.5,
+   "smallest_listed_dbh_in": 16.1,
+   "listed_locations": [
+    "Denver",
+    "Littleton"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 148699,
+    "species": "Black alder",
+    "genus": "Alder",
+    "diameter_in": 10.0,
+    "condition": "Fair",
+    "place": "Sandstone Ranch",
+    "lat": 40.155721,
+    "lon": -105.03862
+   },
+   "gap_to_bar_in": -6.1
+  },
+  {
+   "champion_name": "Alder, Mountain (Thinleaf)",
+   "longmont_trees": 16,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 12.4,
+   "smallest_listed_dbh_in": 12.4,
+   "listed_locations": [
+    "White River N.F."
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 168658,
+    "species": "Thinleaf alder",
+    "genus": "Alder",
+    "diameter_in": 2.0,
+    "condition": "Dead",
+    "place": "County Line (street tree)",
+    "lat": 40.147246,
+    "lon": -105.052224
+   },
+   "gap_to_bar_in": -10.4
+  },
+  {
+   "champion_name": "Apple, Common",
+   "longmont_trees": 68,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 40.3,
+   "smallest_listed_dbh_in": 29.5,
+   "listed_locations": [
+    "Boulder",
+    "Denver",
+    "Hygiene",
+    "Westminster"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 147525,
+    "species": "Haralson apple",
+    "genus": "Apple",
+    "diameter_in": 3.0,
+    "condition": "Fair",
+    "place": "Roger's Grove",
+    "lat": 40.164116,
+    "lon": -105.128929
+   },
+   "gap_to_bar_in": -26.5
+  },
+  {
+   "champion_name": "Arborvitae",
+   "longmont_trees": 26,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 27.0,
+   "smallest_listed_dbh_in": 12.1,
+   "listed_locations": [
+    "Carbondale",
+    "Lakewood"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 155776,
+    "species": "Arborvitae",
+    "genus": "Arborvitae",
+    "diameter_in": 12.0,
+    "condition": "Fair",
+    "place": "Francis (street tree)",
+    "lat": 40.167564,
+    "lon": -105.116513
+   },
+   "gap_to_bar_in": -0.1
+  },
+  {
+   "champion_name": "Ash, European",
+   "longmont_trees": 3,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 45.5,
+   "smallest_listed_dbh_in": 30.0,
+   "listed_locations": [
+    "Arvada",
+    "Boulder",
+    "Broomfield"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 170669,
+    "species": "Hessei ash",
+    "genus": "Ash",
+    "diameter_in": 36.0,
+    "condition": "Fair",
+    "place": "Main (street tree)",
+    "lat": 40.178094,
+    "lon": -105.102293
+   },
+   "gap_to_bar_in": 6.0
+  },
+  {
+   "champion_name": "Ash, Green",
+   "longmont_trees": 1425,
+   "listed_entries": 7,
+   "top_listed_dbh_in": 52.7,
+   "smallest_listed_dbh_in": 47.4,
+   "listed_locations": [
+    "Boulder",
+    "Denver",
+    "Fort Collins",
+    "Grand Junction",
+    "Mead"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 153986,
+    "species": "Green ash",
+    "genus": "Ash",
+    "diameter_in": 50.0,
+    "condition": "Good",
+    "place": "Kimbark (street tree)",
+    "lat": 40.171287,
+    "lon": -105.101071
+   },
+   "gap_to_bar_in": 2.6
+  },
+  {
+   "champion_name": "Ash, White",
+   "longmont_trees": 217,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 46.9,
+   "smallest_listed_dbh_in": 43.5,
+   "listed_locations": [
+    "Cedaredge",
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 154154,
+    "species": "White ash",
+    "genus": "Ash",
+    "diameter_in": 38.0,
+    "condition": "Fair",
+    "place": "Emery (street tree)",
+    "lat": 40.168863,
+    "lon": -105.099747
+   },
+   "gap_to_bar_in": -5.5
+  },
+  {
+   "champion_name": "Aspen, Quaking",
+   "longmont_trees": 4,
+   "listed_entries": 5,
+   "top_listed_dbh_in": 42.8,
+   "smallest_listed_dbh_in": 29.4,
+   "listed_locations": [
+    "Clark",
+    "Rio Grande N.F.",
+    "San Juan N.F."
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 252244,
+    "species": "Quaking aspen",
+    "genus": "Aspen",
+    "diameter_in": 1.0,
+    "condition": "Good",
+    "place": "Atwood (street tree)",
+    "lat": 40.172415,
+    "lon": -105.096632
+   },
+   "gap_to_bar_in": -28.4
+  },
+  {
+   "champion_name": "Baldcypress",
+   "longmont_trees": 62,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 34.0,
+   "smallest_listed_dbh_in": 24.5,
+   "listed_locations": [
+    "Canon City",
+    "Fort Collins",
+    "Greeley"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 147193,
+    "species": "Bald cypress",
+    "genus": "Cypress",
+    "diameter_in": 15.0,
+    "condition": "Fair",
+    "place": "Roosevelt Park",
+    "lat": 40.172555,
+    "lon": -105.106149
+   },
+   "gap_to_bar_in": -9.5
+  },
+  {
+   "champion_name": "Beech, European",
+   "longmont_trees": 6,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 37.7,
+   "smallest_listed_dbh_in": 32.4,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 261606,
+    "species": "European beech",
+    "genus": "Beech",
+    "diameter_in": 4.0,
+    "condition": "Good",
+    "place": "Collyer Park",
+    "lat": 40.170583,
+    "lon": -105.097121
+   },
+   "gap_to_bar_in": -28.4
+  },
+  {
+   "champion_name": "Beech, Tri-color",
+   "longmont_trees": 3,
+   "listed_entries": 5,
+   "top_listed_dbh_in": 14.3,
+   "smallest_listed_dbh_in": 8.6,
+   "listed_locations": [
+    "Denver",
+    "Wheat Ridge"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 252006,
+    "species": "Tri-color beech",
+    "genus": "Beech",
+    "diameter_in": 2.0,
+    "condition": "Fair",
+    "place": "9th (street tree)",
+    "lat": 40.173938,
+    "lon": -105.127441
+   },
+   "gap_to_bar_in": -6.6
+  },
+  {
+   "champion_name": "Birch, Heritage River",
+   "longmont_trees": 4,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 21.9,
+   "smallest_listed_dbh_in": 21.9,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 264674,
+    "species": "Heritage River birch",
+    "genus": "Birch",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "Hawthorne (street tree)",
+    "lat": 40.147071,
+    "lon": -105.154606
+   },
+   "gap_to_bar_in": -19.9
+  },
+  {
+   "champion_name": "Birch, River",
+   "longmont_trees": 13,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 35.9,
+   "smallest_listed_dbh_in": 21.5,
+   "listed_locations": [
+    "Denver",
+    "Greeley"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 150667,
+    "species": "River birch",
+    "genus": "Birch",
+    "diameter_in": 6.0,
+    "condition": "Fair",
+    "place": "Garden Acres Park",
+    "lat": 40.193319,
+    "lon": -105.121067
+   },
+   "gap_to_bar_in": -15.5
+  },
+  {
+   "champion_name": "Birch, Western River",
+   "longmont_trees": 8,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 6.1,
+   "smallest_listed_dbh_in": 6.1,
+   "listed_locations": [
+    "Rocky Mtn. N.P."
+   ],
+   "longmont_on_list": false
+  },
+  {
+   "champion_name": "Boxelder",
+   "longmont_trees": 162,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 83.0,
+   "smallest_listed_dbh_in": 46.1,
+   "listed_locations": [
+    "Englewood",
+    "Orchard City",
+    "Palisade",
+    "Pueblo"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 333174,
+    "species": "Boxelder maple",
+    "genus": "Maple",
+    "diameter_in": 45.0,
+    "condition": "Good",
+    "place": "County Line (street tree)",
+    "lat": 40.17276,
+    "lon": -105.054731
+   },
+   "gap_to_bar_in": -1.1
+  },
+  {
+   "champion_name": "Buckeye, Ohio",
+   "longmont_trees": 34,
+   "listed_entries": 6,
+   "top_listed_dbh_in": 37.6,
+   "smallest_listed_dbh_in": 27.5,
+   "listed_locations": [
+    "Colorado Springs",
+    "Denver",
+    "Fort Collins",
+    "Wheat Ridge"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 147807,
+    "species": "Ohio buckeye",
+    "genus": "Buckeye",
+    "diameter_in": 21.0,
+    "condition": "Good",
+    "place": "Sandstone Ranch",
+    "lat": 40.153265,
+    "lon": -105.039446
+   },
+   "gap_to_bar_in": -6.5
+  },
+  {
+   "champion_name": "Buckthorn",
+   "longmont_trees": 9,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 16.3,
+   "smallest_listed_dbh_in": 16.3,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 155189,
+    "species": "Buckthorn",
+    "genus": "Buckthorn",
+    "diameter_in": 2.0,
+    "condition": "Fair",
+    "place": "Baker (street tree)",
+    "lat": 40.164565,
+    "lon": -105.094939
+   },
+   "gap_to_bar_in": -14.3
+  },
+  {
+   "champion_name": "Catalpa, Northern (Western)",
+   "longmont_trees": 433,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 83.8,
+   "smallest_listed_dbh_in": 57.7,
+   "listed_locations": [
+    "Denver",
+    "Loveland"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 155342,
+    "species": "Western catalpa",
+    "genus": "Catalpa",
+    "diameter_in": 44.0,
+    "condition": "Good",
+    "place": "Baker (street tree)",
+    "lat": 40.171424,
+    "lon": -105.094669
+   },
+   "gap_to_bar_in": -13.7
+  },
+  {
+   "champion_name": "Coffeetree, Kentucky",
+   "longmont_trees": 498,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 46.7,
+   "smallest_listed_dbh_in": 34.2,
+   "listed_locations": [
+    "Denver",
+    "Greeley",
+    "Pueblo"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 153335,
+    "species": "Kentucky coffeetree",
+    "genus": "Coffeetree",
+    "diameter_in": 28.0,
+    "condition": "Fair",
+    "place": "Sherman (street tree)",
+    "lat": 40.168477,
+    "lon": -105.115414
+   },
+   "gap_to_bar_in": -6.2
+  },
+  {
+   "champion_name": "Corktree, Amur",
+   "longmont_trees": 15,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 34.8,
+   "smallest_listed_dbh_in": 20.0,
+   "listed_locations": [
+    "Denver",
+    "Fort Collins",
+    "Greeley"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 145962,
+    "species": "Eye Stopper cork tree",
+    "genus": "Cork Tree",
+    "diameter_in": 13.0,
+    "condition": "Fair",
+    "place": "Thompson Park",
+    "lat": 40.165842,
+    "lon": -105.107817
+   },
+   "gap_to_bar_in": -7.0
+  },
+  {
+   "champion_name": "Cottonwood, Lanceleaf",
+   "longmont_trees": 128,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 82.1,
+   "smallest_listed_dbh_in": 81.2,
+   "listed_locations": [
+    "Fort Collins",
+    "Timnath"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 147387,
+    "species": "Lanceleaf cottonwood",
+    "genus": "Cottonwood",
+    "diameter_in": 36.0,
+    "condition": "Good",
+    "place": "Loomiller Park",
+    "lat": 40.178757,
+    "lon": -105.121794
+   },
+   "gap_to_bar_in": -45.2
+  },
+  {
+   "champion_name": "Cottonwood, Narrowleaf",
+   "longmont_trees": 72,
+   "listed_entries": 7,
+   "top_listed_dbh_in": 70.3,
+   "smallest_listed_dbh_in": 50.0,
+   "listed_locations": [
+    "Aspen",
+    "Durango",
+    "Gunnison",
+    "Lake City",
+    "Ouray",
+    "San Juan N.F."
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 151881,
+    "species": "Narrowleaf cottonwood",
+    "genus": "Cottonwood",
+    "diameter_in": 38.0,
+    "condition": "Fair",
+    "place": "Clark Park",
+    "lat": 40.176353,
+    "lon": -105.085071
+   },
+   "gap_to_bar_in": -12.0
+  },
+  {
+   "champion_name": "Cottonwood, Plains",
+   "longmont_trees": 1255,
+   "listed_entries": 7,
+   "top_listed_dbh_in": 115.9,
+   "smallest_listed_dbh_in": 91.4,
+   "listed_locations": [
+    "Arvada",
+    "Canon City",
+    "Fort Collins",
+    "Hudson",
+    "Montrose"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 152497,
+    "species": "Plains cottonwood",
+    "genus": "Cottonwood",
+    "diameter_in": 120.0,
+    "condition": "Fair",
+    "place": "Hamm Park",
+    "lat": 40.189089,
+    "lon": -105.056408
+   },
+   "gap_to_bar_in": 28.6
+  },
+  {
+   "champion_name": "Crabapple",
+   "longmont_trees": 217,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 41.2,
+   "smallest_listed_dbh_in": 23.5,
+   "listed_locations": [
+    "Denver",
+    "Durango"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 154506,
+    "species": "Spring Snow crabapple",
+    "genus": "Crabapple",
+    "diameter_in": 20.0,
+    "condition": "Good",
+    "place": "17th (street tree)",
+    "lat": 40.188514,
+    "lon": -105.151135
+   },
+   "gap_to_bar_in": -3.5
+  },
+  {
+   "champion_name": "Cypress, Arizona",
+   "longmont_trees": 9,
+   "listed_entries": 6,
+   "top_listed_dbh_in": 19.0,
+   "smallest_listed_dbh_in": 17.0,
+   "listed_locations": [
+    "Denver",
+    "Grand Junction"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 321810,
+    "species": "Arizona Cypress",
+    "genus": "Arizona Cypress",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "Sunset / Price Park",
+    "lat": 40.170951,
+    "lon": -105.121613
+   },
+   "gap_to_bar_in": -15.0
+  },
+  {
+   "champion_name": "Douglas-Fir",
+   "longmont_trees": 57,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 81.4,
+   "smallest_listed_dbh_in": 67.5,
+   "listed_locations": [
+    "Poncha Springs",
+    "South Fork"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 146151,
+    "species": "Douglas fir",
+    "genus": "Fir",
+    "diameter_in": 29.0,
+    "condition": "Fair",
+    "place": "Thompson Park",
+    "lat": 40.166171,
+    "lon": -105.107124
+   },
+   "gap_to_bar_in": -38.5
+  },
+  {
+   "champion_name": "Elm, American",
+   "longmont_trees": 115,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 71.0,
+   "smallest_listed_dbh_in": 62.0,
+   "listed_locations": [
+    "Denver",
+    "Fort Collins",
+    "Lakewood",
+    "Olney Springs"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 151036,
+    "species": "American elm",
+    "genus": "Elm",
+    "diameter_in": 67.0,
+    "condition": "Fair",
+    "place": "Pratt (street tree)",
+    "lat": 40.164794,
+    "lon": -105.10698
+   },
+   "gap_to_bar_in": 5.0
+  },
+  {
+   "champion_name": "Elm, David",
+   "longmont_trees": 23,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 19.9,
+   "smallest_listed_dbh_in": 19.9,
+   "listed_locations": [
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 248922,
+    "species": "David elm",
+    "genus": "Elm",
+    "diameter_in": 13.0,
+    "condition": "Good",
+    "place": "Rothrock / Dell Park",
+    "lat": 40.167241,
+    "lon": -105.078946
+   },
+   "gap_to_bar_in": -6.9
+  },
+  {
+   "champion_name": "Elm, Siberian",
+   "longmont_trees": 718,
+   "listed_entries": 5,
+   "top_listed_dbh_in": 81.5,
+   "smallest_listed_dbh_in": 57.0,
+   "listed_locations": [
+    "Atwood",
+    "Canon City",
+    "Fort Collins",
+    "Grand Junction",
+    "La Junta"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 148833,
+    "species": "Siberian elm",
+    "genus": "Elm",
+    "diameter_in": 63.0,
+    "condition": "Fair",
+    "place": "Sunset / Price Park",
+    "lat": 40.170403,
+    "lon": -105.121598
+   },
+   "gap_to_bar_in": 6.0
+  },
+  {
+   "champion_name": "Filbert, Turkish",
+   "longmont_trees": 90,
+   "listed_entries": 6,
+   "top_listed_dbh_in": 24.5,
+   "smallest_listed_dbh_in": 16.5,
+   "listed_locations": [
+    "Boulder",
+    "Denver",
+    "Fort Collins",
+    "Westminster"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 302781,
+    "species": "Turkish filbert",
+    "genus": "Filbert",
+    "diameter_in": 15.0,
+    "condition": "Good",
+    "place": "Thompson Park",
+    "lat": 40.167306,
+    "lon": -105.107778
+   },
+   "gap_to_bar_in": -1.5
+  },
+  {
+   "champion_name": "Fir, White",
+   "longmont_trees": 53,
+   "listed_entries": 6,
+   "top_listed_dbh_in": 53.5,
+   "smallest_listed_dbh_in": 37.3,
+   "listed_locations": [
+    "Canon City",
+    "San Juan N.F."
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 151813,
+    "species": "Concolor fir",
+    "genus": "Fir",
+    "diameter_in": 26.0,
+    "condition": "Fair",
+    "place": "Clark Park",
+    "lat": 40.178277,
+    "lon": -105.086213
+   },
+   "gap_to_bar_in": -11.3
+  },
+  {
+   "champion_name": "Ginkgo",
+   "longmont_trees": 7,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 32.3,
+   "smallest_listed_dbh_in": 21.0,
+   "listed_locations": [
+    "Canon City",
+    "Denver",
+    "Palisade"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 262120,
+    "species": "Autumn Gold ginkgo",
+    "genus": "Ginkgo",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "Longs Peak (street tree)",
+    "lat": 40.170445,
+    "lon": -105.113426
+   },
+   "gap_to_bar_in": -19.0
+  },
+  {
+   "champion_name": "Golden Rain Tree",
+   "longmont_trees": 12,
+   "listed_entries": 5,
+   "top_listed_dbh_in": 25.5,
+   "smallest_listed_dbh_in": 21.5,
+   "listed_locations": [
+    "Brighton",
+    "Denver",
+    "Grand Junction"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 152944,
+    "species": "Goldenrain Tree",
+    "genus": "Goldenrain Tree",
+    "diameter_in": 12.0,
+    "condition": "Fair",
+    "place": "17th (street tree)",
+    "lat": 40.188405,
+    "lon": -105.115361
+   },
+   "gap_to_bar_in": -9.5
+  },
+  {
+   "champion_name": "Hackberry",
+   "longmont_trees": 1007,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 53.6,
+   "smallest_listed_dbh_in": 44.0,
+   "listed_locations": [
+    "Denver",
+    "Fort Collins",
+    "Greeley",
+    "Loveland"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 149997,
+    "species": "Western hackberry",
+    "genus": "Hackberry",
+    "diameter_in": 41.0,
+    "condition": "Good",
+    "place": "Terry (street tree)",
+    "lat": 40.16629,
+    "lon": -105.105063
+   },
+   "gap_to_bar_in": -3.0
+  },
+  {
+   "champion_name": "Hawthorn, Cerro",
+   "longmont_trees": 5,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 8.2,
+   "smallest_listed_dbh_in": 8.2,
+   "listed_locations": [
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 300507,
+    "species": "Cerro Hawthorn",
+    "genus": "Cerro Hawthorn",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "DIckens",
+    "lat": 40.156185,
+    "lon": -105.096396
+   },
+   "gap_to_bar_in": -6.2
+  },
+  {
+   "champion_name": "Hawthorn, Cockspur",
+   "longmont_trees": 119,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 12.2,
+   "smallest_listed_dbh_in": 12.2,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 146261,
+    "species": "Thornless Cockspur hawthorn",
+    "genus": "Hawthorn",
+    "diameter_in": 11.0,
+    "condition": "Fair",
+    "place": "Thompson Park",
+    "lat": 40.166958,
+    "lon": -105.107104
+   },
+   "gap_to_bar_in": -1.2
+  },
+  {
+   "champion_name": "Hawthorn, Downy",
+   "longmont_trees": 1,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 36.0,
+   "smallest_listed_dbh_in": 27.0,
+   "listed_locations": [
+    "Denver",
+    "Greeley"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 146140,
+    "species": "Downy hawthorn",
+    "genus": "Hawthorn",
+    "diameter_in": 24.0,
+    "condition": "Fair",
+    "place": "Thompson Park",
+    "lat": 40.165904,
+    "lon": -105.107463
+   },
+   "gap_to_bar_in": -3.0
+  },
+  {
+   "champion_name": "Hawthorn, Russian",
+   "longmont_trees": 49,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 6.0,
+   "smallest_listed_dbh_in": 6.0,
+   "listed_locations": [
+    "Cortez"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 152013,
+    "species": "Russian hawthorn",
+    "genus": "Hawthorn",
+    "diameter_in": 11.0,
+    "condition": "Fair",
+    "place": "Collyer Park",
+    "lat": 40.170263,
+    "lon": -105.096686
+   },
+   "gap_to_bar_in": 5.0
+  },
+  {
+   "champion_name": "Honeylocust, Thornless",
+   "longmont_trees": 530,
+   "listed_entries": 5,
+   "top_listed_dbh_in": 47.8,
+   "smallest_listed_dbh_in": 44.0,
+   "listed_locations": [
+    "Denver",
+    "Fort Collins",
+    "Pueblo"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 155384,
+    "species": "Shademaster honeylocust",
+    "genus": "Honeylocust",
+    "diameter_in": 37.0,
+    "condition": "Fair",
+    "place": "Longs Peak (street tree)",
+    "lat": 40.171757,
+    "lon": -105.124783
+   },
+   "gap_to_bar_in": -7.0
+  },
+  {
+   "champion_name": "Hophornbeam, American",
+   "longmont_trees": 5,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 11.9,
+   "smallest_listed_dbh_in": 5.2,
+   "listed_locations": [
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 262500,
+    "species": "American hophornbeam",
+    "genus": "Hophornbeam",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "4th (street tree)",
+    "lat": 40.165818,
+    "lon": -105.096901
+   },
+   "gap_to_bar_in": -3.2
+  },
+  {
+   "champion_name": "Hornbeam, Columnar European",
+   "longmont_trees": 4,
+   "listed_entries": 6,
+   "top_listed_dbh_in": 19.9,
+   "smallest_listed_dbh_in": 13.5,
+   "listed_locations": [
+    "Boulder",
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 159782,
+    "species": "Pyramidal European hornbeam",
+    "genus": "Hornbeam",
+    "diameter_in": 10.0,
+    "condition": "Good",
+    "place": "Library",
+    "lat": 40.165372,
+    "lon": -105.100833
+   },
+   "gap_to_bar_in": -3.5
+  },
+  {
+   "champion_name": "Horsechestnut, Red",
+   "longmont_trees": 6,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 15.9,
+   "smallest_listed_dbh_in": 15.9,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 148353,
+    "species": "Red horsechestnut",
+    "genus": "Horsechestnut",
+    "diameter_in": 8.0,
+    "condition": "Good",
+    "place": "Dawson Park",
+    "lat": 40.191316,
+    "lon": -105.143782
+   },
+   "gap_to_bar_in": -7.9
+  },
+  {
+   "champion_name": "Juniper, Rocky Mountain",
+   "longmont_trees": 257,
+   "listed_entries": 6,
+   "top_listed_dbh_in": 82.8,
+   "smallest_listed_dbh_in": 32.0,
+   "listed_locations": [
+    "Denver",
+    "Durango",
+    "Gardner",
+    "Livermore"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 158206,
+    "species": "Rocky Mtn. juniper",
+    "genus": "Juniper",
+    "diameter_in": 27.0,
+    "condition": "Good",
+    "place": "3rd (street tree)",
+    "lat": 40.16739,
+    "lon": -105.12229
+   },
+   "gap_to_bar_in": -5.0
+  },
+  {
+   "champion_name": "Larch, European",
+   "longmont_trees": 2,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 39.5,
+   "smallest_listed_dbh_in": 33.1,
+   "listed_locations": [
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 148389,
+    "species": "European larch",
+    "genus": "Larch",
+    "diameter_in": 10.0,
+    "condition": "Fair",
+    "place": "Dawson Park",
+    "lat": 40.19021,
+    "lon": -105.148427
+   },
+   "gap_to_bar_in": -23.1
+  },
+  {
+   "champion_name": "Linden, American",
+   "longmont_trees": 150,
+   "listed_entries": 7,
+   "top_listed_dbh_in": 52.6,
+   "smallest_listed_dbh_in": 34.5,
+   "listed_locations": [
+    "Denver",
+    "Fort Collins",
+    "Lafayette",
+    "Wheat Ridge"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 159917,
+    "species": "American linden",
+    "genus": "Linden",
+    "diameter_in": 35.0,
+    "condition": "Fair",
+    "place": "Callahan House",
+    "lat": 40.164167,
+    "lon": -105.104982
+   },
+   "gap_to_bar_in": 0.5
+  },
+  {
+   "champion_name": "Linden, Littleleaf",
+   "longmont_trees": 282,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 52.0,
+   "smallest_listed_dbh_in": 39.0,
+   "listed_locations": [
+    "Boulder",
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 145944,
+    "species": "Greenspire linden",
+    "genus": "Linden",
+    "diameter_in": 28.0,
+    "condition": "Fair",
+    "place": "Thompson Park",
+    "lat": 40.167183,
+    "lon": -105.106956
+   },
+   "gap_to_bar_in": -11.0
+  },
+  {
+   "champion_name": "Linden, Silver",
+   "longmont_trees": 8,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 24.0,
+   "smallest_listed_dbh_in": 20.5,
+   "listed_locations": [
+    "Brighton",
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 264775,
+    "species": "Silver Lining linden",
+    "genus": "Linden",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "No location on file",
+    "lat": 40.175789,
+    "lon": -105.149102
+   },
+   "gap_to_bar_in": -18.5
+  },
+  {
+   "champion_name": "Locust, Black",
+   "longmont_trees": 43,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 58.0,
+   "smallest_listed_dbh_in": 47.8,
+   "listed_locations": [
+    "Arvada",
+    "Boulder",
+    "Durango",
+    "Wheat Ridge"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 153438,
+    "species": "Black locust",
+    "genus": "Locust",
+    "diameter_in": 32.0,
+    "condition": "Fair",
+    "place": "Vivian (street tree)",
+    "lat": 40.170142,
+    "lon": -105.119017
+   },
+   "gap_to_bar_in": -15.8
+  },
+  {
+   "champion_name": "Maackia, Amur",
+   "longmont_trees": 4,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 12.5,
+   "smallest_listed_dbh_in": 7.3,
+   "listed_locations": [
+    "Denver",
+    "Littleton",
+    "Wheat Ridge"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 319403,
+    "species": "Amur Maackia",
+    "genus": "Amur Maackia",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "Ken Pratt (street tree)",
+    "lat": 40.145971,
+    "lon": -105.124301
+   },
+   "gap_to_bar_in": -5.3
+  },
+  {
+   "champion_name": "Maple, Canyon (Bigtooth)",
+   "longmont_trees": 40,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 18.9,
+   "smallest_listed_dbh_in": 15.0,
+   "listed_locations": [
+    "Fort Collins",
+    "Wheat Ridge"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 148223,
+    "species": "Big Tooth maple",
+    "genus": "Maple",
+    "diameter_in": 15.0,
+    "condition": "Good",
+    "place": "Bross (street tree)",
+    "lat": 40.175538,
+    "lon": -105.108526
+   },
+   "gap_to_bar_in": 0.0
+  },
+  {
+   "champion_name": "Maple, Ginnala",
+   "longmont_trees": 128,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 36.8,
+   "smallest_listed_dbh_in": 19.5,
+   "listed_locations": [
+    "Boulder",
+    "Fort Collins",
+    "Littleton"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 169461,
+    "species": "Ginnala maple",
+    "genus": "Maple",
+    "diameter_in": 18.0,
+    "condition": "Fair",
+    "place": "Wastewater Treatment Plant",
+    "lat": 40.157241,
+    "lon": -105.087483
+   },
+   "gap_to_bar_in": -1.5
+  },
+  {
+   "champion_name": "Maple, Hedge",
+   "longmont_trees": 29,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 28.0,
+   "smallest_listed_dbh_in": 20.4,
+   "listed_locations": [
+    "Boulder",
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 146146,
+    "species": "Hedge maple",
+    "genus": "Maple",
+    "diameter_in": 30.0,
+    "condition": "Fair",
+    "place": "Thompson Park",
+    "lat": 40.165955,
+    "lon": -105.107084
+   },
+   "gap_to_bar_in": 9.6
+  },
+  {
+   "champion_name": "Maple, Norway",
+   "longmont_trees": 307,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 38.4,
+   "smallest_listed_dbh_in": 30.5,
+   "listed_locations": [
+    "Fort Collins",
+    "Wheat Ridge"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 150928,
+    "species": "Norway maple",
+    "genus": "Maple",
+    "diameter_in": 39.0,
+    "condition": "Fair",
+    "place": "Pratt (street tree)",
+    "lat": 40.165587,
+    "lon": -105.106743
+   },
+   "gap_to_bar_in": 8.5
+  },
+  {
+   "champion_name": "Maple, Norway (Red)",
+   "longmont_trees": 3,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 35.2,
+   "smallest_listed_dbh_in": 31.0,
+   "listed_locations": [
+    "Boulder",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 272719,
+    "species": "Royal Red maple",
+    "genus": "Maple",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "Main (street tree)",
+    "lat": 40.161005,
+    "lon": -105.102371
+   },
+   "gap_to_bar_in": -29.0
+  },
+  {
+   "champion_name": "Maple, Paperbark",
+   "longmont_trees": 1,
+   "listed_entries": 6,
+   "top_listed_dbh_in": 12.3,
+   "smallest_listed_dbh_in": 6.5,
+   "listed_locations": [
+    "Arvada",
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 261612,
+    "species": "Paperbark maple",
+    "genus": "Maple",
+    "diameter_in": 4.0,
+    "condition": "Good",
+    "place": "Athletic Field",
+    "lat": 40.177364,
+    "lon": -105.100998
+   },
+   "gap_to_bar_in": -2.5
+  },
+  {
+   "champion_name": "Maple, Red",
+   "longmont_trees": 26,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 25.6,
+   "smallest_listed_dbh_in": 20.5,
+   "listed_locations": [
+    "Boulder",
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 148137,
+    "species": "Red maple",
+    "genus": "Maple",
+    "diameter_in": 28.0,
+    "condition": "Fair",
+    "place": "Pratt (street tree)",
+    "lat": 40.174835,
+    "lon": -105.107507
+   },
+   "gap_to_bar_in": 7.5
+  },
+  {
+   "champion_name": "Maple, Rocky Mountain",
+   "longmont_trees": 5,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 13.5,
+   "smallest_listed_dbh_in": 6.1,
+   "listed_locations": [
+    "Crawford",
+    "Rocky Mtn. N.P.",
+    "San Juan N.F."
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 260517,
+    "species": "Rocky Mountain maple",
+    "genus": "Maple",
+    "diameter_in": 6.0,
+    "condition": "Good",
+    "place": "Gay (street tree)",
+    "lat": 40.167541,
+    "lon": -105.110116
+   },
+   "gap_to_bar_in": -0.1
+  },
+  {
+   "champion_name": "Maple, Silver",
+   "longmont_trees": 293,
+   "listed_entries": 6,
+   "top_listed_dbh_in": 84.9,
+   "smallest_listed_dbh_in": 70.0,
+   "listed_locations": [
+    "Bellvue",
+    "Boulder",
+    "Carbondale",
+    "Durango",
+    "Lyons"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 154304,
+    "species": "Silver maple",
+    "genus": "Maple",
+    "diameter_in": 64.0,
+    "condition": "Fair",
+    "place": "6th (street tree)",
+    "lat": 40.169135,
+    "lon": -105.098545
+   },
+   "gap_to_bar_in": -6.0
+  },
+  {
+   "champion_name": "Maple, Sugar",
+   "longmont_trees": 52,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 38.9,
+   "smallest_listed_dbh_in": 28.5,
+   "listed_locations": [
+    "Boulder",
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 152678,
+    "species": "Sugar maple",
+    "genus": "Maple",
+    "diameter_in": 27.0,
+    "condition": "Fair",
+    "place": "3rd (street tree)",
+    "lat": 40.164051,
+    "lon": -105.104868
+   },
+   "gap_to_bar_in": -1.5
+  },
+  {
+   "champion_name": "Maple, Tartarian",
+   "longmont_trees": 106,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 16.9,
+   "smallest_listed_dbh_in": 11.1,
+   "listed_locations": [
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 145576,
+    "species": "Tatarian maple",
+    "genus": "Maple",
+    "diameter_in": 12.0,
+    "condition": "Good",
+    "place": "Steven Day Park",
+    "lat": 40.182811,
+    "lon": -105.064745
+   },
+   "gap_to_bar_in": 0.9
+  },
+  {
+   "champion_name": "Mountain-Ash, European",
+   "longmont_trees": 10,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 23.8,
+   "smallest_listed_dbh_in": 23.8,
+   "listed_locations": [
+    "Glenwood Springs"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 250587,
+    "species": "European mountain ash",
+    "genus": "Mountain Ash",
+    "diameter_in": 15.0,
+    "condition": "Fair",
+    "place": "6th (street tree)",
+    "lat": 40.168546,
+    "lon": -105.120482
+   },
+   "gap_to_bar_in": -8.8
+  },
+  {
+   "champion_name": "Oak, Bur",
+   "longmont_trees": 618,
+   "listed_entries": 7,
+   "top_listed_dbh_in": 74.0,
+   "smallest_listed_dbh_in": 48.8,
+   "listed_locations": [
+    "Aurora",
+    "Denver",
+    "Englewood",
+    "Hygiene",
+    "Loveland"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 146925,
+    "species": "Bur oak",
+    "genus": "Oak",
+    "diameter_in": 43.0,
+    "condition": "Fair",
+    "place": "Roosevelt Park",
+    "lat": 40.170971,
+    "lon": -105.107262
+   },
+   "gap_to_bar_in": -5.8
+  },
+  {
+   "champion_name": "Oak, Chestnut",
+   "longmont_trees": 4,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 38.1,
+   "smallest_listed_dbh_in": 34.0,
+   "listed_locations": [
+    "Boulder"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 295839,
+    "species": "Chestnut oak",
+    "genus": "Oak",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "Rough & Ready Park",
+    "lat": 40.195423,
+    "lon": -105.089113
+   },
+   "gap_to_bar_in": -32.0
+  },
+  {
+   "champion_name": "Oak, Chinkapin",
+   "longmont_trees": 270,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 37.9,
+   "smallest_listed_dbh_in": 29.0,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 153919,
+    "species": "Chinkapin oak",
+    "genus": "Oak",
+    "diameter_in": 18.0,
+    "condition": "Fair",
+    "place": "Kimbark (street tree)",
+    "lat": 40.168885,
+    "lon": -105.101308
+   },
+   "gap_to_bar_in": -11.0
+  },
+  {
+   "champion_name": "Oak, Columnar English",
+   "longmont_trees": 27,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 33.6,
+   "smallest_listed_dbh_in": 30.8,
+   "listed_locations": [
+    "Denver",
+    "Lakewood"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 145519,
+    "species": "English 'Columnar' oak",
+    "genus": "Oak",
+    "diameter_in": 11.0,
+    "condition": "Good",
+    "place": "Blue Sky Park",
+    "lat": 40.142422,
+    "lon": -105.171599
+   },
+   "gap_to_bar_in": -19.8
+  },
+  {
+   "champion_name": "Oak, English",
+   "longmont_trees": 226,
+   "listed_entries": 10,
+   "top_listed_dbh_in": 58.7,
+   "smallest_listed_dbh_in": 44.5,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 150982,
+    "species": "English oak",
+    "genus": "Oak",
+    "diameter_in": 39.0,
+    "condition": "Good",
+    "place": "5th (street tree)",
+    "lat": 40.167486,
+    "lon": -105.106536
+   },
+   "gap_to_bar_in": -5.5
+  },
+  {
+   "champion_name": "Oak, Gambel",
+   "longmont_trees": 104,
+   "listed_entries": 6,
+   "top_listed_dbh_in": 46.0,
+   "smallest_listed_dbh_in": 31.8,
+   "listed_locations": [
+    "Colorado Springs",
+    "Durango",
+    "Littleton",
+    "Pagosa Springs"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 156198,
+    "species": "Gambel oak",
+    "genus": "Oak",
+    "diameter_in": 5.0,
+    "condition": "Good",
+    "place": "21st (street tree)",
+    "lat": 40.195931,
+    "lon": -105.114667
+   },
+   "gap_to_bar_in": -26.8
+  },
+  {
+   "champion_name": "Oak, Northern Red",
+   "longmont_trees": 178,
+   "listed_entries": 9,
+   "top_listed_dbh_in": 60.0,
+   "smallest_listed_dbh_in": 50.0,
+   "listed_locations": [
+    "Boulder",
+    "Denver",
+    "Fort Collins",
+    "Wheat Ridge"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 149110,
+    "species": "Northern Red oak",
+    "genus": "Oak",
+    "diameter_in": 48.0,
+    "condition": "Good",
+    "place": "8th (street tree)",
+    "lat": 40.172441,
+    "lon": -105.110761
+   },
+   "gap_to_bar_in": -2.0
+  },
+  {
+   "champion_name": "Oak, Pin",
+   "longmont_trees": 25,
+   "listed_entries": 8,
+   "top_listed_dbh_in": 41.8,
+   "smallest_listed_dbh_in": 32.6,
+   "listed_locations": [
+    "Boulder",
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 154285,
+    "species": "Pin oak",
+    "genus": "Oak",
+    "diameter_in": 38.0,
+    "condition": "Good",
+    "place": "Longs Peak (street tree)",
+    "lat": 40.17058,
+    "lon": -105.098836
+   },
+   "gap_to_bar_in": 5.4
+  },
+  {
+   "champion_name": "Oak, Sawtooth",
+   "longmont_trees": 10,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 18.3,
+   "smallest_listed_dbh_in": 12.0,
+   "listed_locations": [
+    "Denver",
+    "Englewood"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 313720,
+    "species": "Sawtooth Oak",
+    "genus": "Sawtooth Oak",
+    "diameter_in": 3.0,
+    "condition": "Fair",
+    "place": "No location on file",
+    "lat": 40.198587,
+    "lon": -105.088702
+   },
+   "gap_to_bar_in": -9.0
+  },
+  {
+   "champion_name": "Oak, Scarlet",
+   "longmont_trees": 4,
+   "listed_entries": 5,
+   "top_listed_dbh_in": 42.5,
+   "smallest_listed_dbh_in": 33.3,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 151568,
+    "species": "Scarlet oak",
+    "genus": "Oak",
+    "diameter_in": 18.0,
+    "condition": "Good",
+    "place": "Lincoln (street tree)",
+    "lat": 40.168064,
+    "lon": -105.113149
+   },
+   "gap_to_bar_in": -15.3
+  },
+  {
+   "champion_name": "Oak, Shingle",
+   "longmont_trees": 1,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 38.8,
+   "smallest_listed_dbh_in": 32.5,
+   "listed_locations": [
+    "Boulder",
+    "Wheat Ridge"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 151555,
+    "species": "Shingle oak",
+    "genus": "Oak",
+    "diameter_in": 14.0,
+    "condition": "Good",
+    "place": "Lincoln (street tree)",
+    "lat": 40.168796,
+    "lon": -105.112996
+   },
+   "gap_to_bar_in": -18.5
+  },
+  {
+   "champion_name": "Oak, Shumard",
+   "longmont_trees": 72,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 51.7,
+   "smallest_listed_dbh_in": 48.4,
+   "listed_locations": [
+    "Arvada",
+    "Boulder",
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 145393,
+    "species": "Shumard oak",
+    "genus": "Oak",
+    "diameter_in": 10.0,
+    "condition": "Very poor",
+    "place": "Parks Admin Building",
+    "lat": 40.162846,
+    "lon": -105.121426
+   },
+   "gap_to_bar_in": -38.4
+  },
+  {
+   "champion_name": "Oak, Swamp White",
+   "longmont_trees": 308,
+   "listed_entries": 5,
+   "top_listed_dbh_in": 42.0,
+   "smallest_listed_dbh_in": 32.7,
+   "listed_locations": [
+    "Boulder",
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 153465,
+    "species": "Swamp White oak",
+    "genus": "Oak",
+    "diameter_in": 33.0,
+    "condition": "Fair",
+    "place": "Vivian (street tree)",
+    "lat": 40.167654,
+    "lon": -105.1189
+   },
+   "gap_to_bar_in": 0.3
+  },
+  {
+   "champion_name": "Oak, Texas Red",
+   "longmont_trees": 15,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 22.1,
+   "smallest_listed_dbh_in": 19.1,
+   "listed_locations": [
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 260519,
+    "species": "Texas Red oak",
+    "genus": "Oak",
+    "diameter_in": 3.0,
+    "condition": "Good",
+    "place": "Grant (street tree)",
+    "lat": 40.169592,
+    "lon": -105.114261
+   },
+   "gap_to_bar_in": -16.1
+  },
+  {
+   "champion_name": "Oak, Wavyleaf",
+   "longmont_trees": 5,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 11.7,
+   "smallest_listed_dbh_in": 10.5,
+   "listed_locations": [
+    "Boulder",
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 145395,
+    "species": "Waveyleaf oak",
+    "genus": "Oak",
+    "diameter_in": 2.0,
+    "condition": "Excellent",
+    "place": "Parks Admin Building",
+    "lat": 40.162953,
+    "lon": -105.121481
+   },
+   "gap_to_bar_in": -8.5
+  },
+  {
+   "champion_name": "Oak, White",
+   "longmont_trees": 2,
+   "listed_entries": 6,
+   "top_listed_dbh_in": 45.5,
+   "smallest_listed_dbh_in": 36.3,
+   "listed_locations": [
+    "Boulder",
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 313641,
+    "species": "White oak",
+    "genus": "Oak",
+    "diameter_in": 15.0,
+    "condition": "Fair",
+    "place": "Sunset (street tree)",
+    "lat": 40.149237,
+    "lon": -105.123614
+   },
+   "gap_to_bar_in": -21.3
+  },
+  {
+   "champion_name": "Olive, Russian",
+   "longmont_trees": 53,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 42.5,
+   "smallest_listed_dbh_in": 35.2,
+   "listed_locations": [
+    "Boulder",
+    "Cortez",
+    "Gilcrest"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 158546,
+    "species": "Russian Olive",
+    "genus": "Russian Olive",
+    "diameter_in": 36.0,
+    "condition": "Fair",
+    "place": "Camden (street tree)",
+    "lat": 40.1785,
+    "lon": -105.147131
+   },
+   "gap_to_bar_in": 0.8
+  },
+  {
+   "champion_name": "Osage Orange",
+   "longmont_trees": 90,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 46.6,
+   "smallest_listed_dbh_in": 34.0,
+   "listed_locations": [
+    "Denver",
+    "Golden",
+    "Higbee"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 261526,
+    "species": "Orange osage",
+    "genus": "Osage",
+    "diameter_in": 7.0,
+    "condition": "Good",
+    "place": "Judson (street tree)",
+    "lat": 40.165665,
+    "lon": -105.118326
+   },
+   "gap_to_bar_in": -27.0
+  },
+  {
+   "champion_name": "Pagodatree, Japanese",
+   "longmont_trees": 5,
+   "listed_entries": 6,
+   "top_listed_dbh_in": 46.9,
+   "smallest_listed_dbh_in": 28.6,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 302706,
+    "species": "Japanese Pagoda Tree",
+    "genus": "Japanese Pagoda Tree",
+    "diameter_in": 8.0,
+    "condition": "Fair",
+    "place": "3rd (street tree)",
+    "lat": 40.164019,
+    "lon": -105.078653
+   },
+   "gap_to_bar_in": -20.6
+  },
+  {
+   "champion_name": "Parrotia",
+   "longmont_trees": 2,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 13.7,
+   "smallest_listed_dbh_in": 8.1,
+   "listed_locations": [
+    "Cedaredge",
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 323814,
+    "species": "Persian Ironwood",
+    "genus": "Persian Ironwood",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "Flanders Park",
+    "lat": 40.196821,
+    "lon": -105.145709
+   },
+   "gap_to_bar_in": -6.1
+  },
+  {
+   "champion_name": "Pear, Common",
+   "longmont_trees": 12,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 35.7,
+   "smallest_listed_dbh_in": 24.5,
+   "listed_locations": [
+    "Brighton",
+    "Denver",
+    "Longmont"
+   ],
+   "longmont_on_list": true,
+   "longmont_widest": {
+    "id": 304569,
+    "species": "Bartlett Pear",
+    "genus": "Bartlett Pear",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "Roger's Grove",
+    "lat": 40.16373,
+    "lon": -105.128999
+   },
+   "gap_to_bar_in": -22.5
+  },
+  {
+   "champion_name": "Pear, Ussurian",
+   "longmont_trees": 1,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 15.1,
+   "smallest_listed_dbh_in": 11.2,
+   "listed_locations": [
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 302784,
+    "species": "Ussurian pear",
+    "genus": "Pear",
+    "diameter_in": 13.0,
+    "condition": "Fair",
+    "place": "Thompson Park",
+    "lat": 40.167307,
+    "lon": -105.107883
+   },
+   "gap_to_bar_in": 1.8
+  },
+  {
+   "champion_name": "Pecan",
+   "longmont_trees": 8,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 44.8,
+   "smallest_listed_dbh_in": 35.1,
+   "listed_locations": [
+    "Delta",
+    "Greeley",
+    "Lakewood",
+    "Manzanola"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 325842,
+    "species": "Hardy Pecan",
+    "genus": "Hardy Pecan",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "Thompson Park",
+    "lat": 40.166247,
+    "lon": -105.10824
+   },
+   "gap_to_bar_in": -33.1
+  },
+  {
+   "champion_name": "Persimmon, Common",
+   "longmont_trees": 3,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 29.0,
+   "smallest_listed_dbh_in": 9.0,
+   "listed_locations": [
+    "Eads",
+    "Fort Collins",
+    "Olney Springs"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 349140,
+    "species": "American Persimmon",
+    "genus": "American Persimmon",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "Roger's Grove",
+    "lat": 40.163838,
+    "lon": -105.1288
+   },
+   "gap_to_bar_in": -7.0
+  },
+  {
+   "champion_name": "Pine, Austrian",
+   "longmont_trees": 930,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 46.7,
+   "smallest_listed_dbh_in": 36.0,
+   "listed_locations": [
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 152137,
+    "species": "Austrian pine",
+    "genus": "Pine",
+    "diameter_in": 35.0,
+    "condition": "Poor",
+    "place": "Clark Park",
+    "lat": 40.176679,
+    "lon": -105.086563
+   },
+   "gap_to_bar_in": -1.0
+  },
+  {
+   "champion_name": "Pine, Bosnian",
+   "longmont_trees": 30,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 12.0,
+   "smallest_listed_dbh_in": 9.1,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 159109,
+    "species": "Bosnian pine",
+    "genus": "Pine",
+    "diameter_in": 18.0,
+    "condition": "Good",
+    "place": "Ute (street tree)",
+    "lat": 40.195976,
+    "lon": -105.067507
+   },
+   "gap_to_bar_in": 8.9
+  },
+  {
+   "champion_name": "Pine, Bristlecone",
+   "longmont_trees": 21,
+   "listed_entries": 8,
+   "top_listed_dbh_in": 60.2,
+   "smallest_listed_dbh_in": 43.0,
+   "listed_locations": [
+    "Fairplay",
+    "Pike N. F.",
+    "San Isabel N. F."
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 145427,
+    "species": "Bristlecone pine",
+    "genus": "Pine",
+    "diameter_in": 10.0,
+    "condition": "Good",
+    "place": "Blue Sky Park",
+    "lat": 40.140996,
+    "lon": -105.173869
+   },
+   "gap_to_bar_in": -33.0
+  },
+  {
+   "champion_name": "Pine, Limber",
+   "longmont_trees": 42,
+   "listed_entries": 10,
+   "top_listed_dbh_in": 68.4,
+   "smallest_listed_dbh_in": 34.0,
+   "listed_locations": [
+    "Boulder Co.",
+    "Fairplay",
+    "Gunnison N.F.",
+    "Jefferson",
+    "Pike N. F.",
+    "San Isabel N. F."
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 260500,
+    "species": "Vanderwolf pine",
+    "genus": "Pine",
+    "diameter_in": 12.0,
+    "condition": "Good",
+    "place": "Quail Campus",
+    "lat": 40.147781,
+    "lon": -105.097387
+   },
+   "gap_to_bar_in": -22.0
+  },
+  {
+   "champion_name": "Pine, Lodgepole",
+   "longmont_trees": 32,
+   "listed_entries": 5,
+   "top_listed_dbh_in": 30.9,
+   "smallest_listed_dbh_in": 24.2,
+   "listed_locations": [
+    "Rocky Mtn. N.P.",
+    "White River N.F.",
+    "Winter Park"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 283781,
+    "species": "Lodgepole pine",
+    "genus": "Pine",
+    "diameter_in": 16.0,
+    "condition": "Fair",
+    "place": "Gay (street tree)",
+    "lat": 40.159893,
+    "lon": -105.110379
+   },
+   "gap_to_bar_in": -8.2
+  },
+  {
+   "champion_name": "Pine, Mugho",
+   "longmont_trees": 29,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 28.2,
+   "smallest_listed_dbh_in": 26.1,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 313847,
+    "species": "Mugo pine",
+    "genus": "Pine",
+    "diameter_in": 2.0,
+    "condition": "Fair",
+    "place": "No location on file",
+    "lat": 40.19132,
+    "lon": -105.128478
+   },
+   "gap_to_bar_in": -24.1
+  },
+  {
+   "champion_name": "Pine, Pinyon",
+   "longmont_trees": 523,
+   "listed_entries": 5,
+   "top_listed_dbh_in": 46.0,
+   "smallest_listed_dbh_in": 27.5,
+   "listed_locations": [
+    "Black Canyon of the Gunnison Nat'l Park",
+    "Crestone",
+    "Durango",
+    "Ignacio",
+    "Uncompahgre Plateau"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 156096,
+    "species": "Pinon pine",
+    "genus": "Pine",
+    "diameter_in": 15.0,
+    "condition": "Fair",
+    "place": "21st (street tree)",
+    "lat": 40.195749,
+    "lon": -105.112783
+   },
+   "gap_to_bar_in": -12.5
+  },
+  {
+   "champion_name": "Pine, Ponderosa",
+   "longmont_trees": 489,
+   "listed_entries": 8,
+   "top_listed_dbh_in": 61.9,
+   "smallest_listed_dbh_in": 42.8,
+   "listed_locations": [
+    "Buena Vista",
+    "Gunnison N.F.",
+    "San Juan N.F.",
+    "Uncompahgre Plateau"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 159452,
+    "species": "Ponderosa pine",
+    "genus": "Pine",
+    "diameter_in": 35.0,
+    "condition": "Good",
+    "place": "Centennial Pool",
+    "lat": 40.18104,
+    "lon": -105.083999
+   },
+   "gap_to_bar_in": -7.8
+  },
+  {
+   "champion_name": "Pine, Scotch",
+   "longmont_trees": 162,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 45.1,
+   "smallest_listed_dbh_in": 45.1,
+   "listed_locations": [
+    "Boulder"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 157592,
+    "species": "Scotch pine",
+    "genus": "Pine",
+    "diameter_in": 29.0,
+    "condition": "Poor",
+    "place": "Pratt (street tree)",
+    "lat": 40.145993,
+    "lon": -105.106919
+   },
+   "gap_to_bar_in": -16.1
+  },
+  {
+   "champion_name": "Pine, Southwestern White",
+   "longmont_trees": 16,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 50.3,
+   "smallest_listed_dbh_in": 36.3,
+   "listed_locations": [
+    "San Juan N.F."
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 145992,
+    "species": "Southwestern White pine",
+    "genus": "Pine",
+    "diameter_in": 11.0,
+    "condition": "Fair",
+    "place": "Thompson Park",
+    "lat": 40.167226,
+    "lon": -105.107202
+   },
+   "gap_to_bar_in": -25.3
+  },
+  {
+   "champion_name": "Pine, Swiss Stone",
+   "longmont_trees": 2,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 24.0,
+   "smallest_listed_dbh_in": 24.0,
+   "listed_locations": [
+    "Wheat Ridge"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 147949,
+    "species": "Swiss Stone pine",
+    "genus": "Pine",
+    "diameter_in": 4.0,
+    "condition": "Good",
+    "place": "Dawson Park",
+    "lat": 40.191414,
+    "lon": -105.140073
+   },
+   "gap_to_bar_in": -20.0
+  },
+  {
+   "champion_name": "Pistache, Chinese",
+   "longmont_trees": 3,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 35.2,
+   "smallest_listed_dbh_in": 8.7,
+   "listed_locations": [
+    "Denver",
+    "Eads",
+    "Grand Junction",
+    "Palisade"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 307829,
+    "species": "Chinese Pistache",
+    "genus": "Chinese Pistache",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "Willow Creek Park",
+    "lat": 40.1489,
+    "lon": -105.142347
+   },
+   "gap_to_bar_in": -6.7
+  },
+  {
+   "champion_name": "Planetree, London",
+   "longmont_trees": 52,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 49.7,
+   "smallest_listed_dbh_in": 39.5,
+   "listed_locations": [
+    "Grand Junction",
+    "Longmont"
+   ],
+   "longmont_on_list": true,
+   "longmont_widest": {
+    "id": 248908,
+    "species": "London Planetree",
+    "genus": "London Planetree",
+    "diameter_in": 6.0,
+    "condition": "Good",
+    "place": "Thompson Park",
+    "lat": 40.166079,
+    "lon": -105.107049
+   },
+   "gap_to_bar_in": -33.5
+  },
+  {
+   "champion_name": "Plum, American",
+   "longmont_trees": 26,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 11.7,
+   "smallest_listed_dbh_in": 11.7,
+   "listed_locations": [
+    "Wheat Ridge"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 157990,
+    "species": "American plum",
+    "genus": "Plum",
+    "diameter_in": 13.0,
+    "condition": "Good",
+    "place": "Main (street tree)",
+    "lat": 40.201935,
+    "lon": -105.102515
+   },
+   "gap_to_bar_in": 1.3
+  },
+  {
+   "champion_name": "Plum, Newport",
+   "longmont_trees": 33,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 17.5,
+   "smallest_listed_dbh_in": 17.5,
+   "listed_locations": [
+    "Lakewood"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 145790,
+    "species": "Newport plum",
+    "genus": "Plum",
+    "diameter_in": 12.0,
+    "condition": "Fair",
+    "place": "Sunlight (street tree)",
+    "lat": 40.195505,
+    "lon": -105.090525
+   },
+   "gap_to_bar_in": -5.5
+  },
+  {
+   "champion_name": "Poplar, Silver (White)",
+   "longmont_trees": 15,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 84.5,
+   "smallest_listed_dbh_in": 57.9,
+   "listed_locations": [
+    "Brush",
+    "Colorado Springs",
+    "Fountain",
+    "Mead"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 333636,
+    "species": "Silver poplar",
+    "genus": "Poplar",
+    "diameter_in": 78.0,
+    "condition": "Fair",
+    "place": "Cr 26 (street tree)",
+    "lat": 40.174883,
+    "lon": -105.002249
+   },
+   "gap_to_bar_in": 20.1
+  },
+  {
+   "champion_name": "Redbud, Eastern",
+   "longmont_trees": 38,
+   "listed_entries": 5,
+   "top_listed_dbh_in": 37.6,
+   "smallest_listed_dbh_in": 26.3,
+   "listed_locations": [
+    "Denver",
+    "Lakewood",
+    "Wheat Ridge"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 258201,
+    "species": "Eastern redbud",
+    "genus": "Redbud",
+    "diameter_in": 20.0,
+    "condition": "Fair",
+    "place": "3rd (street tree)",
+    "lat": 40.164688,
+    "lon": -105.109535
+   },
+   "gap_to_bar_in": -6.3
+  },
+  {
+   "champion_name": "Redcedar, Eastern",
+   "longmont_trees": 8,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 26.6,
+   "smallest_listed_dbh_in": 26.6,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 265042,
+    "species": "Cry Baby Red cedar",
+    "genus": "Cedar",
+    "diameter_in": 2.0,
+    "condition": "Good",
+    "place": "Sunset / Price Park",
+    "lat": 40.16997,
+    "lon": -105.122098
+   },
+   "gap_to_bar_in": -24.6
+  },
+  {
+   "champion_name": "Rubbertree, Hardy",
+   "longmont_trees": 39,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 13.7,
+   "smallest_listed_dbh_in": 10.9,
+   "listed_locations": [
+    "Denver",
+    "Grand Junction"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 261618,
+    "species": "Hardy rubber tree",
+    "genus": "Rubber Tree",
+    "diameter_in": 5.0,
+    "condition": "Good",
+    "place": "Athletic Field",
+    "lat": 40.176841,
+    "lon": -105.100198
+   },
+   "gap_to_bar_in": -5.9
+  },
+  {
+   "champion_name": "Serviceberry, Autumn Brilliance",
+   "longmont_trees": 23,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 10.7,
+   "smallest_listed_dbh_in": 10.7,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 262533,
+    "species": "Autumn Brilliance serviceberry",
+    "genus": "Serviceberry",
+    "diameter_in": 3.0,
+    "condition": "Poor",
+    "place": "No location on file",
+    "lat": 40.148382,
+    "lon": -105.176841
+   },
+   "gap_to_bar_in": -7.7
+  },
+  {
+   "champion_name": "Spruce, Blue",
+   "longmont_trees": 832,
+   "listed_entries": 8,
+   "top_listed_dbh_in": 49.3,
+   "smallest_listed_dbh_in": 43.6,
+   "listed_locations": [
+    "Ouray",
+    "Saguache County",
+    "San Juan N.F.",
+    "Sawpit"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 152207,
+    "species": "Colorado spruce",
+    "genus": "Spruce",
+    "diameter_in": 37.0,
+    "condition": "Fair",
+    "place": "Clark Park",
+    "lat": 40.177187,
+    "lon": -105.087227
+   },
+   "gap_to_bar_in": -6.6
+  },
+  {
+   "champion_name": "Spruce, Serbian",
+   "longmont_trees": 4,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 8.6,
+   "smallest_listed_dbh_in": 3.8,
+   "listed_locations": [
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 159758,
+    "species": "Serbian spruce",
+    "genus": "Spruce",
+    "diameter_in": 6.0,
+    "condition": "Fair",
+    "place": "Civic Center",
+    "lat": 40.164136,
+    "lon": -105.100197
+   },
+   "gap_to_bar_in": 2.2
+  },
+  {
+   "champion_name": "Spruce, White",
+   "longmont_trees": 64,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 27.2,
+   "smallest_listed_dbh_in": 24.0,
+   "listed_locations": [
+    "Fort Collins",
+    "Littleton"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 333603,
+    "species": "Black Hills spruce",
+    "genus": "Spruce",
+    "diameter_in": 26.0,
+    "condition": "Good",
+    "place": "Cr 5 (street tree)",
+    "lat": 40.178856,
+    "lon": -105.016741
+   },
+   "gap_to_bar_in": 2.0
+  },
+  {
+   "champion_name": "Sweetgum",
+   "longmont_trees": 23,
+   "listed_entries": 4,
+   "top_listed_dbh_in": 26.4,
+   "smallest_listed_dbh_in": 18.8,
+   "listed_locations": [
+    "Boulder",
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 157339,
+    "species": "Sweetgum",
+    "genus": "Sweetgum",
+    "diameter_in": 14.0,
+    "condition": "Fair",
+    "place": "3rd (street tree)",
+    "lat": 40.161362,
+    "lon": -105.069651
+   },
+   "gap_to_bar_in": -4.8
+  },
+  {
+   "champion_name": "Sycamore, American",
+   "longmont_trees": 21,
+   "listed_entries": 10,
+   "top_listed_dbh_in": 54.4,
+   "smallest_listed_dbh_in": 43.2,
+   "listed_locations": [
+    "Boulder",
+    "Denver",
+    "La Junta",
+    "Longmont",
+    "Rocky Ford",
+    "Wheat Ridge"
+   ],
+   "longmont_on_list": true,
+   "longmont_widest": {
+    "id": 148144,
+    "species": "Sycamore",
+    "genus": "Sycamore",
+    "diameter_in": 38.0,
+    "condition": "Fair",
+    "place": "Pratt (street tree)",
+    "lat": 40.174093,
+    "lon": -105.107482
+   },
+   "gap_to_bar_in": -5.2
+  },
+  {
+   "champion_name": "Tree Lilac, Japanese",
+   "longmont_trees": 94,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 24.7,
+   "smallest_listed_dbh_in": 23.6,
+   "listed_locations": [
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 154455,
+    "species": "Japanese lilac",
+    "genus": "Lilac",
+    "diameter_in": 12.0,
+    "condition": "Good",
+    "place": "17th (street tree)",
+    "lat": 40.188485,
+    "lon": -105.146202
+   },
+   "gap_to_bar_in": -11.6
+  },
+  {
+   "champion_name": "Tree-of-Heaven",
+   "longmont_trees": 3,
+   "listed_entries": 2,
+   "top_listed_dbh_in": 62.1,
+   "smallest_listed_dbh_in": 36.6,
+   "listed_locations": [
+    "Denver",
+    "Fort Collins"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 304966,
+    "species": "Tree of Heaven",
+    "genus": "Tree Of Heaven",
+    "diameter_in": 22.0,
+    "condition": "Fair",
+    "place": "3rd (street tree)",
+    "lat": 40.166728,
+    "lon": -105.11905
+   },
+   "gap_to_bar_in": -14.6
+  },
+  {
+   "champion_name": "Tuliptree (Yellow Poplar)",
+   "longmont_trees": 4,
+   "listed_entries": 5,
+   "top_listed_dbh_in": 40.0,
+   "smallest_listed_dbh_in": 29.0,
+   "listed_locations": [
+    "Boulder",
+    "Canon City",
+    "Denver",
+    "Fort Collins",
+    "Pueblo"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 151920,
+    "species": "Tuliptree",
+    "genus": "Tuliptree",
+    "diameter_in": 14.0,
+    "condition": "Fair",
+    "place": "Collyer Park",
+    "lat": 40.169607,
+    "lon": -105.09664
+   },
+   "gap_to_bar_in": -15.0
+  },
+  {
+   "champion_name": "Walnut, Black",
+   "longmont_trees": 6,
+   "listed_entries": 3,
+   "top_listed_dbh_in": 48.3,
+   "smallest_listed_dbh_in": 26.0,
+   "listed_locations": [
+    "Denver",
+    "La Junta"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 252021,
+    "species": "Black walnut",
+    "genus": "Walnut",
+    "diameter_in": 22.0,
+    "condition": "Good",
+    "place": "3rd (street tree)",
+    "lat": 40.166729,
+    "lon": -105.120064
+   },
+   "gap_to_bar_in": -4.0
+  },
+  {
+   "champion_name": "Willow, Crack",
+   "longmont_trees": 25,
+   "listed_entries": 8,
+   "top_listed_dbh_in": 100.0,
+   "smallest_listed_dbh_in": 77.3,
+   "listed_locations": [
+    "Bellvue",
+    "Colorado Springs",
+    "Loveland",
+    "Monument"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 149012,
+    "species": "Crack willow",
+    "genus": "Willow",
+    "diameter_in": 16.0,
+    "condition": "Fair",
+    "place": "Golden ponds",
+    "lat": 40.168637,
+    "lon": -105.135748
+   },
+   "gap_to_bar_in": -61.3
+  },
+  {
+   "champion_name": "Willow, Peachleaf",
+   "longmont_trees": 53,
+   "listed_entries": 1,
+   "top_listed_dbh_in": 77.1,
+   "smallest_listed_dbh_in": 77.1,
+   "listed_locations": [
+    "Boulder"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 170403,
+    "species": "Peach Leaf willow",
+    "genus": "Willow",
+    "diameter_in": 3.0,
+    "condition": "Fair",
+    "place": "DryCreek",
+    "lat": 40.146132,
+    "lon": -105.167618
+   },
+   "gap_to_bar_in": -74.1
+  },
+  {
+   "champion_name": "Yellowwood",
+   "longmont_trees": 13,
+   "listed_entries": 5,
+   "top_listed_dbh_in": 27.1,
+   "smallest_listed_dbh_in": 15.0,
+   "listed_locations": [
+    "Boulder",
+    "Denver"
+   ],
+   "longmont_on_list": false,
+   "longmont_widest": {
+    "id": 169623,
+    "species": "Yellowwood",
+    "genus": "Yellowwood",
+    "diameter_in": 5.0,
+    "condition": "Good",
+    "place": "3rd (street tree)",
+    "lat": 40.165998,
+    "lon": -105.12947
+   },
+   "gap_to_bar_in": -10.0
+  }
+ ],
+ "shortlist": [
+  {
+   "id": 152497,
+   "species": "Plains cottonwood",
+   "genus": "Cottonwood",
+   "diameter_in": 120.0,
+   "condition": "Fair",
+   "place": "Hamm Park",
+   "lat": 40.189089,
+   "lon": -105.056408,
+   "champion_name": "Cottonwood, Plains",
+   "smallest_listed_dbh_in": 91.4,
+   "top_listed_dbh_in": 115.9,
+   "beats_top_dbh": true,
+   "multi_stem": false,
+   "round_number": true,
+   "inspected": "2018-09-12"
+  },
+  {
+   "id": 333636,
+   "species": "Silver poplar",
+   "genus": "Poplar",
+   "diameter_in": 78.0,
+   "condition": "Fair",
+   "place": "Cr 26 (street tree)",
+   "lat": 40.174883,
+   "lon": -105.002249,
+   "champion_name": "Poplar, Silver (White)",
+   "smallest_listed_dbh_in": 57.9,
+   "top_listed_dbh_in": 84.5,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": null
+  },
+  {
+   "id": 146146,
+   "species": "Hedge maple",
+   "genus": "Maple",
+   "diameter_in": 30.0,
+   "condition": "Fair",
+   "place": "Thompson Park",
+   "lat": 40.165955,
+   "lon": -105.107084,
+   "champion_name": "Maple, Hedge",
+   "smallest_listed_dbh_in": 20.4,
+   "top_listed_dbh_in": 28.0,
+   "beats_top_dbh": true,
+   "multi_stem": false,
+   "round_number": true,
+   "inspected": "2015-04-02"
+  },
+  {
+   "id": 159109,
+   "species": "Bosnian pine",
+   "genus": "Pine",
+   "diameter_in": 18.0,
+   "condition": "Good",
+   "place": "Ute (street tree)",
+   "lat": 40.195976,
+   "lon": -105.067507,
+   "champion_name": "Pine, Bosnian",
+   "smallest_listed_dbh_in": 9.1,
+   "top_listed_dbh_in": 12.0,
+   "beats_top_dbh": true,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-08-31"
+  },
+  {
+   "id": 150928,
+   "species": "Norway maple",
+   "genus": "Maple",
+   "diameter_in": 39.0,
+   "condition": "Fair",
+   "place": "Pratt (street tree)",
+   "lat": 40.165587,
+   "lon": -105.106743,
+   "champion_name": "Maple, Norway",
+   "smallest_listed_dbh_in": 30.5,
+   "top_listed_dbh_in": 38.4,
+   "beats_top_dbh": true,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-06-02"
+  },
+  {
+   "id": 148137,
+   "species": "Red maple",
+   "genus": "Maple",
+   "diameter_in": 28.0,
+   "condition": "Fair",
+   "place": "Pratt (street tree)",
+   "lat": 40.174835,
+   "lon": -105.107507,
+   "champion_name": "Maple, Red",
+   "smallest_listed_dbh_in": 20.5,
+   "top_listed_dbh_in": 25.6,
+   "beats_top_dbh": true,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-07-06"
+  },
+  {
+   "id": 170669,
+   "species": "Hessei ash",
+   "genus": "Ash",
+   "diameter_in": 36.0,
+   "condition": "Fair",
+   "place": "Main (street tree)",
+   "lat": 40.178094,
+   "lon": -105.102293,
+   "champion_name": "Ash, European",
+   "smallest_listed_dbh_in": 30.0,
+   "top_listed_dbh_in": 45.5,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2021-02-10"
+  },
+  {
+   "id": 148833,
+   "species": "Siberian elm",
+   "genus": "Elm",
+   "diameter_in": 63.0,
+   "condition": "Fair",
+   "place": "Sunset / Price Park",
+   "lat": 40.170403,
+   "lon": -105.121598,
+   "champion_name": "Elm, Siberian",
+   "smallest_listed_dbh_in": 57.0,
+   "top_listed_dbh_in": 81.5,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-03-31"
+  },
+  {
+   "id": 154285,
+   "species": "Pin oak",
+   "genus": "Oak",
+   "diameter_in": 38.0,
+   "condition": "Good",
+   "place": "Longs Peak (street tree)",
+   "lat": 40.17058,
+   "lon": -105.098836,
+   "champion_name": "Oak, Pin",
+   "smallest_listed_dbh_in": 32.6,
+   "top_listed_dbh_in": 41.8,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-06-22"
+  },
+  {
+   "id": 151036,
+   "species": "American elm",
+   "genus": "Elm",
+   "diameter_in": 67.0,
+   "condition": "Fair",
+   "place": "Pratt (street tree)",
+   "lat": 40.164794,
+   "lon": -105.10698,
+   "champion_name": "Elm, American",
+   "smallest_listed_dbh_in": 62.0,
+   "top_listed_dbh_in": 71.0,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-06-02"
+  },
+  {
+   "id": 152013,
+   "species": "Russian hawthorn",
+   "genus": "Hawthorn",
+   "diameter_in": 11.0,
+   "condition": "Fair",
+   "place": "Collyer Park",
+   "lat": 40.170263,
+   "lon": -105.096686,
+   "champion_name": "Hawthorn, Russian",
+   "smallest_listed_dbh_in": 6.0,
+   "top_listed_dbh_in": 6.0,
+   "beats_top_dbh": true,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-04-07"
+  },
+  {
+   "id": 151859,
+   "species": "Red maple",
+   "genus": "Maple",
+   "diameter_in": 25.0,
+   "condition": "Poor",
+   "place": "Clark Park",
+   "lat": 40.176019,
+   "lon": -105.083336,
+   "champion_name": "Maple, Red",
+   "smallest_listed_dbh_in": 20.5,
+   "top_listed_dbh_in": 25.6,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": true,
+   "inspected": "2019-08-08"
+  },
+  {
+   "id": 149996,
+   "species": "Red maple",
+   "genus": "Maple",
+   "diameter_in": 24.0,
+   "condition": "Fair",
+   "place": "Terry (street tree)",
+   "lat": 40.166397,
+   "lon": -105.105059,
+   "champion_name": "Maple, Red",
+   "smallest_listed_dbh_in": 20.5,
+   "top_listed_dbh_in": 25.6,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-06-03"
+  },
+  {
+   "id": 170671,
+   "species": "Hessei ash",
+   "genus": "Ash",
+   "diameter_in": 33.0,
+   "condition": "Fair",
+   "place": "Main (street tree)",
+   "lat": 40.178316,
+   "lon": -105.102282,
+   "champion_name": "Ash, European",
+   "smallest_listed_dbh_in": 30.0,
+   "top_listed_dbh_in": 45.5,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-08-04"
+  },
+  {
+   "id": 153986,
+   "species": "Green ash",
+   "genus": "Ash",
+   "diameter_in": 50.0,
+   "condition": "Good",
+   "place": "Kimbark (street tree)",
+   "lat": 40.171287,
+   "lon": -105.101071,
+   "champion_name": "Ash, Green",
+   "smallest_listed_dbh_in": 47.4,
+   "top_listed_dbh_in": 52.7,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": true,
+   "inspected": "2015-06-15"
+  },
+  {
+   "id": 159758,
+   "species": "Serbian spruce",
+   "genus": "Spruce",
+   "diameter_in": 6.0,
+   "condition": "Fair",
+   "place": "Civic Center",
+   "lat": 40.164136,
+   "lon": -105.100197,
+   "champion_name": "Spruce, Serbian",
+   "smallest_listed_dbh_in": 3.8,
+   "top_listed_dbh_in": 8.6,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-07-14"
+  },
+  {
+   "id": 154596,
+   "species": "Siberian elm",
+   "genus": "Elm",
+   "diameter_in": 59.0,
+   "condition": "Fair",
+   "place": "Collyer (street tree)",
+   "lat": 40.166647,
+   "lon": -105.09806,
+   "champion_name": "Elm, Siberian",
+   "smallest_listed_dbh_in": 57.0,
+   "top_listed_dbh_in": 81.5,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-06-16"
+  },
+  {
+   "id": 333603,
+   "species": "Black Hills spruce",
+   "genus": "Spruce",
+   "diameter_in": 26.0,
+   "condition": "Good",
+   "place": "Cr 5 (street tree)",
+   "lat": 40.178856,
+   "lon": -105.016741,
+   "champion_name": "Spruce, White",
+   "smallest_listed_dbh_in": 24.0,
+   "top_listed_dbh_in": 27.2,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": null
+  },
+  {
+   "id": 302784,
+   "species": "Ussurian pear",
+   "genus": "Pear",
+   "diameter_in": 13.0,
+   "condition": "Fair",
+   "place": "Thompson Park",
+   "lat": 40.167307,
+   "lon": -105.107883,
+   "champion_name": "Pear, Ussurian",
+   "smallest_listed_dbh_in": 11.2,
+   "top_listed_dbh_in": 15.1,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-04-02"
+  },
+  {
+   "id": 157990,
+   "species": "American plum",
+   "genus": "Plum",
+   "diameter_in": 13.0,
+   "condition": "Good",
+   "place": "Main (street tree)",
+   "lat": 40.201935,
+   "lon": -105.102515,
+   "champion_name": "Plum, American",
+   "smallest_listed_dbh_in": 11.7,
+   "top_listed_dbh_in": 11.7,
+   "beats_top_dbh": true,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2021-03-11"
+  },
+  {
+   "id": 145576,
+   "species": "Tatarian maple",
+   "genus": "Maple",
+   "diameter_in": 12.0,
+   "condition": "Good",
+   "place": "Steven Day Park",
+   "lat": 40.182811,
+   "lon": -105.064745,
+   "champion_name": "Maple, Tartarian",
+   "smallest_listed_dbh_in": 11.1,
+   "top_listed_dbh_in": 16.9,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-05-07"
+  },
+  {
+   "id": 158546,
+   "species": "Russian Olive",
+   "genus": "Russian Olive",
+   "diameter_in": 36.0,
+   "condition": "Fair",
+   "place": "Camden (street tree)",
+   "lat": 40.1785,
+   "lon": -105.147131,
+   "champion_name": "Olive, Russian",
+   "smallest_listed_dbh_in": 35.2,
+   "top_listed_dbh_in": 42.5,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-09-02"
+  },
+  {
+   "id": 146110,
+   "species": "Green ash",
+   "genus": "Ash",
+   "diameter_in": 48.0,
+   "condition": "Good",
+   "place": "Thompson Park",
+   "lat": 40.166052,
+   "lon": -105.108276,
+   "champion_name": "Ash, Green",
+   "smallest_listed_dbh_in": 47.4,
+   "top_listed_dbh_in": 52.7,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-04-02"
+  },
+  {
+   "id": 159917,
+   "species": "American linden",
+   "genus": "Linden",
+   "diameter_in": 35.0,
+   "condition": "Fair",
+   "place": "Callahan House",
+   "lat": 40.164167,
+   "lon": -105.104982,
+   "champion_name": "Linden, American",
+   "smallest_listed_dbh_in": 34.5,
+   "top_listed_dbh_in": 52.6,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": true,
+   "inspected": "2016-07-28"
+  },
+  {
+   "id": 150032,
+   "species": "Norway maple",
+   "genus": "Maple",
+   "diameter_in": 31.0,
+   "condition": "Fair",
+   "place": "Terry (street tree)",
+   "lat": 40.166896,
+   "lon": -105.10528,
+   "champion_name": "Maple, Norway",
+   "smallest_listed_dbh_in": 30.5,
+   "top_listed_dbh_in": 38.4,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2020-10-09"
+  },
+  {
+   "id": 151866,
+   "species": "Red maple",
+   "genus": "Maple",
+   "diameter_in": 21.0,
+   "condition": "Fair",
+   "place": "Clark Park",
+   "lat": 40.175935,
+   "lon": -105.083668,
+   "champion_name": "Maple, Red",
+   "smallest_listed_dbh_in": 20.5,
+   "top_listed_dbh_in": 25.6,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2019-08-08"
+  },
+  {
+   "id": 148206,
+   "species": "Pin oak",
+   "genus": "Oak",
+   "diameter_in": 33.0,
+   "condition": "Fair",
+   "place": "Bross (street tree)",
+   "lat": 40.174497,
+   "lon": -105.108707,
+   "champion_name": "Oak, Pin",
+   "smallest_listed_dbh_in": 32.6,
+   "top_listed_dbh_in": 41.8,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-07-06"
+  },
+  {
+   "id": 146374,
+   "species": "American plum",
+   "genus": "Plum",
+   "diameter_in": 12.0,
+   "condition": "Fair",
+   "place": "Quail Campus",
+   "lat": 40.146609,
+   "lon": -105.097227,
+   "champion_name": "Plum, American",
+   "smallest_listed_dbh_in": 11.7,
+   "top_listed_dbh_in": 11.7,
+   "beats_top_dbh": true,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-04-28"
+  },
+  {
+   "id": 153465,
+   "species": "Swamp White oak",
+   "genus": "Oak",
+   "diameter_in": 33.0,
+   "condition": "Fair",
+   "place": "Vivian (street tree)",
+   "lat": 40.167654,
+   "lon": -105.1189,
+   "champion_name": "Oak, Swamp White",
+   "smallest_listed_dbh_in": 32.7,
+   "top_listed_dbh_in": 42.0,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2019-09-05"
+  },
+  {
+   "id": 153168,
+   "species": "Siberian elm",
+   "genus": "Elm",
+   "diameter_in": 57.0,
+   "condition": "Fair",
+   "place": "Lincoln (street tree)",
+   "lat": 40.165748,
+   "lon": -105.113195,
+   "champion_name": "Elm, Siberian",
+   "smallest_listed_dbh_in": 57.0,
+   "top_listed_dbh_in": 81.5,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-07-02"
+  },
+  {
+   "id": 158092,
+   "species": "Siberian elm",
+   "genus": "Elm",
+   "diameter_in": 57.0,
+   "condition": "Good",
+   "place": "Longs Peak (street tree)",
+   "lat": 40.168922,
+   "lon": -105.123471,
+   "champion_name": "Elm, Siberian",
+   "smallest_listed_dbh_in": 57.0,
+   "top_listed_dbh_in": 81.5,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2021-02-19"
+  },
+  {
+   "id": 147596,
+   "species": "Russian hawthorn",
+   "genus": "Hawthorn",
+   "diameter_in": 6.0,
+   "condition": "Good",
+   "place": "Roger's Grove",
+   "lat": 40.164238,
+   "lon": -105.1295,
+   "champion_name": "Hawthorn, Russian",
+   "smallest_listed_dbh_in": 6.0,
+   "top_listed_dbh_in": 6.0,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-04-01"
+  },
+  {
+   "id": 148223,
+   "species": "Big Tooth maple",
+   "genus": "Maple",
+   "diameter_in": 15.0,
+   "condition": "Good",
+   "place": "Bross (street tree)",
+   "lat": 40.175538,
+   "lon": -105.108526,
+   "champion_name": "Maple, Canyon (Bigtooth)",
+   "smallest_listed_dbh_in": 15.0,
+   "top_listed_dbh_in": 18.9,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": true,
+   "inspected": "2015-07-06"
+  },
+  {
+   "id": 146757,
+   "species": "Black Hills spruce",
+   "genus": "Spruce",
+   "diameter_in": 24.0,
+   "condition": "Fair",
+   "place": "Affolter Park",
+   "lat": 40.144699,
+   "lon": -105.118554,
+   "champion_name": "Spruce, White",
+   "smallest_listed_dbh_in": 24.0,
+   "top_listed_dbh_in": 27.2,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-05-04"
+  },
+  {
+   "id": 146759,
+   "species": "Black Hills spruce",
+   "genus": "Spruce",
+   "diameter_in": 24.0,
+   "condition": "Fair",
+   "place": "Affolter Park",
+   "lat": 40.144744,
+   "lon": -105.118166,
+   "champion_name": "Spruce, White",
+   "smallest_listed_dbh_in": 24.0,
+   "top_listed_dbh_in": 27.2,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": "2015-05-04"
+  },
+  {
+   "id": 333616,
+   "species": "Black Hills spruce",
+   "genus": "Spruce",
+   "diameter_in": 24.0,
+   "condition": "Good",
+   "place": "Cr 5 (street tree)",
+   "lat": 40.178545,
+   "lon": -105.016914,
+   "champion_name": "Spruce, White",
+   "smallest_listed_dbh_in": 24.0,
+   "top_listed_dbh_in": 27.2,
+   "beats_top_dbh": false,
+   "multi_stem": false,
+   "round_number": false,
+   "inspected": null
+  },
+  {
+   "id": 159901,
+   "species": "Norway maple",
+   "genus": "Maple",
+   "diameter_in": 44.0,
+   "condition": "Good",
+   "place": "Callahan House",
+   "lat": 40.164641,
+   "lon": -105.104952,
+   "champion_name": "Maple, Norway",
+   "smallest_listed_dbh_in": 30.5,
+   "top_listed_dbh_in": 38.4,
+   "beats_top_dbh": true,
+   "multi_stem": true,
+   "round_number": false,
+   "inspected": "2016-07-28"
+  },
+  {
+   "id": 302838,
+   "species": "Hedge maple",
+   "genus": "Maple",
+   "diameter_in": 32.0,
+   "condition": "Fair",
+   "place": "Thompson Park",
+   "lat": 40.166092,
+   "lon": -105.10759,
+   "champion_name": "Maple, Hedge",
+   "smallest_listed_dbh_in": 20.4,
+   "top_listed_dbh_in": 28.0,
+   "beats_top_dbh": true,
+   "multi_stem": true,
+   "round_number": false,
+   "inspected": "2015-04-02"
+  },
+  {
+   "id": 333607,
+   "species": "Japanese lilac",
+   "genus": "Lilac",
+   "diameter_in": 35.0,
+   "condition": "Good",
+   "place": "Cr 5 (street tree)",
+   "lat": 40.178915,
+   "lon": -105.016801,
+   "champion_name": "Tree Lilac, Japanese",
+   "smallest_listed_dbh_in": 23.6,
+   "top_listed_dbh_in": 24.7,
+   "beats_top_dbh": true,
+   "multi_stem": true,
+   "round_number": true,
+   "inspected": null
+  },
+  {
+   "id": 348266,
+   "species": "Black locust",
+   "genus": "Locust",
+   "diameter_in": 59.0,
+   "condition": "Fair",
+   "place": "Lashley (street tree)",
+   "lat": 40.174576,
+   "lon": -105.087892,
+   "champion_name": "Locust, Black",
+   "smallest_listed_dbh_in": 47.8,
+   "top_listed_dbh_in": 58.0,
+   "beats_top_dbh": true,
+   "multi_stem": true,
+   "round_number": false,
+   "inspected": null
+  },
+  {
+   "id": 147419,
+   "species": "River birch",
+   "genus": "Birch",
+   "diameter_in": 30.0,
+   "condition": "Good",
+   "place": "Loomiller Park",
+   "lat": 40.178832,
+   "lon": -105.119924,
+   "champion_name": "Birch, River",
+   "smallest_listed_dbh_in": 21.5,
+   "top_listed_dbh_in": 35.9,
+   "beats_top_dbh": false,
+   "multi_stem": true,
+   "round_number": true,
+   "inspected": "2021-05-14"
+  },
+  {
+   "id": 147409,
+   "species": "River birch",
+   "genus": "Birch",
+   "diameter_in": 30.0,
+   "condition": "Good",
+   "place": "Loomiller Park",
+   "lat": 40.17907,
+   "lon": -105.121315,
+   "champion_name": "Birch, River",
+   "smallest_listed_dbh_in": 21.5,
+   "top_listed_dbh_in": 35.9,
+   "beats_top_dbh": false,
+   "multi_stem": true,
+   "round_number": true,
+   "inspected": "2021-01-05"
+  },
+  {
+   "id": 159905,
+   "species": "River birch",
+   "genus": "Birch",
+   "diameter_in": 30.0,
+   "condition": "Fair",
+   "place": "Callahan House",
+   "lat": 40.164374,
+   "lon": -105.104571,
+   "champion_name": "Birch, River",
+   "smallest_listed_dbh_in": 21.5,
+   "top_listed_dbh_in": 35.9,
+   "beats_top_dbh": false,
+   "multi_stem": true,
+   "round_number": true,
+   "inspected": "2016-07-28"
+  },
+  {
+   "id": 148930,
+   "species": "Siberian elm",
+   "genus": "Elm",
+   "diameter_in": 65.0,
+   "condition": "Fair",
+   "place": "Sunset / Price Park",
+   "lat": 40.17212,
+   "lon": -105.123862,
+   "champion_name": "Elm, Siberian",
+   "smallest_listed_dbh_in": 57.0,
+   "top_listed_dbh_in": 81.5,
+   "beats_top_dbh": false,
+   "multi_stem": true,
+   "round_number": true,
+   "inspected": "2015-03-31"
+  },
+  {
+   "id": 151943,
+   "species": "Russian hawthorn",
+   "genus": "Hawthorn",
+   "diameter_in": 13.0,
+   "condition": "Fair",
+   "place": "Collyer Park",
+   "lat": 40.170473,
+   "lon": -105.097832,
+   "champion_name": "Hawthorn, Russian",
+   "smallest_listed_dbh_in": 6.0,
+   "top_listed_dbh_in": 6.0,
+   "beats_top_dbh": true,
+   "multi_stem": true,
+   "round_number": false,
+   "inspected": "2015-04-07"
+  },
+  {
+   "id": 154741,
+   "species": "Plains cottonwood",
+   "genus": "Cottonwood",
+   "diameter_in": 97.0,
+   "condition": "Fair",
+   "place": "Union Reservoir",
+   "lat": 40.173804,
+   "lon": -105.047252,
+   "champion_name": "Cottonwood, Plains",
+   "smallest_listed_dbh_in": 91.4,
+   "top_listed_dbh_in": 115.9,
+   "beats_top_dbh": false,
+   "multi_stem": true,
+   "round_number": false,
+   "inspected": "2015-05-01"
+  },
+  {
+   "id": 147357,
+   "species": "Austrian pine",
+   "genus": "Pine",
+   "diameter_in": 40.0,
+   "condition": "Fair",
+   "place": "Loomiller Park",
+   "lat": 40.178664,
+   "lon": -105.123355,
+   "champion_name": "Pine, Austrian",
+   "smallest_listed_dbh_in": 36.0,
+   "top_listed_dbh_in": 46.7,
+   "beats_top_dbh": false,
+   "multi_stem": true,
+   "round_number": true,
+   "inspected": "2015-04-10"
+  },
+  {
+   "id": 146222,
+   "species": "Black alder",
+   "genus": "Alder",
+   "diameter_in": 20.0,
+   "condition": "Fair",
+   "place": "Marlin (street tree)",
+   "lat": 40.197445,
+   "lon": -105.147099,
+   "champion_name": "Alder, European",
+   "smallest_listed_dbh_in": 16.1,
+   "top_listed_dbh_in": 16.5,
+   "beats_top_dbh": true,
+   "multi_stem": true,
+   "round_number": true,
+   "inspected": "2015-04-21"
+  },
+  {
+   "id": 159756,
+   "species": "Serbian spruce",
+   "genus": "Spruce",
+   "diameter_in": 7.0,
+   "condition": "Fair",
+   "place": "Civic Center",
+   "lat": 40.164098,
+   "lon": -105.100213,
+   "champion_name": "Spruce, Serbian",
+   "smallest_listed_dbh_in": 3.8,
+   "top_listed_dbh_in": 8.6,
+   "beats_top_dbh": false,
+   "multi_stem": true,
+   "round_number": false,
+   "inspected": "2015-07-14"
+  },
+  {
+   "id": 156769,
+   "species": "American plum",
+   "genus": "Plum",
+   "diameter_in": 14.0,
+   "condition": "Fair",
+   "place": "Hover (street tree)",
+   "lat": 40.154042,
+   "lon": -105.130523,
+   "champion_name": "Plum, American",
+   "smallest_listed_dbh_in": 11.7,
+   "top_listed_dbh_in": 11.7,
+   "beats_top_dbh": true,
+   "multi_stem": true,
+   "round_number": false,
+   "inspected": "2015-07-29"
+  },
+  {
+   "id": 159757,
+   "species": "Serbian spruce",
+   "genus": "Spruce",
+   "diameter_in": 6.0,
+   "condition": "Fair",
+   "place": "Civic Center",
+   "lat": 40.164112,
+   "lon": -105.100191,
+   "champion_name": "Spruce, Serbian",
+   "smallest_listed_dbh_in": 3.8,
+   "top_listed_dbh_in": 8.6,
+   "beats_top_dbh": false,
+   "multi_stem": true,
+   "round_number": false,
+   "inspected": "2015-07-14"
+  },
+  {
+   "id": 148901,
+   "species": "Russian hawthorn",
+   "genus": "Hawthorn",
+   "diameter_in": 8.0,
+   "condition": "Fair",
+   "place": "Sunset / Price Park",
+   "lat": 40.17088,
+   "lon": -105.123295,
+   "champion_name": "Hawthorn, Russian",
+   "smallest_listed_dbh_in": 6.0,
+   "top_listed_dbh_in": 6.0,
+   "beats_top_dbh": true,
+   "multi_stem": true,
+   "round_number": false,
+   "inspected": "2015-03-31"
+  },
+  {
+   "id": 333608,
+   "species": "Japanese lilac",
+   "genus": "Lilac",
+   "diameter_in": 25.0,
+   "condition": "Good",
+   "place": "Cr 5 (street tree)",
+   "lat": 40.178939,
+   "lon": -105.016867,
+   "champion_name": "Tree Lilac, Japanese",
+   "smallest_listed_dbh_in": 23.6,
+   "top_listed_dbh_in": 24.7,
+   "beats_top_dbh": true,
+   "multi_stem": true,
+   "round_number": true,
+   "inspected": null
+  },
+  {
+   "id": 159755,
+   "species": "Serbian spruce",
+   "genus": "Spruce",
+   "diameter_in": 5.0,
+   "condition": "Fair",
+   "place": "Civic Center",
+   "lat": 40.164102,
+   "lon": -105.100238,
+   "champion_name": "Spruce, Serbian",
+   "smallest_listed_dbh_in": 3.8,
+   "top_listed_dbh_in": 8.6,
+   "beats_top_dbh": false,
+   "multi_stem": true,
+   "round_number": false,
+   "inspected": "2015-07-14"
+  }
+ ]
+}

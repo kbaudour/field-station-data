@@ -50,3 +50,13 @@ These need two December snapshots, so the first ones are computed in December 20
 - **No house numbers.** Places are a park or a street.
 - **Typos are not winners.** A figure that looks like an entry error is flagged, shown as a candidate and settled by a tape measure or a city answer.
 - **Counts carry their caveat.** Note-based ribbons only count what foresters happened to write down.
+
+## Champion contenders
+
+`scripts/champions.py` writes `derived/champions.json` from the 2026 state list in `reference/`.
+
+- **Rule.** A tree is a contender when its city diameter reaches the smallest diameter on the state list for its species.
+- **What it can't say.** Champions win on points (circumference, height, crown). The city records only diameter, so no plaque may call a tree a champion. "Bigger around than any listed X in Colorado" is the furthest a plaque can go, and only for a single trunk.
+- **Multi-stem trees never contend.** They are listed in the file and stay off plaques.
+- **Round numbers carry the typo caveat,** the same as the widest-trunk record.
+- **Longmont's own champions aren't city trees.** The state list puts a London planetree (49.7 in) and an American sycamore (52.5 in) in Longmont. The city's widest are 6 in and 38 in. Those champions grow where the inventory doesn't look.
