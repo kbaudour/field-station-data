@@ -1,0 +1,654 @@
+{
+ "snapshot": "2026-11-27.json",
+ "trees": 22197,
+ "records": [
+  {
+   "id": "widest-trunk",
+   "title": "Widest single trunk",
+   "rule": "Largest recorded diameter among trees with no multi-stem note.",
+   "winners": [
+    {
+     "id": 152497,
+     "species": "Plains cottonwood",
+     "genus": "Cottonwood",
+     "diameter_in": 120.0,
+     "condition": "Fair",
+     "place": "Hamm Park",
+     "lat": 40.189089,
+     "lon": -105.056408
+    }
+   ],
+   "value": 120.0,
+   "unit": "inches",
+   "caveat": "Recorded at 120 inches. The next widest single trunk is 87 inches, so this may be a typo until someone measures it.",
+   "runners_up": [
+    {
+     "id": 333619,
+     "species": "Plains cottonwood",
+     "genus": "Cottonwood",
+     "diameter_in": 87.0,
+     "condition": "Good",
+     "place": "No location on file",
+     "lat": 40.182199,
+     "lon": -105.013505
+    },
+    {
+     "id": 146980,
+     "species": "Plains cottonwood",
+     "genus": "Cottonwood",
+     "diameter_in": 80.0,
+     "condition": "Good",
+     "place": "Roosevelt Park",
+     "lat": 40.170885,
+     "lon": -105.104289
+    },
+    {
+     "id": 333636,
+     "species": "Silver poplar",
+     "genus": "Poplar",
+     "diameter_in": 78.0,
+     "condition": "Fair",
+     "place": "Cr 26 (street tree)",
+     "lat": 40.174883,
+     "lon": -105.002249
+    },
+    {
+     "id": 152521,
+     "species": "Plains cottonwood",
+     "genus": "Cottonwood",
+     "diameter_in": 75.0,
+     "condition": "Fair",
+     "place": "Hamm Park",
+     "lat": 40.188873,
+     "lon": -105.05965
+    }
+   ]
+  },
+  {
+   "id": "widest-multi-stem",
+   "title": "Widest multi-stem tree",
+   "rule": "Largest recorded diameter among trees noted as multi-stem, where the figure may add stems together.",
+   "winners": [
+    {
+     "id": 154741,
+     "species": "Plains cottonwood",
+     "genus": "Cottonwood",
+     "diameter_in": 97.0,
+     "condition": "Fair",
+     "place": "Union Reservoir",
+     "lat": 40.173804,
+     "lon": -105.047252
+    }
+   ],
+   "value": 97.0,
+   "unit": "inches",
+   "caveat": "Multi-stem diameters can be all stems added together, so this is not one trunk."
+  },
+  {
+   "id": "loneliest-species",
+   "title": "One of a kind",
+   "rule": "Species or cultivars with exactly one public tree in the inventory.",
+   "winners": [
+    {
+     "id": 172261,
+     "species": "Adams crabapple",
+     "genus": "Crabapple",
+     "diameter_in": 16.0,
+     "condition": "Fair",
+     "place": "3rd (street tree)",
+     "lat": 40.164769,
+     "lon": -105.110034
+    },
+    {
+     "id": 155022,
+     "species": "Aristocrat pear",
+     "genus": "Pear",
+     "diameter_in": 7.0,
+     "condition": "Poor",
+     "place": "Atwood (street tree)",
+     "lat": 40.173705,
+     "lon": -105.096629
+    },
+    {
+     "id": 306613,
+     "species": "Beacon Oak",
+     "genus": "Beacon Oak",
+     "diameter_in": 2.0,
+     "condition": "Good",
+     "place": "Carr Park",
+     "lat": 40.19468,
+     "lon": -105.110876
+    },
+    {
+     "id": 302839,
+     "species": "Brandywine crabapple",
+     "genus": "Crabapple",
+     "diameter_in": 12.0,
+     "condition": "Good",
+     "place": "Thompson Park",
+     "lat": 40.165848,
+     "lon": -105.107619
+    },
+    {
+     "id": 146938,
+     "species": "Cedred",
+     "genus": "Cedred",
+     "diameter_in": 11.0,
+     "condition": "Fair",
+     "place": "Roosevelt Park",
+     "lat": 40.171102,
+     "lon": -105.107833
+    },
+    {
+     "id": 172262,
+     "species": "Centurion crabapple",
+     "genus": "Crabapple",
+     "diameter_in": 1.0,
+     "condition": "Fair",
+     "place": "3rd (street tree)",
+     "lat": 40.164756,
+     "lon": -105.109961
+    },
+    {
+     "id": 346064,
+     "species": "Cleveland Select Pear",
+     "genus": "Cleveland Select Pear",
+     "diameter_in": 2.0,
+     "condition": "Good",
+     "place": "Vivian (street tree)",
+     "lat": 40.171827,
+     "lon": -105.119028
+    },
+    {
+     "id": 146140,
+     "species": "Downy hawthorn",
+     "genus": "Hawthorn",
+     "diameter_in": 24.0,
+     "condition": "Fair",
+     "place": "Thompson Park",
+     "lat": 40.165904,
+     "lon": -105.107463
+    },
+    {
+     "id": 258235,
+     "species": "Emerald Sunshine elm",
+     "genus": "Elm",
+     "diameter_in": 1.0,
+     "condition": "Fair",
+     "place": "DryCreek",
+     "lat": 40.144554,
+     "lon": -105.165977
+    },
+    {
+     "id": 265425,
+     "species": "Gam-Bur oak",
+     "genus": "Oak",
+     "diameter_in": 2.0,
+     "condition": "Good",
+     "place": "Missouri (street tree)",
+     "lat": 40.141932,
+     "lon": -105.111049
+    },
+    {
+     "id": 348197,
+     "species": "Native River birch",
+     "genus": "Birch",
+     "diameter_in": 2.0,
+     "condition": "Good",
+     "place": "No location on file",
+     "lat": 40.135806,
+     "lon": -105.163707
+    },
+    {
+     "id": 261612,
+     "species": "Paperbark maple",
+     "genus": "Maple",
+     "diameter_in": 4.0,
+     "condition": "Good",
+     "place": "Athletic Field",
+     "lat": 40.177364,
+     "lon": -105.100998
+    },
+    {
+     "id": 302697,
+     "species": "Purple Robe locust",
+     "genus": "Locust",
+     "diameter_in": 6.0,
+     "condition": "Dead",
+     "place": "3rd (street tree)",
+     "lat": 40.163599,
+     "lon": -105.076692
+    },
+    {
+     "id": 262464,
+     "species": "Rainbow Pillar serviceberry",
+     "genus": "Serviceberry",
+     "diameter_in": 2.0,
+     "condition": "Good",
+     "place": "Willow Creek Park",
+     "lat": 40.14831,
+     "lon": -105.144721
+    },
+    {
+     "id": 302790,
+     "species": "Russian Golden willow",
+     "genus": "Willow",
+     "diameter_in": 15.0,
+     "condition": "Fair",
+     "place": "Thompson Park",
+     "lat": 40.167186,
+     "lon": -105.108217
+    },
+    {
+     "id": 151555,
+     "species": "Shingle oak",
+     "genus": "Oak",
+     "diameter_in": 14.0,
+     "condition": "Good",
+     "place": "Lincoln (street tree)",
+     "lat": 40.168796,
+     "lon": -105.112996
+    },
+    {
+     "id": 264775,
+     "species": "Silver Lining linden",
+     "genus": "Linden",
+     "diameter_in": 2.0,
+     "condition": "Good",
+     "place": "No location on file",
+     "lat": 40.175789,
+     "lon": -105.149102
+    },
+    {
+     "id": 261521,
+     "species": "Sourwood",
+     "genus": "Sourwood",
+     "diameter_in": 2.0,
+     "condition": "Good",
+     "place": "Longs Peak (street tree)",
+     "lat": 40.170575,
+     "lon": -105.094265
+    },
+    {
+     "id": 295841,
+     "species": "Summer Elixir Elm",
+     "genus": "Summer Elixir Elm",
+     "diameter_in": 2.0,
+     "condition": "Good",
+     "place": "Rough & Ready Park",
+     "lat": 40.195045,
+     "lon": -105.089752
+    },
+    {
+     "id": 302784,
+     "species": "Ussurian pear",
+     "genus": "Pear",
+     "diameter_in": 13.0,
+     "condition": "Fair",
+     "place": "Thompson Park",
+     "lat": 40.167307,
+     "lon": -105.107883
+    }
+   ],
+   "value": 20,
+   "unit": "species"
+  },
+  {
+   "id": "most-common-species",
+   "title": "Most common species",
+   "rule": "Species with the most public trees.",
+   "winners": [
+    {
+     "species": "Plains cottonwood",
+     "count": 1255,
+     "share_pct": 5.7
+    }
+   ],
+   "value": 1255,
+   "unit": "trees"
+  },
+  {
+   "id": "most-average-tree",
+   "title": "The most average tree in Longmont",
+   "rule": "Of the most common species, at the median trunk size, in the most common condition, the one nearest the geographic center of all public trees.",
+   "winners": [
+    {
+     "id": 170046,
+     "species": "Plains cottonwood",
+     "genus": "Cottonwood",
+     "diameter_in": 8.0,
+     "condition": "Fair",
+     "place": "Hover (street tree)",
+     "lat": 40.166031,
+     "lon": -105.130017
+    }
+   ],
+   "inputs": {
+    "species": "Plains cottonwood",
+    "median_diameter_in": 8.0,
+    "condition": "Fair",
+    "candidates": 38
+   }
+  },
+  {
+   "id": "leafiest-street",
+   "title": "Leafiest street",
+   "rule": "Street with the most public street trees, not counting trees inside parks.",
+   "winners": [
+    {
+     "street": "Main",
+     "count": 507
+    }
+   ],
+   "value": 507,
+   "unit": "trees",
+   "caveat": "Long arterials win on length. A per-block measure needs block lengths, which the station does not have yet."
+  },
+  {
+   "id": "most-varied-street",
+   "title": "Most varied street",
+   "rule": "Among streets with at least 50 street trees, the one with the most species.",
+   "winners": [
+    {
+     "street": "3rd",
+     "species": 79,
+     "trees": 499
+    }
+   ],
+   "value": 79,
+   "unit": "species"
+  },
+  {
+   "id": "most-uniform-street",
+   "title": "Most uniform street",
+   "rule": "Among streets with at least 30 street trees, the one where a single species makes up the largest share.",
+   "winners": [
+    {
+     "street": "Grand",
+     "species": "Rocky Mtn. juniper",
+     "count": 42,
+     "trees": 42,
+     "share_pct": 100.0
+    }
+   ],
+   "value": 100.0,
+   "unit": "percent"
+  },
+  {
+   "id": "most-loved-street",
+   "title": "Most loved street",
+   "rule": "Street with the most trees whose forester notes record swings, ladders, lights, birdhouses or things attached.",
+   "winners": [
+    {
+     "street": "Emery",
+     "count": 5
+    }
+   ],
+   "value": 5,
+   "unit": "trees",
+   "caveat": "Counts only what foresters happened to note."
+  },
+  {
+   "id": "biggest-swing-tree",
+   "title": "Biggest swing tree",
+   "rule": "Widest tree whose forester notes mention a swing.",
+   "winners": [
+    {
+     "id": 155588,
+     "species": "Siberian elm",
+     "genus": "Elm",
+     "diameter_in": 42.0,
+     "condition": "Fair",
+     "place": "Sumner (street tree)",
+     "lat": 40.171684,
+     "lon": -105.120044
+    }
+   ],
+   "value": 42.0,
+   "unit": "inches",
+   "swing_trees": 18
+  },
+  {
+   "id": "beaver-park",
+   "title": "Busiest beaver park",
+   "rule": "Park with the most trees noted for beaver activity.",
+   "winners": [
+    {
+     "park": "Izaak Walton Park",
+     "count": 6
+    }
+   ],
+   "value": 6,
+   "unit": "trees"
+  },
+  {
+   "id": "healthiest-species",
+   "title": "Healthiest common species",
+   "rule": "Among species with 150 or more trees, the share rated poor, very poor or dead.",
+   "winners": [
+    {
+     "species": "Swamp White oak",
+     "trees": 306,
+     "poor_or_worse": 8,
+     "share_pct": 2.6
+    }
+   ],
+   "value": 2.6,
+   "unit": "percent",
+   "caveat": "Condition is a judgment call, and inspectors rate differently."
+  },
+  {
+   "id": "hardest-pressed-species",
+   "title": "Hardest-pressed common species",
+   "rule": "Among species with 150 or more trees, the share rated poor, very poor or dead.",
+   "winners": [
+    {
+     "species": "Scotch pine",
+     "trees": 162,
+     "poor_or_worse": 27,
+     "share_pct": 16.7
+    }
+   ],
+   "value": 16.7,
+   "unit": "percent",
+   "caveat": "Condition is a judgment call, and inspectors rate differently."
+  },
+  {
+   "id": "biggest-treated-ash",
+   "title": "Biggest ash still defended",
+   "rule": "Widest ash tree marked as treated against emerald ash borer.",
+   "winners": [
+    {
+     "id": 153986,
+     "species": "Green ash",
+     "genus": "Ash",
+     "diameter_in": 50.0,
+     "condition": "Good",
+     "place": "Kimbark (street tree)",
+     "lat": 40.171287,
+     "lon": -105.101071
+    }
+   ],
+   "value": 50.0,
+   "unit": "inches"
+  },
+  {
+   "id": "genus-giants",
+   "title": "Giant of each family",
+   "rule": "Widest single trunk in each of the ten most common genera.",
+   "winners": [
+    {
+     "id": 152137,
+     "species": "Austrian pine",
+     "genus": "Pine",
+     "diameter_in": 35.0,
+     "condition": "Poor",
+     "place": "Clark Park",
+     "lat": 40.176679,
+     "lon": -105.086563
+    },
+    {
+     "id": 152497,
+     "species": "Plains cottonwood",
+     "genus": "Cottonwood",
+     "diameter_in": 120.0,
+     "condition": "Fair",
+     "place": "Hamm Park",
+     "lat": 40.189089,
+     "lon": -105.056408
+    },
+    {
+     "id": 149110,
+     "species": "Northern Red oak",
+     "genus": "Oak",
+     "diameter_in": 48.0,
+     "condition": "Good",
+     "place": "8th (street tree)",
+     "lat": 40.172441,
+     "lon": -105.110761
+    },
+    {
+     "id": 153986,
+     "species": "Green ash",
+     "genus": "Ash",
+     "diameter_in": 50.0,
+     "condition": "Good",
+     "place": "Kimbark (street tree)",
+     "lat": 40.171287,
+     "lon": -105.101071
+    },
+    {
+     "id": 154304,
+     "species": "Silver maple",
+     "genus": "Maple",
+     "diameter_in": 64.0,
+     "condition": "Fair",
+     "place": "6th (street tree)",
+     "lat": 40.169135,
+     "lon": -105.098545
+    },
+    {
+     "id": 155384,
+     "species": "Shademaster honeylocust",
+     "genus": "Honeylocust",
+     "diameter_in": 37.0,
+     "condition": "Fair",
+     "place": "Longs Peak (street tree)",
+     "lat": 40.171757,
+     "lon": -105.124783
+    },
+    {
+     "id": 151036,
+     "species": "American elm",
+     "genus": "Elm",
+     "diameter_in": 67.0,
+     "condition": "Fair",
+     "place": "Pratt (street tree)",
+     "lat": 40.164794,
+     "lon": -105.10698
+    },
+    {
+     "id": 149997,
+     "species": "Western hackberry",
+     "genus": "Hackberry",
+     "diameter_in": 41.0,
+     "condition": "Good",
+     "place": "Terry (street tree)",
+     "lat": 40.16629,
+     "lon": -105.105063
+    },
+    {
+     "id": 152207,
+     "species": "Colorado spruce",
+     "genus": "Spruce",
+     "diameter_in": 37.0,
+     "condition": "Fair",
+     "place": "Clark Park",
+     "lat": 40.177187,
+     "lon": -105.087227
+    },
+    {
+     "id": 151241,
+     "species": "Linden (mixed)",
+     "genus": "Linden",
+     "diameter_in": 46.0,
+     "condition": "Fair",
+     "place": "Gay (street tree)",
+     "lat": 40.168709,
+     "lon": -105.110333
+    }
+   ]
+  },
+  {
+   "id": "biggest-grove",
+   "title": "Biggest grove",
+   "rule": "Park or facility with the most public trees.",
+   "winners": [
+    {
+     "park": "Sandstone Ranch",
+     "count": 668
+    }
+   ],
+   "value": 668,
+   "unit": "trees"
+  },
+  {
+   "id": "inspected-in-the-future",
+   "title": "Inspected in the future",
+   "rule": "Trees whose last inspection date is later than the snapshot date.",
+   "winners": [
+    {
+     "id": 153510,
+     "species": "Shademaster honeylocust",
+     "genus": "Honeylocust",
+     "diameter_in": 13.0,
+     "condition": "Poor",
+     "place": "Main (street tree)",
+     "lat": 40.166969,
+     "lon": -105.102657,
+     "inspected": "2029-10-30"
+    },
+    {
+     "id": 153624,
+     "species": "Honeylocust (mixed)",
+     "genus": "Honeylocust",
+     "diameter_in": 7.0,
+     "condition": "Good",
+     "place": "Main (street tree)",
+     "lat": 40.168362,
+     "lon": -105.102385,
+     "inspected": "2029-10-30"
+    },
+    {
+     "id": 153508,
+     "species": "Shademaster honeylocust",
+     "genus": "Honeylocust",
+     "diameter_in": 17.0,
+     "condition": "Fair",
+     "place": "Main (street tree)",
+     "lat": 40.166832,
+     "lon": -105.102655,
+     "inspected": "2029-10-30"
+    }
+   ],
+   "value": 3,
+   "unit": "trees",
+   "caveat": "Almost certainly data entry errors."
+  },
+  {
+   "id": "planting-favorite",
+   "title": "Planting favorite",
+   "rule": "Species with the most new inventory records since January 2025.",
+   "winners": [
+    {
+     "species": "Kentucky coffeetree",
+     "count": 105,
+     "of_new_records": 1642
+    }
+   ],
+   "value": 105,
+   "unit": "trees",
+   "caveat": "A new record is close to, but not the same as, a new planting."
+  }
+ ]
+}

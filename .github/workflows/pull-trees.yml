@@ -60,6 +60,8 @@ jobs:
           F=$(ls snapshots/trees/*.json | sort | tail -1)
           python scripts/tag_comments.py "$F"
           python scripts/make_csv.py "$F"
+          python scripts/records.py "$F"
+          python scripts/streets.py "$F"
 
       - name: Commit snapshots
         run: |
