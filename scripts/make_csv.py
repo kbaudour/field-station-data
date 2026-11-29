@@ -25,6 +25,17 @@ def street_name(raw):
 
 COND_RANK = {"Excellent": 6, "Good": 5, "Fair": 4, "Poor": 3, "Very poor": 2, "Dead": 1}
 
+# ADDRQUAL holds an older label, such as "Oak Bur / Rating: Poor / Diameter: 2"
+OLD_LABEL = re.compile(r"Rating:\s*([A-Za-z ]+?)\s*/\s*Diameter:\s*([\d.]+)")
+
+
+def old_reading(f):
+    m = OLD_LABEL.search(f.get("ADDRQUAL") or "")
+    if not m:
+        return "", ""
+    rating = m.group(1).strip().capitalize()
+    return (rating if rating in COND_RANK else ""), int(float(m.group(2)))
+
 
 def species_name(raw):
     s = raw or ""
@@ -64,7 +75,8 @@ def main():
             tags[n["id"]] = ";".join(n["categories"])
 
     cols = ["id", "species", "genus", "type", "diameter", "condition", "condition_rank",
-            "lat", "lon", "street", "park", "inspected", "created", "inspector", "note_groups"]
+            "lat", "lon", "street", "park", "inspected", "created", "inspector", "note_groups",
+            "old_diameter", "old_condition"]
     with open(out / "trees.csv", "w", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(cols)
@@ -87,6 +99,8 @@ def main():
                 f.get("created_date") or "",
                 letters.get(f.get("last_edited_user"), ""),
                 tags.get(f["OBJECTID"], ""),
+                old_reading(f)[1],
+                old_reading(f)[0],
             ])
     print(f"Wrote {out / 'trees.csv'} ({(out / 'trees.csv').stat().st_size / 1e6:.1f} MB)")
 
