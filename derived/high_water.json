@@ -1,0 +1,111 @@
+{
+ "unit": "cubic feet per second",
+ "note": "Annual peak flows. Qualifier codes are USGS peak codes.",
+ "top": [
+  {
+   "date": "2013-09-13",
+   "value": 31700.0,
+   "qualifier": "UNKNOWNREGULATION",
+   "gauge": "St. Vrain Creek below Longmont",
+   "source": "USGS-06725450"
+  },
+  {
+   "date": "2013-09-12",
+   "value": 23800.0,
+   "qualifier": "",
+   "gauge": "St. Vrain Creek at Lyons",
+   "source": "USGS-06724000"
+  },
+  {
+   "date": "1941-06-22",
+   "value": 10500.0,
+   "qualifier": "",
+   "gauge": "St. Vrain Creek at Lyons",
+   "source": "USGS-06724000"
+  },
+  {
+   "date": "1919-07-30",
+   "value": 9400.0,
+   "qualifier": "",
+   "gauge": "St. Vrain Creek at Lyons",
+   "source": "USGS-06724000"
+  },
+  {
+   "date": "2015-05-09",
+   "value": 5080.0,
+   "qualifier": "UNKNOWNREGULATION",
+   "gauge": "St. Vrain Creek below Boulder Creek at Hwy 119",
+   "source": "USGS-06730525"
+  },
+  {
+   "date": "1995-05-29",
+   "value": 4200.0,
+   "qualifier": "",
+   "gauge": "St. Vrain Creek at Lyons",
+   "source": "USGS-06724000"
+  },
+  {
+   "date": "1951-08-03",
+   "value": 3920.0,
+   "qualifier": "",
+   "gauge": "St. Vrain Creek at Lyons",
+   "source": "USGS-06724000"
+  },
+  {
+   "date": "1999-04-30",
+   "value": 3600.0,
+   "qualifier": "UNKNOWNREGULATION",
+   "gauge": "St. Vrain Creek below Longmont",
+   "source": "USGS-06725450"
+  },
+  {
+   "date": "2017-05-19",
+   "value": 3130.0,
+   "qualifier": "UNKNOWNREGULATION",
+   "gauge": "St. Vrain Creek below Boulder Creek at Hwy 119",
+   "source": "USGS-06730525"
+  },
+  {
+   "date": "1957-05-09",
+   "value": 3060.0,
+   "qualifier": "",
+   "gauge": "St. Vrain Creek at Lyons",
+   "source": "USGS-06724000"
+  },
+  {
+   "date": "1949-06-05",
+   "value": 2970.0,
+   "qualifier": "",
+   "gauge": "St. Vrain Creek at Lyons",
+   "source": "USGS-06724000"
+  },
+  {
+   "date": "1995-05-30",
+   "value": 2960.0,
+   "qualifier": "UNKNOWNREGULATION",
+   "gauge": "St. Vrain Creek below Longmont",
+   "source": "USGS-06725450"
+  },
+  {
+   "date": "1969-05-07",
+   "value": 2900.0,
+   "qualifier": "",
+   "gauge": "St. Vrain Creek at Lyons",
+   "source": "USGS-06724000"
+  },
+  {
+   "date": "2015-05-09",
+   "value": 2550.0,
+   "qualifier": "UNKNOWNREGULATION",
+   "gauge": "St. Vrain Creek below Longmont",
+   "source": "USGS-06725450"
+  },
+  {
+   "date": "1961-06-03",
+   "value": 2540.0,
+   "qualifier": "",
+   "gauge": "St. Vrain Creek at Lyons",
+   "source": "USGS-06724000"
+  }
+ ]
+}

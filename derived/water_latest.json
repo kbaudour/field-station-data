@@ -1,0 +1,103 @@
+{
+ "pulled_at": "2026-11-29T17:49:52+00:00",
+ "snow": {
+  "lake-irene": {
+   "name": "Lake Irene",
+   "about": "Colorado River headwaters, west of the Divide, 10,680 ft",
+   "unit": "inches of snow water",
+   "source": "NRCS SNOTEL 565:CO:SNTL",
+   "date": "2026-11-28",
+   "value": 2.3,
+   "median_same_day": 4.8,
+   "pct_of_median": 48,
+   "years_of_history": 47,
+   "first": "1979-09-30"
+  },
+  "wild-basin": {
+   "name": "Wild Basin",
+   "about": "St. Vrain headwaters, 9,410 ft",
+   "unit": "inches of snow water",
+   "source": "NRCS SNOTEL 1042:CO:SNTL",
+   "date": "2026-11-28",
+   "value": 0.8,
+   "median_same_day": 2.9,
+   "pct_of_median": 28,
+   "years_of_history": 21,
+   "first": "2005-09-30"
+  },
+  "copeland-lake": {
+   "name": "Copeland Lake",
+   "about": "St. Vrain headwaters, 8,570 ft",
+   "unit": "inches of snow water",
+   "source": "NRCS SNOTEL 412:CO:SNTL",
+   "date": "2026-11-28",
+   "value": 0.4,
+   "median_same_day": 0.8,
+   "pct_of_median": 50,
+   "years_of_history": 45,
+   "first": "1980-09-30"
+  },
+  "niwot": {
+   "name": "Niwot",
+   "about": "Boulder Creek headwaters",
+   "unit": "inches of snow water",
+   "source": "NRCS SNOTEL 663:CO:SNTL",
+   "date": "2026-11-28",
+   "value": 0.7,
+   "median_same_day": 2.5,
+   "pct_of_median": 28,
+   "years_of_history": 46,
+   "first": "1980-09-30"
+  }
+ },
+ "flow": {
+  "st-vrain-hwy-119": {
+   "name": "St. Vrain Creek below Boulder Creek at Hwy 119",
+   "unit": "cubic feet per second",
+   "source": "USGS-06730525",
+   "retired": false,
+   "date": "2026-11-28",
+   "value": 68.1,
+   "median_same_day": 107.0,
+   "pct_of_median": 64,
+   "years_of_history": 13,
+   "first": "2013-09-19"
+  },
+  "left-hand-hover": {
+   "name": "Left Hand Creek at Hover Road",
+   "unit": "cubic feet per second",
+   "source": "USGS-06724970",
+   "retired": false,
+   "date": "2026-11-28",
+   "value": 1.4,
+   "median_same_day": 3.3600000000000003,
+   "pct_of_median": 42,
+   "years_of_history": 12,
+   "first": "2014-03-05"
+  },
+  "st-vrain-lyons": {
+   "name": "St. Vrain Creek at Lyons",
+   "unit": "cubic feet per second",
+   "source": "SVCLYOCO",
+   "retired": false,
+   "date": "2026-11-28",
+   "value": 19.1,
+   "median_same_day": 21.0,
+   "pct_of_median": 91,
+   "years_of_history": 51,
+   "first": "1975-01-01"
+  },
+  "st-vrain-below-longmont": {
+   "name": "St. Vrain Creek below Longmont, retired 2015",
+   "unit": "cubic feet per second",
+   "source": "USGS-06725450",
+   "retired": true,
+   "date": "2015-09-29",
+   "value": 80.4,
+   "median_same_day": 71.5,
+   "pct_of_median": 112,
+   "years_of_history": 38,
+   "first": "1976-09-13"
+  }
+ }
+}

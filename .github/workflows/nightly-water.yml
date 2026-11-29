@@ -1,0 +1,52 @@
+name: Nightly water pull
+
+on:
+  # Every day at 5:00 Mountain standard time (12:00 UTC)
+  schedule:
+    - cron: "0 12 * * *"
+
+  # Manual run from the Actions tab
+  workflow_dispatch:
+
+  # Test run whenever the water script or this workflow changes
+  push:
+    branches: [main]
+    paths:
+      - scripts/pull_water.py
+      - .github/workflows/nightly-water.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commits
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Pull snowpack, creek flow and peaks
+        run: python scripts/pull_water.py
+
+      - name: Commit water data
+        run: |
+          git config user.name "field-station-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snapshots/water derived/water_latest.json derived/high_water.json
+          if git diff --cached --quiet; then
+            echo "No new data"
+          else
+            git commit -m "Water $(TZ=America/Denver date +%F)"
+            git pull --rebase origin main
+            git push
+          fi

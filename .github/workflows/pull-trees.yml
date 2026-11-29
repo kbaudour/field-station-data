@@ -19,7 +19,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: pull-trees
+  group: data-commits
   cancel-in-progress: false
 
 jobs:
