@@ -12,7 +12,7 @@ on:
   push:
     branches: [main]
     paths:
-      - scripts/*.py
+      - scripts/pull_layer.py
       - .github/workflows/pull-trees.yml
 
 permissions:
@@ -62,6 +62,7 @@ jobs:
           python scripts/make_csv.py "$F"
           python scripts/records.py "$F"
           python scripts/streets.py "$F"
+          python scripts/notes_changes.py
 
       - name: Commit snapshots
         run: |
