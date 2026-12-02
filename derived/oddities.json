@@ -1,60 +1,60 @@
 {
- "snapshot": "2026-11-29.json",
- "trees": 22197,
+ "snapshot": "2026-12-02.json",
+ "trees": 22193,
  "fossil_layer": {
   "what": "ADDRQUAL holds an older text label with a rating and a diameter. The live fields have changed since.",
   "label_last_updated": {
-   "2013": 12321,
+   "2013": 12317,
    "2014": 585,
    "none": 282
   },
-  "trees_with_label": 13188,
-  "wider_now": 9949,
-  "same": 2682,
+  "trees_with_label": 13184,
+  "wider_now": 9954,
+  "same": 2673,
   "narrower_now": 557,
   "median_gain_in": 2.0,
   "gain_counts": {
    "-10": 67,
-   "-9": 9,
+   "-9": 8,
    "-8": 16,
    "-7": 13,
-   "-6": 16,
-   "-5": 31,
-   "-4": 37,
+   "-6": 15,
+   "-5": 32,
+   "-4": 38,
    "-3": 60,
    "-2": 107,
    "-1": 197,
-   "0": 2692,
-   "1": 2186,
-   "2": 2452,
-   "3": 1698,
-   "4": 1102,
-   "5": 745,
-   "6": 567,
-   "7": 377,
-   "8": 265,
-   "9": 166,
-   "10": 86,
-   "11": 94,
-   "12": 48,
-   "13": 33,
-   "14": 33,
-   "15": 91
+   "0": 2683,
+   "1": 2178,
+   "2": 2424,
+   "3": 1675,
+   "4": 1103,
+   "5": 758,
+   "6": 577,
+   "7": 390,
+   "8": 269,
+   "9": 172,
+   "10": 91,
+   "11": 96,
+   "12": 49,
+   "13": 36,
+   "14": 36,
+   "15": 94
   },
   "caveat": "The label's own date is unknown. Its last update stamp is from 2013 or 2014, so the old reading is that old or older."
  },
  "rating_shift": {
   "what": "Old label rating against the live rating, for trees that have both.",
-  "moved_down": 3267,
+  "moved_down": 3265,
   "moved_up": 1284,
-  "unchanged": 8555,
-  "good_to_fair": 2427,
+  "unchanged": 8553,
+  "good_to_fair": 2426,
   "fair_to_good": 858,
   "pairs": [
    {
     "was": "Fair",
     "now": "Fair",
-    "trees": 4562
+    "trees": 4560
    },
    {
     "was": "Good",
@@ -64,7 +64,7 @@
    {
     "was": "Good",
     "now": "Fair",
-    "trees": 2427
+    "trees": 2426
    },
    {
     "was": "Fair",
@@ -89,7 +89,7 @@
    {
     "was": "Good",
     "now": "Poor",
-    "trees": 207
+    "trees": 206
    },
    {
     "was": "Not Rated",
@@ -1104,21 +1104,21 @@
    "2008": 1,
    "2010": 45,
    "2011": 585,
-   "2015": 12267,
+   "2015": 12266,
    "2016": 547,
    "2017": 37,
-   "2018": 1083,
+   "2018": 1079,
    "2019": 1318,
    "2020": 485,
    "2021": 954,
    "2022": 22,
    "2029": 3,
-   "none": 4850
+   "none": 4851
   },
-  "never_inspected": 4850,
-  "two_inch_trees": 4506,
-  "two_inch_never_inspected": 3399,
-  "no_created_date": 16769
+  "never_inspected": 4851,
+  "two_inch_trees": 4480,
+  "two_inch_never_inspected": 3384,
+  "no_created_date": 16765
  },
  "codes_out_of_order": {
   "codes": {
@@ -1131,9 +1131,9 @@
   },
   "counts": {
    "Dead": 173,
-   "Poor": 1319,
-   "Fair": 10605,
-   "Good": 9895,
+   "Poor": 1317,
+   "Fair": 10602,
+   "Good": 9896,
    "Very poor": 174,
    "Excellent": 31
   },
@@ -1146,21 +1146,21 @@
  "kinds_of_blank": {
   "IRRIGATED": {
    "null": 12605,
-   "empty string": 8959,
+   "empty string": 8955,
    "Yes": 465,
    "No": 165,
    "whitespace": 3
   },
   "TREATED": {
-   "null": 19233,
+   "null": 19230,
    "Treated": 1423,
-   "empty string": 1094,
+   "empty string": 1093,
    "Not_Treated": 440,
    "ToBe_Treated": 7
   },
   "WORK_NEEDS": {
    "null": 12983,
-   "empty string": 9214
+   "empty string": 9210
   },
   "tree_value_nonzero": 0
  },

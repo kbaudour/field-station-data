@@ -1,6 +1,6 @@
 {
- "snapshot": "2026-11-29.json",
- "trees": 22197,
+ "snapshot": "2026-12-02.json",
+ "trees": 22193,
  "records": [
   {
    "id": "widest-trunk",
@@ -300,11 +300,11 @@
    "winners": [
     {
      "species": "Plains cottonwood",
-     "count": 1255,
+     "count": 1254,
      "share_pct": 5.7
     }
    ],
-   "value": 1255,
+   "value": 1254,
    "unit": "trees"
   },
   {
@@ -327,7 +327,7 @@
     "species": "Plains cottonwood",
     "median_diameter_in": 8.0,
     "condition": "Fair",
-    "candidates": 38
+    "candidates": 39
    }
   },
   {
@@ -337,10 +337,10 @@
    "winners": [
     {
      "street": "Main",
-     "count": 507
+     "count": 506
     }
    ],
-   "value": 507,
+   "value": 506,
    "unit": "trees",
    "caveat": "Long arterials win on length. A per-block measure needs block lengths, which the station does not have yet."
   },
@@ -643,7 +643,7 @@
     {
      "species": "Kentucky coffeetree",
      "count": 105,
-     "of_new_records": 1642
+     "of_new_records": 1646
     }
    ],
    "value": 105,

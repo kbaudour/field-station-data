@@ -1,11 +1,11 @@
 {
  "source": "Colorado Tree Coalition, 2026 State Champion list (coloradotrees.org)",
- "snapshot": "2026-11-29.json",
+ "snapshot": "2026-12-02.json",
  "rule": "A Longmont tree makes the shortlist when its recorded trunk diameter reaches the smallest diameter on the state list for its species. Champions are ranked by points, which need height and crown spread the city does not record.",
  "caveat": "City diameters are not champion measurements. Multi-stem trees are measured differently under American Forests rules, and diameters that land on round numbers may be estimates.",
  "matched_species": 117,
- "matched_trees": 14961,
- "unmatched_trees": 7236,
+ "matched_trees": 14958,
+ "unmatched_trees": 7235,
  "species": [
   {
    "champion_name": "Alder, European",
@@ -200,7 +200,7 @@
   },
   {
    "champion_name": "Baldcypress",
-   "longmont_trees": 62,
+   "longmont_trees": 61,
    "listed_entries": 3,
    "top_listed_dbh_in": 34.0,
    "smallest_listed_dbh_in": 24.5,
@@ -233,16 +233,16 @@
    ],
    "longmont_on_list": false,
    "longmont_widest": {
-    "id": 261606,
+    "id": 259267,
     "species": "European beech",
     "genus": "Beech",
-    "diameter_in": 4.0,
+    "diameter_in": 6.0,
     "condition": "Good",
-    "place": "Collyer Park",
-    "lat": 40.170583,
-    "lon": -105.097121
+    "place": "Dawson Park",
+    "lat": 40.190773,
+    "lon": -105.140073
    },
-   "gap_to_bar_in": -28.4
+   "gap_to_bar_in": -26.4
   },
   {
    "champion_name": "Beech, Tri-color",
@@ -325,7 +325,7 @@
   },
   {
    "champion_name": "Boxelder",
-   "longmont_trees": 162,
+   "longmont_trees": 161,
    "listed_entries": 4,
    "top_listed_dbh_in": 83.0,
    "smallest_listed_dbh_in": 46.1,
@@ -397,7 +397,7 @@
   },
   {
    "champion_name": "Catalpa, Northern (Western)",
-   "longmont_trees": 433,
+   "longmont_trees": 431,
    "listed_entries": 3,
    "top_listed_dbh_in": 83.8,
    "smallest_listed_dbh_in": 57.7,
@@ -518,7 +518,7 @@
   },
   {
    "champion_name": "Cottonwood, Plains",
-   "longmont_trees": 1255,
+   "longmont_trees": 1254,
    "listed_entries": 7,
    "top_listed_dbh_in": 115.9,
    "smallest_listed_dbh_in": 91.4,
@@ -758,7 +758,7 @@
   },
   {
    "champion_name": "Golden Rain Tree",
-   "longmont_trees": 12,
+   "longmont_trees": 13,
    "listed_entries": 5,
    "top_listed_dbh_in": 25.5,
    "smallest_listed_dbh_in": 21.5,
@@ -978,13 +978,13 @@
     "id": 148353,
     "species": "Red horsechestnut",
     "genus": "Horsechestnut",
-    "diameter_in": 8.0,
+    "diameter_in": 10.0,
     "condition": "Good",
     "place": "Dawson Park",
     "lat": 40.191316,
     "lon": -105.143782
    },
-   "gap_to_bar_in": -7.9
+   "gap_to_bar_in": -5.9
   },
   {
    "champion_name": "Juniper, Rocky Mountain",
@@ -1026,17 +1026,17 @@
     "id": 148389,
     "species": "European larch",
     "genus": "Larch",
-    "diameter_in": 10.0,
+    "diameter_in": 12.0,
     "condition": "Fair",
     "place": "Dawson Park",
     "lat": 40.19021,
     "lon": -105.148427
    },
-   "gap_to_bar_in": -23.1
+   "gap_to_bar_in": -21.1
   },
   {
    "champion_name": "Linden, American",
-   "longmont_trees": 150,
+   "longmont_trees": 149,
    "listed_entries": 7,
    "top_listed_dbh_in": 52.6,
    "smallest_listed_dbh_in": 34.5,
@@ -1061,7 +1061,7 @@
   },
   {
    "champion_name": "Linden, Littleleaf",
-   "longmont_trees": 282,
+   "longmont_trees": 281,
    "listed_entries": 3,
    "top_listed_dbh_in": 52.0,
    "smallest_listed_dbh_in": 39.0,
@@ -1440,7 +1440,7 @@
   },
   {
    "champion_name": "Oak, Bur",
-   "longmont_trees": 618,
+   "longmont_trees": 619,
    "listed_entries": 7,
    "top_listed_dbh_in": 74.0,
    "smallest_listed_dbh_in": 48.8,
@@ -1837,7 +1837,7 @@
   },
   {
    "champion_name": "Osage Orange",
-   "longmont_trees": 90,
+   "longmont_trees": 93,
    "listed_entries": 3,
    "top_listed_dbh_in": 46.6,
    "smallest_listed_dbh_in": 34.0,
@@ -2001,7 +2001,7 @@
   },
   {
    "champion_name": "Pine, Austrian",
-   "longmont_trees": 930,
+   "longmont_trees": 929,
    "listed_entries": 4,
    "top_listed_dbh_in": 46.7,
    "smallest_listed_dbh_in": 36.0,
@@ -2250,13 +2250,13 @@
     "id": 147949,
     "species": "Swiss Stone pine",
     "genus": "Pine",
-    "diameter_in": 4.0,
+    "diameter_in": 10.0,
     "condition": "Good",
     "place": "Dawson Park",
     "lat": 40.191414,
     "lon": -105.140073
    },
-   "gap_to_bar_in": -20.0
+   "gap_to_bar_in": -14.0
   },
   {
    "champion_name": "Pistache, Chinese",
@@ -2295,16 +2295,16 @@
    ],
    "longmont_on_list": true,
    "longmont_widest": {
-    "id": 248908,
+    "id": 262237,
     "species": "London Planetree",
     "genus": "London Planetree",
-    "diameter_in": 6.0,
+    "diameter_in": 8.0,
     "condition": "Good",
-    "place": "Thompson Park",
-    "lat": 40.166079,
-    "lon": -105.107049
+    "place": "Dawson Park",
+    "lat": 40.191238,
+    "lon": -105.143946
    },
-   "gap_to_bar_in": -33.5
+   "gap_to_bar_in": -31.5
   },
   {
    "champion_name": "Plum, American",

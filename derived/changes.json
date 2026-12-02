@@ -8,6 +8,1313 @@
    "remeasured": [],
    "condition": [],
    "notes": []
+  },
+  {
+   "from": "2026-11-29.json",
+   "to": "2026-12-02.json",
+   "added": [
+    {
+     "id": 147942,
+     "species": "Austrian pine",
+     "diameter_in": 11.0,
+     "place": "Dawson Park"
+    },
+    {
+     "id": 351201,
+     "species": "Bur oak",
+     "diameter_in": 2.0,
+     "place": "Lincoln (street tree)"
+    },
+    {
+     "id": 351202,
+     "species": "Orange osage",
+     "diameter_in": 2.0,
+     "place": "Pike (street tree)"
+    },
+    {
+     "id": 351203,
+     "species": "Orange osage",
+     "diameter_in": 2.0,
+     "place": "Pike (street tree)"
+    },
+    {
+     "id": 351204,
+     "species": "Orange osage",
+     "diameter_in": 2.0,
+     "place": "Pike (street tree)"
+    }
+   ],
+   "removed": [
+    {
+     "id": 147938,
+     "species": "Austrian pine",
+     "diameter_in": 10.0,
+     "place": "Dawson Park"
+    },
+    {
+     "id": 147940,
+     "species": "Austrian pine",
+     "diameter_in": 8.0,
+     "place": "Dawson Park"
+    },
+    {
+     "id": 147997,
+     "species": "Canada Red cherry",
+     "diameter_in": 10.0,
+     "place": "Dawson Park"
+    },
+    {
+     "id": 148418,
+     "species": "Plains cottonwood",
+     "diameter_in": 25.0,
+     "place": "Dawson Park"
+    },
+    {
+     "id": 153590,
+     "species": "Greenspire linden",
+     "diameter_in": 7.0,
+     "place": "Main (street tree)"
+    },
+    {
+     "id": 262235,
+     "species": "Redmond linden",
+     "diameter_in": 2.0,
+     "place": "Dawson Park"
+    },
+    {
+     "id": 269390,
+     "species": "Western catalpa",
+     "diameter_in": 2.0,
+     "place": "Dawson Park"
+    },
+    {
+     "id": 269392,
+     "species": "Bald cypress",
+     "diameter_in": 2.0,
+     "place": "Dawson Park"
+    },
+    {
+     "id": 269397,
+     "species": "Western catalpa",
+     "diameter_in": 2.0,
+     "place": "Dawson Park"
+    }
+   ],
+   "remeasured": [
+    {
+     "id": 147868,
+     "species": "Plains cottonwood",
+     "diameter_in": 19.0,
+     "place": "Dawson Park",
+     "was_in": 16.0
+    },
+    {
+     "id": 147870,
+     "species": "Plains cottonwood",
+     "diameter_in": 19.0,
+     "place": "Dawson Park",
+     "was_in": 18.0
+    },
+    {
+     "id": 147875,
+     "species": "Plains cottonwood",
+     "diameter_in": 24.0,
+     "place": "Dawson Park",
+     "was_in": 20.0
+    },
+    {
+     "id": 147876,
+     "species": "Plains cottonwood",
+     "diameter_in": 27.0,
+     "place": "Dawson Park",
+     "was_in": 26.0
+    },
+    {
+     "id": 147877,
+     "species": "Colorado spruce",
+     "diameter_in": 20.0,
+     "place": "Dawson Park",
+     "was_in": 16.0
+    },
+    {
+     "id": 147879,
+     "species": "Black Hills spruce",
+     "diameter_in": 19.0,
+     "place": "Dawson Park",
+     "was_in": 15.0
+    },
+    {
+     "id": 147880,
+     "species": "Black Hills spruce",
+     "diameter_in": 18.0,
+     "place": "Dawson Park",
+     "was_in": 14.0
+    },
+    {
+     "id": 147887,
+     "species": "LittleLeaf linden",
+     "diameter_in": 14.0,
+     "place": "Dawson Park",
+     "was_in": 12.0
+    },
+    {
+     "id": 147888,
+     "species": "Pine (mixed)",
+     "diameter_in": 7.0,
+     "place": "Dawson Park",
+     "was_in": 4.0
+    },
+    {
+     "id": 147889,
+     "species": "LittleLeaf linden",
+     "diameter_in": 11.0,
+     "place": "Dawson Park",
+     "was_in": 9.0
+    },
+    {
+     "id": 147894,
+     "species": "Oak (mixed)",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 5.0
+    },
+    {
+     "id": 147895,
+     "species": "Colorado spruce",
+     "diameter_in": 22.0,
+     "place": "Dawson Park",
+     "was_in": 18.0
+    },
+    {
+     "id": 147896,
+     "species": "Colorado spruce",
+     "diameter_in": 20.0,
+     "place": "Dawson Park",
+     "was_in": 16.0
+    },
+    {
+     "id": 147897,
+     "species": "Colorado spruce",
+     "diameter_in": 20.0,
+     "place": "Dawson Park",
+     "was_in": 16.0
+    },
+    {
+     "id": 147899,
+     "species": "Swamp White oak",
+     "diameter_in": 17.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 147900,
+     "species": "Honeylocust (mixed)",
+     "diameter_in": 17.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 147902,
+     "species": "Swamp White oak",
+     "diameter_in": 16.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 147903,
+     "species": "Swamp White oak",
+     "diameter_in": 17.0,
+     "place": "Dawson Park",
+     "was_in": 14.0
+    },
+    {
+     "id": 147904,
+     "species": "LittleLeaf linden",
+     "diameter_in": 15.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 147905,
+     "species": "American linden",
+     "diameter_in": 11.0,
+     "place": "Dawson Park",
+     "was_in": 9.0
+    },
+    {
+     "id": 147907,
+     "species": "Aspen (mixed)",
+     "diameter_in": 14.0,
+     "place": "Dawson Park",
+     "was_in": 12.0
+    },
+    {
+     "id": 147908,
+     "species": "Colorado spruce",
+     "diameter_in": 29.0,
+     "place": "Dawson Park",
+     "was_in": 20.0
+    },
+    {
+     "id": 147909,
+     "species": "Colorado spruce",
+     "diameter_in": 19.0,
+     "place": "Dawson Park",
+     "was_in": 15.0
+    },
+    {
+     "id": 147910,
+     "species": "Colorado spruce",
+     "diameter_in": 21.0,
+     "place": "Dawson Park",
+     "was_in": 17.0
+    },
+    {
+     "id": 147911,
+     "species": "Swamp White oak",
+     "diameter_in": 15.0,
+     "place": "Dawson Park",
+     "was_in": 11.0
+    },
+    {
+     "id": 147916,
+     "species": "Colorado spruce",
+     "diameter_in": 20.0,
+     "place": "Dawson Park",
+     "was_in": 17.0
+    },
+    {
+     "id": 147917,
+     "species": "Colorado spruce",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 5.0
+    },
+    {
+     "id": 147919,
+     "species": "Crabapple (mixed)",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 7.0
+    },
+    {
+     "id": 147925,
+     "species": "Austrian pine",
+     "diameter_in": 9.0,
+     "place": "Dawson Park",
+     "was_in": 8.0
+    },
+    {
+     "id": 147926,
+     "species": "Austrian pine",
+     "diameter_in": 13.0,
+     "place": "Dawson Park",
+     "was_in": 12.0
+    },
+    {
+     "id": 147927,
+     "species": "Austrian pine",
+     "diameter_in": 13.0,
+     "place": "Dawson Park",
+     "was_in": 12.0
+    },
+    {
+     "id": 147928,
+     "species": "Narrowleaf cottonwood",
+     "diameter_in": 13.0,
+     "place": "Dawson Park",
+     "was_in": 11.0
+    },
+    {
+     "id": 147930,
+     "species": "Plains cottonwood",
+     "diameter_in": 16.0,
+     "place": "Dawson Park",
+     "was_in": 15.0
+    },
+    {
+     "id": 147931,
+     "species": "Plains cottonwood",
+     "diameter_in": 15.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 147932,
+     "species": "Plains cottonwood",
+     "diameter_in": 25.0,
+     "place": "Dawson Park",
+     "was_in": 24.0
+    },
+    {
+     "id": 147933,
+     "species": "Chinkapin oak",
+     "diameter_in": 5.0,
+     "place": "Dawson Park",
+     "was_in": 3.0
+    },
+    {
+     "id": 147935,
+     "species": "Swamp White oak",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 6.0
+    },
+    {
+     "id": 147936,
+     "species": "Swamp White oak",
+     "diameter_in": 9.0,
+     "place": "Dawson Park",
+     "was_in": 6.0
+    },
+    {
+     "id": 147946,
+     "species": "Scotch pine",
+     "diameter_in": 12.0,
+     "place": "Dawson Park",
+     "was_in": 8.0
+    },
+    {
+     "id": 147949,
+     "species": "Swiss Stone pine",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 4.0
+    },
+    {
+     "id": 147950,
+     "species": "Colorado spruce",
+     "diameter_in": 19.0,
+     "place": "Dawson Park",
+     "was_in": 15.0
+    },
+    {
+     "id": 147951,
+     "species": "Linden (mixed)",
+     "diameter_in": 14.0,
+     "place": "Dawson Park",
+     "was_in": 12.0
+    },
+    {
+     "id": 147952,
+     "species": "Honeylocust (mixed)",
+     "diameter_in": 23.0,
+     "place": "Dawson Park",
+     "was_in": 20.0
+    },
+    {
+     "id": 147953,
+     "species": "Lanceleaf cottonwood",
+     "diameter_in": 24.0,
+     "place": "Dawson Park",
+     "was_in": 17.0
+    },
+    {
+     "id": 147957,
+     "species": "Honeylocust (mixed)",
+     "diameter_in": 22.0,
+     "place": "Dawson Park",
+     "was_in": 19.0
+    },
+    {
+     "id": 147958,
+     "species": "Elm (mixed)",
+     "diameter_in": 18.0,
+     "place": "Dawson Park",
+     "was_in": 12.0
+    },
+    {
+     "id": 147963,
+     "species": "Crabapple (mixed)",
+     "diameter_in": 15.0,
+     "place": "Dawson Park",
+     "was_in": 14.0
+    },
+    {
+     "id": 147966,
+     "species": "Honeylocust (mixed)",
+     "diameter_in": 23.0,
+     "place": "Dawson Park",
+     "was_in": 22.0
+    },
+    {
+     "id": 147967,
+     "species": "Scotch pine",
+     "diameter_in": 15.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 147968,
+     "species": "Western hackberry",
+     "diameter_in": 13.0,
+     "place": "Dawson Park",
+     "was_in": 11.0
+    },
+    {
+     "id": 147969,
+     "species": "Austrian pine",
+     "diameter_in": 23.0,
+     "place": "Dawson Park",
+     "was_in": 19.0
+    },
+    {
+     "id": 147970,
+     "species": "Prairie Cascade willow",
+     "diameter_in": 35.0,
+     "place": "Dawson Park",
+     "was_in": 30.0
+    },
+    {
+     "id": 147972,
+     "species": "Austrian pine",
+     "diameter_in": 14.0,
+     "place": "Dawson Park",
+     "was_in": 11.0
+    },
+    {
+     "id": 147974,
+     "species": "Plains cottonwood",
+     "diameter_in": 19.0,
+     "place": "Dawson Park",
+     "was_in": 10.0
+    },
+    {
+     "id": 147975,
+     "species": "Plains cottonwood",
+     "diameter_in": 12.0,
+     "place": "Dawson Park",
+     "was_in": 8.0
+    },
+    {
+     "id": 147977,
+     "species": "Spring Snow crabapple",
+     "diameter_in": 15.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 147978,
+     "species": "Spring Snow crabapple",
+     "diameter_in": 19.0,
+     "place": "Dawson Park",
+     "was_in": 16.0
+    },
+    {
+     "id": 147979,
+     "species": "Austrian pine",
+     "diameter_in": 21.0,
+     "place": "Dawson Park",
+     "was_in": 16.0
+    },
+    {
+     "id": 147983,
+     "species": "Crabapple (mixed)",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 9.0
+    },
+    {
+     "id": 147984,
+     "species": "Crabapple (mixed)",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 8.0
+    },
+    {
+     "id": 147999,
+     "species": "Black Hills spruce",
+     "diameter_in": 15.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 148000,
+     "species": "Swamp White oak",
+     "diameter_in": 20.0,
+     "place": "Dawson Park",
+     "was_in": 16.0
+    },
+    {
+     "id": 148001,
+     "species": "Crabapple (mixed)",
+     "diameter_in": 14.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 148002,
+     "species": "Spring Snow crabapple",
+     "diameter_in": 17.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 148340,
+     "species": "Austrian pine",
+     "diameter_in": 21.0,
+     "place": "Dawson Park",
+     "was_in": 20.0
+    },
+    {
+     "id": 148341,
+     "species": "Colorado spruce",
+     "diameter_in": 25.0,
+     "place": "Dawson Park",
+     "was_in": 20.0
+    },
+    {
+     "id": 148342,
+     "species": "Honeylocust (mixed)",
+     "diameter_in": 26.0,
+     "place": "Dawson Park",
+     "was_in": 22.0
+    },
+    {
+     "id": 148343,
+     "species": "Austrian pine",
+     "diameter_in": 19.0,
+     "place": "Dawson Park",
+     "was_in": 16.0
+    },
+    {
+     "id": 148344,
+     "species": "Crabapple (mixed)",
+     "diameter_in": 21.0,
+     "place": "Dawson Park",
+     "was_in": 17.0
+    },
+    {
+     "id": 148347,
+     "species": "Colorado spruce",
+     "diameter_in": 25.0,
+     "place": "Dawson Park",
+     "was_in": 23.0
+    },
+    {
+     "id": 148350,
+     "species": "Austrian pine",
+     "diameter_in": 28.0,
+     "place": "Dawson Park",
+     "was_in": 25.0
+    },
+    {
+     "id": 148351,
+     "species": "Honeylocust (mixed)",
+     "diameter_in": 24.0,
+     "place": "Dawson Park",
+     "was_in": 19.0
+    },
+    {
+     "id": 148353,
+     "species": "Red horsechestnut",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 8.0
+    },
+    {
+     "id": 148354,
+     "species": "Shademaster honeylocust",
+     "diameter_in": 25.0,
+     "place": "Dawson Park",
+     "was_in": 21.0
+    },
+    {
+     "id": 148355,
+     "species": "LittleLeaf linden",
+     "diameter_in": 12.0,
+     "place": "Dawson Park",
+     "was_in": 11.0
+    },
+    {
+     "id": 148357,
+     "species": "Colorado spruce",
+     "diameter_in": 28.0,
+     "place": "Dawson Park",
+     "was_in": 25.0
+    },
+    {
+     "id": 148358,
+     "species": "Colorado spruce",
+     "diameter_in": 24.0,
+     "place": "Dawson Park",
+     "was_in": 20.0
+    },
+    {
+     "id": 148359,
+     "species": "Colorado spruce",
+     "diameter_in": 31.0,
+     "place": "Dawson Park",
+     "was_in": 27.0
+    },
+    {
+     "id": 148360,
+     "species": "Colorado spruce",
+     "diameter_in": 19.0,
+     "place": "Dawson Park",
+     "was_in": 15.0
+    },
+    {
+     "id": 148361,
+     "species": "Austrian pine",
+     "diameter_in": 20.0,
+     "place": "Dawson Park",
+     "was_in": 15.0
+    },
+    {
+     "id": 148364,
+     "species": "Bakeri spruce",
+     "diameter_in": 16.0,
+     "place": "Dawson Park",
+     "was_in": 12.0
+    },
+    {
+     "id": 148367,
+     "species": "Spring Snow crabapple",
+     "diameter_in": 16.0,
+     "place": "Dawson Park",
+     "was_in": 12.0
+    },
+    {
+     "id": 148371,
+     "species": "Ginnala maple",
+     "diameter_in": 15.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 148372,
+     "species": "Plains cottonwood",
+     "diameter_in": 28.0,
+     "place": "Dawson Park",
+     "was_in": 27.0
+    },
+    {
+     "id": 148373,
+     "species": "Plains cottonwood",
+     "diameter_in": 32.0,
+     "place": "Dawson Park",
+     "was_in": 30.0
+    },
+    {
+     "id": 148374,
+     "species": "Shademaster honeylocust",
+     "diameter_in": 22.0,
+     "place": "Dawson Park",
+     "was_in": 19.0
+    },
+    {
+     "id": 148375,
+     "species": "Lanceleaf cottonwood",
+     "diameter_in": 24.0,
+     "place": "Dawson Park",
+     "was_in": 19.0
+    },
+    {
+     "id": 148376,
+     "species": "Lanceleaf cottonwood",
+     "diameter_in": 28.0,
+     "place": "Dawson Park",
+     "was_in": 19.0
+    },
+    {
+     "id": 148377,
+     "species": "Shademaster honeylocust",
+     "diameter_in": 25.0,
+     "place": "Dawson Park",
+     "was_in": 22.0
+    },
+    {
+     "id": 148387,
+     "species": "Austrian pine",
+     "diameter_in": 22.0,
+     "place": "Dawson Park",
+     "was_in": 17.0
+    },
+    {
+     "id": 148389,
+     "species": "European larch",
+     "diameter_in": 12.0,
+     "place": "Dawson Park",
+     "was_in": 10.0
+    },
+    {
+     "id": 148391,
+     "species": "Plains cottonwood",
+     "diameter_in": 30.0,
+     "place": "Dawson Park",
+     "was_in": 28.0
+    },
+    {
+     "id": 148397,
+     "species": "Plains cottonwood",
+     "diameter_in": 32.0,
+     "place": "Dawson Park",
+     "was_in": 30.0
+    },
+    {
+     "id": 148398,
+     "species": "Plains cottonwood",
+     "diameter_in": 33.0,
+     "place": "Dawson Park",
+     "was_in": 29.0
+    },
+    {
+     "id": 148399,
+     "species": "Plains cottonwood",
+     "diameter_in": 20.0,
+     "place": "Dawson Park",
+     "was_in": 18.0
+    },
+    {
+     "id": 148400,
+     "species": "Plains cottonwood",
+     "diameter_in": 35.0,
+     "place": "Dawson Park",
+     "was_in": 33.0
+    },
+    {
+     "id": 148401,
+     "species": "Plains cottonwood",
+     "diameter_in": 20.0,
+     "place": "Dawson Park",
+     "was_in": 18.0
+    },
+    {
+     "id": 148402,
+     "species": "LittleLeaf linden",
+     "diameter_in": 12.0,
+     "place": "Dawson Park",
+     "was_in": 9.0
+    },
+    {
+     "id": 148403,
+     "species": "Plains cottonwood",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 7.0
+    },
+    {
+     "id": 148404,
+     "species": "Lanceleaf cottonwood",
+     "diameter_in": 20.0,
+     "place": "Dawson Park",
+     "was_in": 16.0
+    },
+    {
+     "id": 148405,
+     "species": "Plains cottonwood",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 5.0
+    },
+    {
+     "id": 148406,
+     "species": "Plains cottonwood",
+     "diameter_in": 34.0,
+     "place": "Dawson Park",
+     "was_in": 33.0
+    },
+    {
+     "id": 148407,
+     "species": "Plains cottonwood",
+     "diameter_in": 20.0,
+     "place": "Dawson Park",
+     "was_in": 17.0
+    },
+    {
+     "id": 148408,
+     "species": "Marshall ash",
+     "diameter_in": 14.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 148409,
+     "species": "Lanceleaf cottonwood",
+     "diameter_in": 18.0,
+     "place": "Dawson Park",
+     "was_in": 15.0
+    },
+    {
+     "id": 148410,
+     "species": "Plains cottonwood",
+     "diameter_in": 21.0,
+     "place": "Dawson Park",
+     "was_in": 20.0
+    },
+    {
+     "id": 148411,
+     "species": "Plains cottonwood",
+     "diameter_in": 19.0,
+     "place": "Dawson Park",
+     "was_in": 17.0
+    },
+    {
+     "id": 148412,
+     "species": "Plains cottonwood",
+     "diameter_in": 26.0,
+     "place": "Dawson Park",
+     "was_in": 23.0
+    },
+    {
+     "id": 148413,
+     "species": "Plains cottonwood",
+     "diameter_in": 24.0,
+     "place": "Dawson Park",
+     "was_in": 22.0
+    },
+    {
+     "id": 148417,
+     "species": "Plains cottonwood",
+     "diameter_in": 15.0,
+     "place": "Dawson Park",
+     "was_in": 10.0
+    },
+    {
+     "id": 148420,
+     "species": "Ginnala maple",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 9.0
+    },
+    {
+     "id": 148423,
+     "species": "LittleLeaf linden",
+     "diameter_in": 17.0,
+     "place": "Dawson Park",
+     "was_in": 14.0
+    },
+    {
+     "id": 148424,
+     "species": "Green ash",
+     "diameter_in": 22.0,
+     "place": "Dawson Park",
+     "was_in": 21.0
+    },
+    {
+     "id": 148425,
+     "species": "Colorado spruce",
+     "diameter_in": 23.0,
+     "place": "Dawson Park",
+     "was_in": 18.0
+    },
+    {
+     "id": 148426,
+     "species": "Colorado spruce",
+     "diameter_in": 19.0,
+     "place": "Dawson Park",
+     "was_in": 15.0
+    },
+    {
+     "id": 148427,
+     "species": "Patmore ash",
+     "diameter_in": 24.0,
+     "place": "Dawson Park",
+     "was_in": 23.0
+    },
+    {
+     "id": 148428,
+     "species": "Colorado spruce",
+     "diameter_in": 24.0,
+     "place": "Dawson Park",
+     "was_in": 20.0
+    },
+    {
+     "id": 148429,
+     "species": "Kentucky coffeetree",
+     "diameter_in": 18.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 148430,
+     "species": "Patmore ash",
+     "diameter_in": 19.0,
+     "place": "Dawson Park",
+     "was_in": 18.0
+    },
+    {
+     "id": 148431,
+     "species": "Colorado spruce",
+     "diameter_in": 23.0,
+     "place": "Dawson Park",
+     "was_in": 18.0
+    },
+    {
+     "id": 159359,
+     "species": "Vanderwolf pine",
+     "diameter_in": 11.0,
+     "place": "Dawson Park",
+     "was_in": 7.0
+    },
+    {
+     "id": 169105,
+     "species": "Sugar maple",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 6.0
+    },
+    {
+     "id": 169550,
+     "species": "Plains cottonwood",
+     "diameter_in": 21.0,
+     "place": "McIntosh",
+     "was_in": 20.0
+    },
+    {
+     "id": 169552,
+     "species": "Plains cottonwood",
+     "diameter_in": 24.0,
+     "place": "McIntosh",
+     "was_in": 20.0
+    },
+    {
+     "id": 169553,
+     "species": "Plains cottonwood",
+     "diameter_in": 25.0,
+     "place": "McIntosh",
+     "was_in": 23.0
+    },
+    {
+     "id": 169653,
+     "species": "Goldenrain Tree",
+     "diameter_in": 7.0,
+     "place": "Dawson Park",
+     "was_in": 4.0
+    },
+    {
+     "id": 169974,
+     "species": "Siberian elm",
+     "diameter_in": 32.0,
+     "place": "McIntosh",
+     "was_in": 27.0
+    },
+    {
+     "id": 170074,
+     "species": "Goldenrain Tree",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 4.0
+    },
+    {
+     "id": 247378,
+     "species": "Plains cottonwood",
+     "diameter_in": 14.0,
+     "place": "Dawson Park",
+     "was_in": 13.0
+    },
+    {
+     "id": 258650,
+     "species": "Colorado spruce",
+     "diameter_in": 7.0,
+     "place": "Dawson Park",
+     "was_in": 5.0
+    },
+    {
+     "id": 258654,
+     "species": "Bald cypress",
+     "diameter_in": 7.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 258655,
+     "species": "Bald cypress",
+     "diameter_in": 7.0,
+     "place": "Dawson Park",
+     "was_in": 3.0
+    },
+    {
+     "id": 258657,
+     "species": "Bald cypress",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 4.0
+    },
+    {
+     "id": 258658,
+     "species": "Bald cypress",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 3.0
+    },
+    {
+     "id": 258660,
+     "species": "Vanderwolf pine",
+     "diameter_in": 6.0,
+     "place": "Dawson Park",
+     "was_in": 4.0
+    },
+    {
+     "id": 258661,
+     "species": "Douglas fir",
+     "diameter_in": 6.0,
+     "place": "Dawson Park",
+     "was_in": 4.0
+    },
+    {
+     "id": 259085,
+     "species": "Chinkapin oak",
+     "diameter_in": 7.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 259266,
+     "species": "Triumph elm",
+     "diameter_in": 7.0,
+     "place": "Dawson Park",
+     "was_in": 3.0
+    },
+    {
+     "id": 259267,
+     "species": "European beech",
+     "diameter_in": 6.0,
+     "place": "Dawson Park",
+     "was_in": 3.0
+    },
+    {
+     "id": 259268,
+     "species": "European beech",
+     "diameter_in": 6.0,
+     "place": "Dawson Park",
+     "was_in": 3.0
+    },
+    {
+     "id": 261602,
+     "species": "Colorado spruce",
+     "diameter_in": 5.0,
+     "place": "Dawson Park",
+     "was_in": 3.0
+    },
+    {
+     "id": 262229,
+     "species": "Gambel oak",
+     "diameter_in": 5.0,
+     "place": "Dawson Park",
+     "was_in": 1.0
+    },
+    {
+     "id": 262230,
+     "species": "Gambel oak",
+     "diameter_in": 5.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 262236,
+     "species": "Chinkapin oak",
+     "diameter_in": 5.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 262237,
+     "species": "London Planetree",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 262238,
+     "species": "Western catalpa",
+     "diameter_in": 7.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 262239,
+     "species": "Western catalpa",
+     "diameter_in": 7.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 262390,
+     "species": "Chinkapin oak",
+     "diameter_in": 5.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 262402,
+     "species": "Colorado spruce",
+     "diameter_in": 4.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 262971,
+     "species": "Colorado spruce",
+     "diameter_in": 17.0,
+     "place": "Dawson Park",
+     "was_in": 12.0
+    },
+    {
+     "id": 262974,
+     "species": "Oak (mixed)",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 262975,
+     "species": "Oak (mixed)",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 3.0
+    },
+    {
+     "id": 262976,
+     "species": "Oak (mixed)",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 4.0
+    },
+    {
+     "id": 262977,
+     "species": "Oak (mixed)",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 4.0
+    },
+    {
+     "id": 262978,
+     "species": "Oak (mixed)",
+     "diameter_in": 12.0,
+     "place": "Dawson Park",
+     "was_in": 4.0
+    },
+    {
+     "id": 262979,
+     "species": "Oak (mixed)",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 3.0
+    },
+    {
+     "id": 262980,
+     "species": "Crabapple (mixed)",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 5.0
+    },
+    {
+     "id": 264793,
+     "species": "Plains cottonwood",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 264794,
+     "species": "Plains cottonwood",
+     "diameter_in": 10.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 265047,
+     "species": "Chinkapin oak",
+     "diameter_in": 4.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 265604,
+     "species": "Chinkapin oak",
+     "diameter_in": 4.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 269391,
+     "species": "Bald cypress",
+     "diameter_in": 4.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 269393,
+     "species": "Turkish filbert",
+     "diameter_in": 3.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 269396,
+     "species": "Shumard oak",
+     "diameter_in": 3.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 269400,
+     "species": "Chinkapin oak",
+     "diameter_in": 5.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 269401,
+     "species": "Chinkapin oak",
+     "diameter_in": 4.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 269402,
+     "species": "Southwestern White pine",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 269403,
+     "species": "Black Hills spruce",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 269404,
+     "species": "Southwestern White pine",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 269405,
+     "species": "Black Hills spruce",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 269406,
+     "species": "Black Hills spruce",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 269407,
+     "species": "Southwestern White pine",
+     "diameter_in": 8.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    },
+    {
+     "id": 316803,
+     "species": "Colorado spruce",
+     "diameter_in": 3.0,
+     "place": "Dawson Park",
+     "was_in": 2.0
+    }
+   ],
+   "condition": [],
+   "notes": []
   }
  ]
 }
