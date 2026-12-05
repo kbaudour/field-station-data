@@ -64,6 +64,7 @@ jobs:
           python scripts/streets.py "$F"
           python scripts/champions.py "$F"
           python scripts/oddities.py "$F"
+          python scripts/walk_map.py "$F"
           python scripts/notes_changes.py
 
       - name: Commit snapshots
