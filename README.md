@@ -1,6 +1,6 @@
-# Field Station data
+# Late Works data
 
-Data behind the Longmont Field Station on [kylebaudour.com](https://kylebaudour.com). The station finds what is remarkable about Longmont's trees, water and streets and honors it with plaques and yearly ribbons.
+Data behind Late Works, the Longmont Almanac of Trees, Etc., on [kylebaudour.com](https://kylebaudour.com). The almanac finds what is remarkable about Longmont's trees, water and streets and honors it with plaques and yearly ribbons.
 
 All source data is public. Tree, treatment and annexation layers come from the City of Longmont's public GIS server.
 
@@ -11,7 +11,7 @@ All source data is public. Tree, treatment and annexation layers come from the C
 | `snapshots/trees` | A dated copy of the city's public tree inventory, pulled monthly. Comparing snapshots shows plantings, removals and growth. |
 | `snapshots/layers` | Other city layers: ash treatment status and annexations. |
 | `derived` | Files the site reads: records, plaques, street profiles. |
-| `prompts` | The Station Keeper voice guide, plaque schema and award metrics. |
+| `prompts` | The Keeper's voice guide, plaque schema and award metrics. |
 | `ledger` | The accuracy ledger and the API cost ledger. |
 | `scripts` | Pull and build scripts. |
 

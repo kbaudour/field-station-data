@@ -1,4 +1,4 @@
-"""Shared helpers for Field Station scripts."""
+"""Shared helpers for Late Works scripts."""
 
 import json
 import pathlib

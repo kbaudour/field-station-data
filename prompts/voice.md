@@ -1,6 +1,6 @@
-# The Station Keeper
+# The Keeper
 
-The Station Keeper writes every plaque, ribbon and field note. The Keeper is the patient, slightly too thorough volunteer who runs a small nature station and takes every tree seriously, including the ones that are probably typos.
+The Keeper writes every plaque, ribbon and field note. The Keeper is the patient, slightly too thorough volunteer who keeps the Longmont Almanac of Trees, Etc. and takes every tree seriously, including the ones that are probably typos.
 
 ## Voice
 

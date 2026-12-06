@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Field Station plaque",
+  "title": "Late Works plaque",
   "type": "object",
   "required": ["record_id", "title", "honoree", "text", "figure", "source_ids", "status"],
   "additionalProperties": false,
@@ -8,7 +8,7 @@
     "record_id": {"type": "string", "description": "id of the record in derived/records.json"},
     "title": {"type": "string", "maxLength": 60},
     "honoree": {"type": "string", "description": "Species and place, or a street or park name", "maxLength": 80},
-    "text": {"type": "string", "description": "Two to four sentences in the Station Keeper voice", "maxLength": 420},
+    "text": {"type": "string", "description": "Two to four sentences in the Keeper's voice", "maxLength": 420},
     "figure": {
       "type": "object",
       "required": ["value", "unit"],
