@@ -23,6 +23,12 @@ def read(name):
     return json.loads((D / name).read_text())
 
 
+def words(n):
+    """Spell out small counts that start a sentence."""
+    names = "Zero One Two Three Four Five Six Seven Eight Nine".split()
+    return names[n] if n < 10 else f"{n:,}"
+
+
 def record(rid):
     return next(r for r in read("records.json")["records"] if r["id"] == rid)
 
@@ -68,7 +74,7 @@ def future(trees):
     when = w[0]["inspected"]
     return {"id": "inspected-in-the-future", "kind": "odd", "title": "Inspected in the future",
             "honoree": "Honeylocusts on Main Street", "figure": {"value": len(w), "unit": "trees"},
-            "text": f"{len(w)} honeylocusts on Main have a last inspection date of {when[:4]}. "
+            "text": f"{words(len(w))} honeylocusts on Main have a last inspection date of {when[:4]}. "
                     "Probably one digit typed wrong, and the record has been waiting for that day ever since."}
 
 
