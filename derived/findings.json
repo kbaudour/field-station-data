@@ -1,0 +1,72 @@
+{
+ "as_of": "2026-12-05",
+ "trees": 22193,
+ "findings": [
+  {
+   "id": "swing-trees",
+   "kind": "fond",
+   "title": "Trees with a swing",
+   "honoree": "From the foresters' notes",
+   "figure": {
+    "value": 18,
+    "unit": "trees"
+   },
+   "text": "The city's foresters noted each one. 18 public trees carry a note about a swing, and a few more hold a rope ladder or a slack line."
+  },
+  {
+   "id": "two-inches",
+   "kind": "odd",
+   "title": "Exactly two inches",
+   "honoree": "The most common trunk size",
+   "figure": {
+    "value": 4480,
+    "unit": "trees"
+   },
+   "text": "4,480 trees are listed at exactly 2 inches across, the size a young tree comes from the nursery. Many were written down at planting and haven't been measured since."
+  },
+  {
+   "id": "uniform-street",
+   "kind": "fond",
+   "title": "Grand matches",
+   "honoree": "Street trees on Grand",
+   "figure": {
+    "value": 42,
+    "unit": "of 42 trees"
+   },
+   "text": "Every street tree on Grand is a Rocky Mountain juniper. No other street in town is that sure of itself."
+  },
+  {
+   "id": "inspected-in-the-future",
+   "kind": "odd",
+   "title": "Inspected in the future",
+   "honoree": "Honeylocusts on Main Street",
+   "figure": {
+    "value": 3,
+    "unit": "trees"
+   },
+   "text": "3 honeylocusts on Main have a last inspection date of 2029. Probably one digit typed wrong, and the record has been waiting for that day ever since."
+  },
+  {
+   "id": "one-of-a-kind",
+   "kind": "fond",
+   "title": "One of a kind",
+   "honoree": "Species with a single tree",
+   "figure": {
+    "value": 20,
+    "unit": "species"
+   },
+   "text": "20 kinds of tree grow exactly once on public land in Longmont. One sourwood. One Adams crabapple. Each is the whole collection."
+  },
+  {
+   "id": "got-smaller",
+   "kind": "odd",
+   "title": "Trees that shrank",
+   "honoree": "Old labels against new readings",
+   "figure": {
+    "value": 557,
+    "unit": "trees"
+   },
+   "text": "An old label in the record keeps an earlier reading for most trees. 557 trees are narrower now than that label says. Trees don't shrink. Most likely the old tree came down and a new one took over its record."
+  }
+ ]
+}
