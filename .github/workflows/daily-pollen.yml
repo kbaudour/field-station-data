@@ -1,0 +1,54 @@
+name: Daily pollen pull
+
+on:
+  # Every day at 6:00 Mountain standard time (13:00 UTC)
+  schedule:
+    - cron: "0 13 * * *"
+
+  # Manual run from the Actions tab
+  workflow_dispatch:
+
+  # Test run whenever the pollen script or this workflow changes
+  push:
+    branches: [main]
+    paths:
+      - scripts/pull_pollen.py
+      - .github/workflows/daily-pollen.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commits
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Pull Longmont pollen forecast
+        env:
+          GOOGLE_POLLEN_KEY: ${{ secrets.GOOGLE_POLLEN_KEY }}
+        run: python scripts/pull_pollen.py
+
+      - name: Commit pollen data
+        run: |
+          git config user.name "field-station-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snapshots/pollen
+          if git diff --cached --quiet; then
+            echo "No new data"
+          else
+            git commit -m "Pollen $(TZ=America/Denver date +%F)"
+            git pull --rebase origin main
+            git push
+          fi
