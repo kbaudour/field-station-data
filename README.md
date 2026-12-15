@@ -10,6 +10,7 @@ All source data is public. Tree, treatment and annexation layers come from the C
 | --- | --- |
 | `snapshots/trees` | A dated copy of the city's public tree inventory, pulled monthly. Comparing snapshots shows plantings, removals and growth. |
 | `snapshots/layers` | Other city layers: ash treatment status and annexations. |
+| `snapshots/pollen` | Daily Longmont pollen forecast from the Google Pollen API, logged because the US keeps no free pollen history. |
 | `derived` | Files the site reads: records, plaques, street profiles. |
 | `prompts` | The Keeper's voice guide, plaque schema and award metrics. |
 | `ledger` | The accuracy ledger and the API cost ledger. |
@@ -18,6 +19,8 @@ All source data is public. Tree, treatment and annexation layers come from the C
 ## How data arrives
 
 `.github/workflows/pull-trees.yml` runs `scripts/pull_layer.py` on the first of each month and commits a new snapshot. It can also be run by hand from the Actions tab.
+
+`.github/workflows/daily-pollen.yml` runs `scripts/pull_pollen.py` every morning at 13:00 UTC (6 AM in winter, 7 AM in summer, Mountain time). It needs a `GOOGLE_POLLEN_KEY` repository secret, an API key with the Pollen API enabled. One call a day stays far inside Google's free monthly cap. The query uses the Longmont center point (40.17, -105.10), never a home location.
 
 Run it locally:
 
